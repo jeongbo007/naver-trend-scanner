@@ -1,0 +1,1558 @@
+{
+  "scan_time": "2026-11-29 08:20:13",
+  "scanner_version": "v4.0",
+  "source_stats": {
+    "엔터 많이 본 뉴스": 30,
+    "엔터 5분 랭킹": 0,
+    "스포츠 많이 본 뉴스": 0,
+    "스포츠 5분 랭킹": 0,
+    "[폴백] 스포츠 랭킹": 30,
+    "DC 연예인 갤러리": 0,
+    "DC 국내야구 갤러리": 0,
+    "MLB파크 불펜": 0
+  },
+  "total_articles": 60,
+  "articles": [
+    {
+      "title": "'이범수와 이혼' 이윤진, 당근마켓서 '압구정 아파트' 샀다…\"집값 너무 올라\"",
+      "url": "https://m.entertain.naver.com/article/117/0004128922",
+      "source": "엔터 많이 본 뉴스",
+      "category": "연예",
+      "views": 42940,
+      "rank": 1,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "‘서프라이즈’ 재연 배우 박재현, 깜짝 근황…베트남서 ‘새로운 출발’",
+      "url": "https://m.entertain.naver.com/article/468/0001284028",
+      "source": "엔터 많이 본 뉴스",
+      "category": "연예",
+      "views": 34498,
+      "rank": 2,
+      "cross_baseball": true,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "조권, '양성애자 구용규'와 루머 속 양양서 포착..수영장서 함께 '행복'",
+      "url": "https://m.entertain.naver.com/article/108/0003490871",
+      "source": "엔터 많이 본 뉴스",
+      "category": "연예",
+      "views": 34396,
+      "rank": 3,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "리사, 성우 남편 불륜도 용서했는데..6년 만에 이혼 전격 발표",
+      "url": "https://m.entertain.naver.com/article/109/0005646604",
+      "source": "엔터 많이 본 뉴스",
+      "category": "연예",
+      "views": 31620,
+      "rank": 4,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "'임신 8개월' 승리 20대 아내, 초음파 들고 얼굴 직접 공개?..AI 조작설도 등장",
+      "url": "https://m.entertain.naver.com/article/109/0005646581",
+      "source": "엔터 많이 본 뉴스",
+      "category": "연예",
+      "views": 29787,
+      "rank": 5,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "이혁, 노라조 탈퇴에 입 열었다…조빈에 속아 계약, 12년 만에 \"홀로서기\" ('백투더뮤직2')",
+      "url": "https://m.entertain.naver.com/article/312/0000786591",
+      "source": "엔터 많이 본 뉴스",
+      "category": "연예",
+      "views": 25094,
+      "rank": 6,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "약 먹여서 강간 해놓고 뻔뻔하네…'라이어' 유연석, 아들 학폭 사고에 서현진 증오",
+      "url": "https://m.entertain.naver.com/article/312/0000786631",
+      "source": "엔터 많이 본 뉴스",
+      "category": "연예",
+      "views": 18481,
+      "rank": 7,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "\"카리나 간호사 친언니, 직장서 동생 몰라\" 카리나, 이모 됐다..\"진짜 예쁘게 생겨\"",
+      "url": "https://m.entertain.naver.com/article/109/0005646691",
+      "source": "엔터 많이 본 뉴스",
+      "category": "연예",
+      "views": 14508,
+      "rank": 8,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "“무슨 공포물도 아니고”…21년 만에 돌아온 핑클, 시대착오 콘셉트에 쓴소리 빗발",
+      "url": "https://m.entertain.naver.com/article/410/0001148593",
+      "source": "엔터 많이 본 뉴스",
+      "category": "연예",
+      "views": 12381,
+      "rank": 9,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "'김성주 子' 김민국, 12년 만에 뜻밖의 고백…\"'아빠 어디가' 본 적 없어\"",
+      "url": "https://m.entertain.naver.com/article/445/0000494273",
+      "source": "엔터 많이 본 뉴스",
+      "category": "연예",
+      "views": 11361,
+      "rank": 10,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "성시경 이어 이서진도 '입이 문제'…여성 후배한테 굳이 이런 말까지",
+      "url": "https://m.entertain.naver.com/article/311/0002085124",
+      "source": "엔터 많이 본 뉴스",
+      "category": "연예",
+      "views": 8530,
+      "rank": 11,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "“다 찼는데 여기만”…쌍둥이 임신 박하나, 지하철서 감동 “감사합니다”",
+      "url": "https://m.entertain.naver.com/article/468/0001284134",
+      "source": "엔터 많이 본 뉴스",
+      "category": "연예",
+      "views": 7362,
+      "rank": 12,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "박주호, 넷째 갖게 된 뭉클한 사연…암 투병 아내에 \"다 나았으면 우리 애 낳자\" (박주호)",
+      "url": "https://m.entertain.naver.com/article/311/0002085161",
+      "source": "엔터 많이 본 뉴스",
+      "category": "연예",
+      "views": 7092,
+      "rank": 13,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "'나혼산'으로 대박 나더니 또 일냈다…서범준, MBC 창사 62주년 다큐 내레이터 발탁",
+      "url": "https://m.entertain.naver.com/article/312/0000786618",
+      "source": "엔터 많이 본 뉴스",
+      "category": "연예",
+      "views": 6547,
+      "rank": 14,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "홍현희♥제이쓴, 결국 이사 고민 \"아들 응급실 行에 요양..아이 먼저\"",
+      "url": "https://m.entertain.naver.com/article/108/0003490833",
+      "source": "엔터 많이 본 뉴스",
+      "category": "연예",
+      "views": 6337,
+      "rank": 15,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "'슈돌'로 사랑받던 하루, 왜 안 보이나 했더니…타블로 \"6살 이후 사진 한 장 없어\"",
+      "url": "https://m.entertain.naver.com/article/213/0001409977",
+      "source": "엔터 많이 본 뉴스",
+      "category": "연예",
+      "views": 6316,
+      "rank": 16,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "카리나 이모 됐다…간호사 친언니 최근 출산 “못 참고 조카 보러 본가에 갔다”",
+      "url": "https://m.entertain.naver.com/article/144/0001152276",
+      "source": "엔터 많이 본 뉴스",
+      "category": "연예",
+      "views": 5699,
+      "rank": 17,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "왕홍 된 임수향, 실물 어떻길래…현지인 몰렸다 \"예뻐요\"",
+      "url": "https://m.entertain.naver.com/article/117/0004128935",
+      "source": "엔터 많이 본 뉴스",
+      "category": "연예",
+      "views": 5314,
+      "rank": 18,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "만삭女, 승리 와이프 아니었다…온라인 달군 '가짜뉴스'",
+      "url": "https://m.entertain.naver.com/article/117/0004128978",
+      "source": "엔터 많이 본 뉴스",
+      "category": "연예",
+      "views": 5303,
+      "rank": 19,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "\"얼굴이 아깝다\"…21년만 재결합 '핑클', 뜻밖의 스타일링 '혹평'",
+      "url": "https://m.entertain.naver.com/article/445/0000494334",
+      "source": "엔터 많이 본 뉴스",
+      "category": "연예",
+      "views": 5203,
+      "rank": 20,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "카리나, 한 줌 허리에 반전 볼륨 산타걸 변신…뼈말라 저리가라",
+      "url": "https://m.entertain.naver.com/article/076/0004470569",
+      "source": "엔터 많이 본 뉴스",
+      "category": "연예",
+      "views": 4519,
+      "rank": 21,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "윤기원, 부산 출신 ♥아내 난방비 40만원…\"집에서 겉옷 입으라고\" (동치미)",
+      "url": "https://m.entertain.naver.com/article/312/0000786622",
+      "source": "엔터 많이 본 뉴스",
+      "category": "연예",
+      "views": 4455,
+      "rank": 22,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "“AOA 지민이라고?” 속옷 노출 하루 만에 딴 사람 됐다…무슨 일이?",
+      "url": "https://m.entertain.naver.com/article/468/0001284122",
+      "source": "엔터 많이 본 뉴스",
+      "category": "연예",
+      "views": 4053,
+      "rank": 23,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "팔짱 낀 바다·슈…S.E.S. 데뷔 29주년, 유진이 불화설 선 그었다",
+      "url": "https://m.entertain.naver.com/article/440/0000054513",
+      "source": "엔터 많이 본 뉴스",
+      "category": "연예",
+      "views": 3910,
+      "rank": 24,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "카리나, 허벅지 굵기가 어때서?‥역대급 산타걸 변신에 또 외모 품평",
+      "url": "https://m.entertain.naver.com/article/112/0003814714",
+      "source": "엔터 많이 본 뉴스",
+      "category": "연예",
+      "views": 3857,
+      "rank": 25,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "'강석우 딸' 강다은 맞아? \"어떻게 해도 예뻐\"..물오른 미모",
+      "url": "https://m.entertain.naver.com/article/076/0004470502",
+      "source": "엔터 많이 본 뉴스",
+      "category": "연예",
+      "views": 3710,
+      "rank": 26,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "승리 20대 아내라며 퍼진 만삭 사진…사실 아닌 것으로 드러나",
+      "url": "https://m.entertain.naver.com/article/144/0001152291",
+      "source": "엔터 많이 본 뉴스",
+      "category": "연예",
+      "views": 3147,
+      "rank": 27,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "항암치료에 피부 벗겨지고 근손실까지…차현승, 1년만에 되찾은 ‘식스팩’",
+      "url": "https://m.entertain.naver.com/article/468/0001284019",
+      "source": "엔터 많이 본 뉴스",
+      "category": "연예",
+      "views": 3140,
+      "rank": 28,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "마마무 솔라, 미국서 묻지마 폭행 피해 고백‥매니저 없었다면 아찔(아형)",
+      "url": "https://m.entertain.naver.com/article/609/0001192165",
+      "source": "엔터 많이 본 뉴스",
+      "category": "연예",
+      "views": 3055,
+      "rank": 29,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "서인영, 후배들 인사 태도에 여전히 단호…\"너 나 모르니? 외국에서 왔어?\"",
+      "url": "https://m.entertain.naver.com/article/311/0002085121",
+      "source": "엔터 많이 본 뉴스",
+      "category": "연예",
+      "views": 2740,
+      "rank": 30,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "“40대 이상은 후드티·아이폰 금지, 성수도 오지마”…도 넘은 ‘영포티’ 조롱",
+      "url": "https://n.news.naver.com/article/009/0005770362?ntype=RANKING",
+      "source": "[폴백] 스포츠 랭킹",
+      "category": "스포츠",
+      "views": 0,
+      "rank": 1,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "한우보다 비싸졌다는 ‘이 생선’…10마리에 6만원, ‘말짱 金’ 도루묵",
+      "url": "https://n.news.naver.com/article/009/0005770403?ntype=RANKING",
+      "source": "[폴백] 스포츠 랭킹",
+      "category": "스포츠",
+      "views": 0,
+      "rank": 2,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "“이게 장난으로 보이냐”…화장실 갔다가 분노, 요즘 아이들 사이에 유행?",
+      "url": "https://n.news.naver.com/article/009/0005770395?ntype=RANKING",
+      "source": "[폴백] 스포츠 랭킹",
+      "category": "스포츠",
+      "views": 0,
+      "rank": 3,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "“암 아닙니다” 믿었는데 1년 뒤 폐암 4기…의사 3억대 배상 판결",
+      "url": "https://n.news.naver.com/article/009/0005770343?ntype=RANKING",
+      "source": "[폴백] 스포츠 랭킹",
+      "category": "스포츠",
+      "views": 0,
+      "rank": 4,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "“선착순 60% 할인” 새벽부터 줄섰다…역대급 블프 실상은 ‘짠물소비’",
+      "url": "https://n.news.naver.com/article/009/0005770367?ntype=RANKING",
+      "source": "[폴백] 스포츠 랭킹",
+      "category": "스포츠",
+      "views": 0,
+      "rank": 5,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "'그루밍 성착취' 의혹 유명 심리상담사‥대법 \"상담윤리 어겨 배상책임\"",
+      "url": "https://n.news.naver.com/article/214/0001538722?ntype=RANKING",
+      "source": "[폴백] 스포츠 랭킹",
+      "category": "스포츠",
+      "views": 0,
+      "rank": 6,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "이 대통령 \"핵심지 부동산 놀랄정도 떨어져‥전월세 장기적 안정\"",
+      "url": "https://n.news.naver.com/article/214/0001538752?ntype=RANKING",
+      "source": "[폴백] 스포츠 랭킹",
+      "category": "스포츠",
+      "views": 0,
+      "rank": 7,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "\"안하는 X는 뭐냐, 다시 해!\"‥'시의원 갑질' 분노 들끓자 해명이",
+      "url": "https://n.news.naver.com/article/214/0001538749?ntype=RANKING",
+      "source": "[폴백] 스포츠 랭킹",
+      "category": "스포츠",
+      "views": 0,
+      "rank": 8,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "여당 의원 152명 '당내 갈등 중단' 성명‥김민석·정청래는 불참",
+      "url": "https://n.news.naver.com/article/214/0001538748?ntype=RANKING",
+      "source": "[폴백] 스포츠 랭킹",
+      "category": "스포츠",
+      "views": 0,
+      "rank": 9,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "술병 '와장창' 활주로 '흔들' 주말 아침 LA 뒤흔든 지진",
+      "url": "https://n.news.naver.com/article/214/0001538739?ntype=RANKING",
+      "source": "[폴백] 스포츠 랭킹",
+      "category": "스포츠",
+      "views": 0,
+      "rank": 10,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "건강검진서 폐암 놓친 의사…3억5천만원 이상 배상 판결",
+      "url": "https://n.news.naver.com/article/001/0016469221?ntype=RANKING",
+      "source": "[폴백] 스포츠 랭킹",
+      "category": "스포츠",
+      "views": 0,
+      "rank": 11,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "\"로또 3등 됐는데 왜 안 샀어요\"…51억원 챙긴 사기 일당",
+      "url": "https://n.news.naver.com/article/001/0016469156?ntype=RANKING",
+      "source": "[폴백] 스포츠 랭킹",
+      "category": "스포츠",
+      "views": 0,
+      "rank": 12,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "최태원 9천440억원 지급 제안에도 화해 거부…노소영 속내는",
+      "url": "https://n.news.naver.com/article/001/0016469475?ntype=RANKING",
+      "source": "[폴백] 스포츠 랭킹",
+      "category": "스포츠",
+      "views": 0,
+      "rank": 13,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "설악산 실종 80대 탐방객…영하 추위 속 하룻밤 만에 구조",
+      "url": "https://n.news.naver.com/article/001/0016469336?ntype=RANKING",
+      "source": "[폴백] 스포츠 랭킹",
+      "category": "스포츠",
+      "views": 0,
+      "rank": 14,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "이용철, 새 사법제도 첫 법무장관…\"진정한 개혁 완성\" 가능할까",
+      "url": "https://n.news.naver.com/article/001/0016469602?ntype=RANKING",
+      "source": "[폴백] 스포츠 랭킹",
+      "category": "스포츠",
+      "views": 0,
+      "rank": 15,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "\"남자친구를 샌드백처럼\" 미녀 킥복서 체포…\"주먹 휘두르고, 배 걷어차고\" 충격",
+      "url": "https://n.news.naver.com/article/055/0001406683?ntype=RANKING",
+      "source": "[폴백] 스포츠 랭킹",
+      "category": "스포츠",
+      "views": 0,
+      "rank": 16,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "'한밤 소집' DL…\"회장 기분 따라 마구잡이 해고\" 잇단 제보",
+      "url": "https://n.news.naver.com/article/055/0001406685?ntype=RANKING",
+      "source": "[폴백] 스포츠 랭킹",
+      "category": "스포츠",
+      "views": 0,
+      "rank": 17,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "이 대통령 \"핵심지 부동산 놀랄 정도 떨어져…전월세 장기적 안정\"",
+      "url": "https://n.news.naver.com/article/055/0001406700?ntype=RANKING",
+      "source": "[폴백] 스포츠 랭킹",
+      "category": "스포츠",
+      "views": 0,
+      "rank": 18,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "20살 연상의 이별 통보에 \"같이 죽자\"…와인병 들더니",
+      "url": "https://n.news.naver.com/article/055/0001406695?ntype=RANKING",
+      "source": "[폴백] 스포츠 랭킹",
+      "category": "스포츠",
+      "views": 0,
+      "rank": 19,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "폐가 마대자루 열자 시신…'다둥이 부부' 충격 검색 기록",
+      "url": "https://n.news.naver.com/article/055/0001406613?ntype=RANKING",
+      "source": "[폴백] 스포츠 랭킹",
+      "category": "스포츠",
+      "views": 0,
+      "rank": 20,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "한국에 와서 펑펑 울었던 ‘금수저’ 소년…긴 기다림 끝에 일본 바둑의 희망으로 우뚝",
+      "url": "https://n.news.naver.com/article/032/0003485695?ntype=RANKING",
+      "source": "[폴백] 스포츠 랭킹",
+      "category": "스포츠",
+      "views": 0,
+      "rank": 21,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "‘뻔뻔한 화려함’으로 세계를 홀렸다, ‘재혼 황후’가 연 K로판 시대···신민아 “시즌2? 제가 없으면 안 되겠죠”",
+      "url": "https://n.news.naver.com/article/032/0003485686?ntype=RANKING",
+      "source": "[폴백] 스포츠 랭킹",
+      "category": "스포츠",
+      "views": 0,
+      "rank": 22,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "한동훈, 국힘 제명 징계에 “무효 소송·가처분 신청할 것”",
+      "url": "https://n.news.naver.com/article/032/0003485683?ntype=RANKING",
+      "source": "[폴백] 스포츠 랭킹",
+      "category": "스포츠",
+      "views": 0,
+      "rank": 23,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "“스마트안경 벗어달라고 요구해도 되나요?”···기밀 유출 우려부터 직장 내 신뢰까지 위협",
+      "url": "https://n.news.naver.com/article/032/0003485679?ntype=RANKING",
+      "source": "[폴백] 스포츠 랭킹",
+      "category": "스포츠",
+      "views": 0,
+      "rank": 24,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "“러시안 ‘굴’렛” 굴 먹고 노로바이러스로 고생…취약한 혈액형은 따로 있다",
+      "url": "https://n.news.naver.com/article/032/0003485650?ntype=RANKING",
+      "source": "[폴백] 스포츠 랭킹",
+      "category": "스포츠",
+      "views": 0,
+      "rank": 25,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "현대차 AI부터 대한항공 무인기까지…국민성장펀드 4.3조 지원",
+      "url": "https://n.news.naver.com/article/648/0000053076?ntype=RANKING",
+      "source": "[폴백] 스포츠 랭킹",
+      "category": "스포츠",
+      "views": 0,
+      "rank": 26,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "내년부터 '시총' 상폐 기준 → '시총+이익'으로 개정",
+      "url": "https://n.news.naver.com/article/648/0000053078?ntype=RANKING",
+      "source": "[폴백] 스포츠 랭킹",
+      "category": "스포츠",
+      "views": 0,
+      "rank": 27,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "예금금리 3.6%대 제자리…변동형 주담대 7% 가나",
+      "url": "https://n.news.naver.com/article/648/0000053069?ntype=RANKING",
+      "source": "[폴백] 스포츠 랭킹",
+      "category": "스포츠",
+      "views": 0,
+      "rank": 28,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "머리카락보다 작은 알갱이로 화면을?…삼성D가 주목한 '이 소자' 뭐길래",
+      "url": "https://n.news.naver.com/article/648/0000053081?ntype=RANKING",
+      "source": "[폴백] 스포츠 랭킹",
+      "category": "스포츠",
+      "views": 0,
+      "rank": 29,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "반도체가 끌어올린 4.1% 성장…금리 부담도 커졌다",
+      "url": "https://n.news.naver.com/article/648/0000053080?ntype=RANKING",
+      "source": "[폴백] 스포츠 랭킹",
+      "category": "스포츠",
+      "views": 0,
+      "rank": 30,
+      "channel": "정보주는하마"
+    }
+  ],
+  "channels": {
+    "정보주는하마": {
+      "article_count": 60,
+      "topics": [
+        {
+          "title": "\"이혼 결혼 상대가 누구?\" 화제의 결혼 발표 스타 TOP10",
+          "angle_type": "결혼·이혼",
+          "article_count": 6,
+          "source_article": "'이범수와 이혼' 이윤진, 당근마켓서 '압구정 아파트' 샀다…\"집값 너무 올라\"",
+          "source_url": "https://m.entertain.naver.com/article/117/0004128922",
+          "source_name": "엔터 많이 본 뉴스",
+          "related_names": [
+            "이혼",
+            "임신",
+            "이범수",
+            "이윤진",
+            "당근마"
+          ],
+          "template": "결혼 화제",
+          "score": 7.1,
+          "dup_check": {
+            "is_duplicate": false,
+            "status": "통과",
+            "matched_title": "",
+            "matched_views": 0,
+            "reason": ""
+          },
+          "table": {
+            "headers": [
+              "이름",
+              "배우자",
+              "결혼 시점",
+              "화제 포인트"
+            ]
+          },
+          "channel": "정보주는하마"
+        },
+        {
+          "title": "\"폐암, 자산이 이 정도였다고?\" 연예인 숨은 자산 서열 TOP10",
+          "angle_type": "자산·몸값",
+          "article_count": 7,
+          "source_article": "“암 아닙니다” 믿었는데 1년 뒤 폐암 4기…의사 3억대 배상 판결",
+          "source_url": "https://n.news.naver.com/article/009/0005770343?ntype=RANKING",
+          "source_name": "[폴백] 스포츠 랭킹",
+          "related_names": [
+            "폐암",
+            "의사",
+            "배상",
+            "판결",
+            "핵심지"
+          ],
+          "template": "자산 서열",
+          "score": 7.0,
+          "dup_check": {
+            "is_duplicate": false,
+            "status": "통과",
+            "matched_title": "",
+            "matched_views": 0,
+            "reason": ""
+          },
+          "table": {
+            "headers": [
+              "이름",
+              "주요 수입원",
+              "추정 자산",
+              "자산 특이점"
+            ]
+          },
+          "channel": "정보주는하마"
+        },
+        {
+          "title": "\"아들이랑 형제였다고?\" 놀라운 연예계 가족 TOP10",
+          "angle_type": "가족·혈연",
+          "article_count": 3,
+          "source_article": "약 먹여서 강간 해놓고 뻔뻔하네…'라이어' 유연석, 아들 학폭 사고에 서현진 증오",
+          "source_url": "https://m.entertain.naver.com/article/312/0000786631",
+          "source_name": "엔터 많이 본 뉴스",
+          "related_names": [
+            "아들",
+            "먹여서",
+            "강간",
+            "해놓고",
+            "뻔뻔하"
+          ],
+          "template": "동갑내기",
+          "score": 6.3,
+          "dup_check": {
+            "is_duplicate": false,
+            "status": "통과",
+            "matched_title": "",
+            "matched_views": 0,
+            "reason": ""
+          },
+          "table": {
+            "headers": [
+              "이름",
+              "나이",
+              "대표작",
+              "현재 활동"
+            ]
+          },
+          "channel": "정보주는하마"
+        },
+        {
+          "title": "\"죽을 고비 넘기고 돌아왔다\" 투병 이겨낸 스타 TOP10",
+          "angle_type": "투병·건강",
+          "article_count": 4,
+          "source_article": "박주호, 넷째 갖게 된 뭉클한 사연…암 투병 아내에 \"다 나았으면 우리 애 낳자\" (박주호)",
+          "source_url": "https://m.entertain.naver.com/article/311/0002085161",
+          "source_name": "엔터 많이 본 뉴스",
+          "related_names": [
+            "박주호",
+            "폐암",
+            "의사",
+            "배상",
+            "판결"
+          ],
+          "template": "투병 극복",
+          "score": 6.0,
+          "dup_check": {
+            "is_duplicate": false,
+            "status": "통과",
+            "matched_title": "",
+            "matched_views": 0,
+            "reason": ""
+          },
+          "table": {
+            "headers": [
+              "이름",
+              "투병 질환",
+              "공백기",
+              "복귀 작품"
+            ]
+          },
+          "channel": "정보주는하마"
+        },
+        {
+          "title": "\"올해 대체 무슨 일이\" 팬들 충격 받은 스타 TOP10",
+          "angle_type": "논란·사건",
+          "article_count": 2,
+          "source_article": "\"안하는 X는 뭐냐, 다시 해!\"‥'시의원 갑질' 분노 들끓자 해명이",
+          "source_url": "https://n.news.naver.com/article/214/0001538749?ntype=RANKING",
+          "source_name": "[폴백] 스포츠 랭킹",
+          "related_names": [
+            "안하는",
+            "뭐냐",
+            "시의원",
+            "갑질",
+            "들끓자"
+          ],
+          "template": "논란 집합",
+          "score": 6.0,
+          "dup_check": {
+            "is_duplicate": false,
+            "status": "통과",
+            "matched_title": "",
+            "matched_views": 0,
+            "reason": ""
+          },
+          "table": {
+            "headers": [
+              "이름",
+              "소속·직업",
+              "논란 내용",
+              "현재 상황"
+            ]
+          },
+          "channel": "정보주는하마"
+        },
+        {
+          "title": "\"카리나\" 관련 화제 스타 TOP10",
+          "angle_type": "👤 카리나",
+          "article_count": 4,
+          "source_article": "\"카리나 간호사 친언니, 직장서 동생 몰라\" 카리나, 이모 됐다..\"진짜 예쁘게 생겨\"",
+          "source_url": "https://m.entertain.naver.com/article/109/0005646691",
+          "source_name": "엔터 많이 본 뉴스",
+          "related_names": [
+            "카리나"
+          ],
+          "template": "인맥",
+          "score": 6.0,
+          "dup_check": {
+            "is_duplicate": false,
+            "status": "통과",
+            "matched_title": "",
+            "matched_views": 0,
+            "reason": ""
+          },
+          "table": {
+            "headers": [
+              "이름",
+              "분류",
+              "이슈 내용",
+              "현재 상황"
+            ]
+          },
+          "channel": "정보주는하마"
+        },
+        {
+          "title": "\"승리\" 관련 화제 스타 TOP10",
+          "angle_type": "👤 승리",
+          "article_count": 3,
+          "source_article": "'임신 8개월' 승리 20대 아내, 초음파 들고 얼굴 직접 공개?..AI 조작설도 등장",
+          "source_url": "https://m.entertain.naver.com/article/109/0005646581",
+          "source_name": "엔터 많이 본 뉴스",
+          "related_names": [
+            "승리"
+          ],
+          "template": "인맥",
+          "score": 6.0,
+          "dup_check": {
+            "is_duplicate": false,
+            "status": "통과",
+            "matched_title": "",
+            "matched_views": 0,
+            "reason": ""
+          },
+          "table": {
+            "headers": [
+              "이름",
+              "분류",
+              "이슈 내용",
+              "현재 상황"
+            ]
+          },
+          "channel": "정보주는하마"
+        }
+      ],
+      "keyword_freq": [
+        [
+          "카리나",
+          4
+        ],
+        [
+          "승리",
+          3
+        ],
+        [
+          "이혼",
+          2
+        ],
+        [
+          "임신",
+          2
+        ],
+        [
+          "아내",
+          2
+        ],
+        [
+          "아들",
+          2
+        ],
+        [
+          "이모",
+          2
+        ],
+        [
+          "친언니",
+          2
+        ],
+        [
+          "간호사",
+          2
+        ],
+        [
+          "무슨",
+          2
+        ],
+        [
+          "핑클",
+          2
+        ],
+        [
+          "고백",
+          2
+        ],
+        [
+          "뜻밖의",
+          2
+        ],
+        [
+          "없어",
+          2
+        ],
+        [
+          "주년",
+          2
+        ],
+        [
+          "하루",
+          2
+        ],
+        [
+          "만삭",
+          2
+        ],
+        [
+          "산타걸",
+          2
+        ],
+        [
+          "만원",
+          2
+        ],
+        [
+          "역대급",
+          2
+        ]
+      ],
+      "name_freq": [
+        [
+          "카리나",
+          4
+        ],
+        [
+          "승리",
+          3
+        ],
+        [
+          "이혼",
+          2
+        ],
+        [
+          "임신",
+          2
+        ],
+        [
+          "아내",
+          2
+        ],
+        [
+          "아들",
+          2
+        ],
+        [
+          "이모",
+          2
+        ],
+        [
+          "친언니",
+          2
+        ],
+        [
+          "간호사",
+          2
+        ],
+        [
+          "무슨",
+          2
+        ],
+        [
+          "핑클",
+          2
+        ],
+        [
+          "고백",
+          2
+        ],
+        [
+          "뜻밖의",
+          2
+        ],
+        [
+          "없어",
+          2
+        ],
+        [
+          "주년",
+          2
+        ]
+      ],
+      "angle_scores": [
+        [
+          "자산·몸값",
+          7
+        ],
+        [
+          "논란·사건",
+          2
+        ],
+        [
+          "결혼·이혼",
+          6
+        ],
+        [
+          "투병·건강",
+          4
+        ],
+        [
+          "가족·혈연",
+          3
+        ]
+      ]
+    },
+    "초구딱": {
+      "article_count": 0,
+      "topics": [],
+      "keyword_freq": [],
+      "name_freq": [],
+      "angle_scores": []
+    }
+  },
+  "topics": [
+    {
+      "title": "\"이혼 결혼 상대가 누구?\" 화제의 결혼 발표 스타 TOP10",
+      "angle_type": "결혼·이혼",
+      "article_count": 6,
+      "source_article": "'이범수와 이혼' 이윤진, 당근마켓서 '압구정 아파트' 샀다…\"집값 너무 올라\"",
+      "source_url": "https://m.entertain.naver.com/article/117/0004128922",
+      "source_name": "엔터 많이 본 뉴스",
+      "related_names": [
+        "이혼",
+        "임신",
+        "이범수",
+        "이윤진",
+        "당근마"
+      ],
+      "template": "결혼 화제",
+      "score": 7.1,
+      "dup_check": {
+        "is_duplicate": false,
+        "status": "통과",
+        "matched_title": "",
+        "matched_views": 0,
+        "reason": ""
+      },
+      "table": {
+        "headers": [
+          "이름",
+          "배우자",
+          "결혼 시점",
+          "화제 포인트"
+        ]
+      },
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "\"폐암, 자산이 이 정도였다고?\" 연예인 숨은 자산 서열 TOP10",
+      "angle_type": "자산·몸값",
+      "article_count": 7,
+      "source_article": "“암 아닙니다” 믿었는데 1년 뒤 폐암 4기…의사 3억대 배상 판결",
+      "source_url": "https://n.news.naver.com/article/009/0005770343?ntype=RANKING",
+      "source_name": "[폴백] 스포츠 랭킹",
+      "related_names": [
+        "폐암",
+        "의사",
+        "배상",
+        "판결",
+        "핵심지"
+      ],
+      "template": "자산 서열",
+      "score": 7.0,
+      "dup_check": {
+        "is_duplicate": false,
+        "status": "통과",
+        "matched_title": "",
+        "matched_views": 0,
+        "reason": ""
+      },
+      "table": {
+        "headers": [
+          "이름",
+          "주요 수입원",
+          "추정 자산",
+          "자산 특이점"
+        ]
+      },
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "\"아들이랑 형제였다고?\" 놀라운 연예계 가족 TOP10",
+      "angle_type": "가족·혈연",
+      "article_count": 3,
+      "source_article": "약 먹여서 강간 해놓고 뻔뻔하네…'라이어' 유연석, 아들 학폭 사고에 서현진 증오",
+      "source_url": "https://m.entertain.naver.com/article/312/0000786631",
+      "source_name": "엔터 많이 본 뉴스",
+      "related_names": [
+        "아들",
+        "먹여서",
+        "강간",
+        "해놓고",
+        "뻔뻔하"
+      ],
+      "template": "동갑내기",
+      "score": 6.3,
+      "dup_check": {
+        "is_duplicate": false,
+        "status": "통과",
+        "matched_title": "",
+        "matched_views": 0,
+        "reason": ""
+      },
+      "table": {
+        "headers": [
+          "이름",
+          "나이",
+          "대표작",
+          "현재 활동"
+        ]
+      },
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "\"죽을 고비 넘기고 돌아왔다\" 투병 이겨낸 스타 TOP10",
+      "angle_type": "투병·건강",
+      "article_count": 4,
+      "source_article": "박주호, 넷째 갖게 된 뭉클한 사연…암 투병 아내에 \"다 나았으면 우리 애 낳자\" (박주호)",
+      "source_url": "https://m.entertain.naver.com/article/311/0002085161",
+      "source_name": "엔터 많이 본 뉴스",
+      "related_names": [
+        "박주호",
+        "폐암",
+        "의사",
+        "배상",
+        "판결"
+      ],
+      "template": "투병 극복",
+      "score": 6.0,
+      "dup_check": {
+        "is_duplicate": false,
+        "status": "통과",
+        "matched_title": "",
+        "matched_views": 0,
+        "reason": ""
+      },
+      "table": {
+        "headers": [
+          "이름",
+          "투병 질환",
+          "공백기",
+          "복귀 작품"
+        ]
+      },
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "\"올해 대체 무슨 일이\" 팬들 충격 받은 스타 TOP10",
+      "angle_type": "논란·사건",
+      "article_count": 2,
+      "source_article": "\"안하는 X는 뭐냐, 다시 해!\"‥'시의원 갑질' 분노 들끓자 해명이",
+      "source_url": "https://n.news.naver.com/article/214/0001538749?ntype=RANKING",
+      "source_name": "[폴백] 스포츠 랭킹",
+      "related_names": [
+        "안하는",
+        "뭐냐",
+        "시의원",
+        "갑질",
+        "들끓자"
+      ],
+      "template": "논란 집합",
+      "score": 6.0,
+      "dup_check": {
+        "is_duplicate": false,
+        "status": "통과",
+        "matched_title": "",
+        "matched_views": 0,
+        "reason": ""
+      },
+      "table": {
+        "headers": [
+          "이름",
+          "소속·직업",
+          "논란 내용",
+          "현재 상황"
+        ]
+      },
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "\"카리나\" 관련 화제 스타 TOP10",
+      "angle_type": "👤 카리나",
+      "article_count": 4,
+      "source_article": "\"카리나 간호사 친언니, 직장서 동생 몰라\" 카리나, 이모 됐다..\"진짜 예쁘게 생겨\"",
+      "source_url": "https://m.entertain.naver.com/article/109/0005646691",
+      "source_name": "엔터 많이 본 뉴스",
+      "related_names": [
+        "카리나"
+      ],
+      "template": "인맥",
+      "score": 6.0,
+      "dup_check": {
+        "is_duplicate": false,
+        "status": "통과",
+        "matched_title": "",
+        "matched_views": 0,
+        "reason": ""
+      },
+      "table": {
+        "headers": [
+          "이름",
+          "분류",
+          "이슈 내용",
+          "현재 상황"
+        ]
+      },
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "\"승리\" 관련 화제 스타 TOP10",
+      "angle_type": "👤 승리",
+      "article_count": 3,
+      "source_article": "'임신 8개월' 승리 20대 아내, 초음파 들고 얼굴 직접 공개?..AI 조작설도 등장",
+      "source_url": "https://m.entertain.naver.com/article/109/0005646581",
+      "source_name": "엔터 많이 본 뉴스",
+      "related_names": [
+        "승리"
+      ],
+      "template": "인맥",
+      "score": 6.0,
+      "dup_check": {
+        "is_duplicate": false,
+        "status": "통과",
+        "matched_title": "",
+        "matched_views": 0,
+        "reason": ""
+      },
+      "table": {
+        "headers": [
+          "이름",
+          "분류",
+          "이슈 내용",
+          "현재 상황"
+        ]
+      },
+      "channel": "정보주는하마"
+    }
+  ],
+  "all_topics": [
+    {
+      "title": "\"이혼 결혼 상대가 누구?\" 화제의 결혼 발표 스타 TOP10",
+      "angle_type": "결혼·이혼",
+      "article_count": 6,
+      "source_article": "'이범수와 이혼' 이윤진, 당근마켓서 '압구정 아파트' 샀다…\"집값 너무 올라\"",
+      "source_url": "https://m.entertain.naver.com/article/117/0004128922",
+      "source_name": "엔터 많이 본 뉴스",
+      "related_names": [
+        "이혼",
+        "임신",
+        "이범수",
+        "이윤진",
+        "당근마"
+      ],
+      "template": "결혼 화제",
+      "score": 7.1,
+      "dup_check": {
+        "is_duplicate": false,
+        "status": "통과",
+        "matched_title": "",
+        "matched_views": 0,
+        "reason": ""
+      },
+      "table": {
+        "headers": [
+          "이름",
+          "배우자",
+          "결혼 시점",
+          "화제 포인트"
+        ]
+      },
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "\"폐암, 자산이 이 정도였다고?\" 연예인 숨은 자산 서열 TOP10",
+      "angle_type": "자산·몸값",
+      "article_count": 7,
+      "source_article": "“암 아닙니다” 믿었는데 1년 뒤 폐암 4기…의사 3억대 배상 판결",
+      "source_url": "https://n.news.naver.com/article/009/0005770343?ntype=RANKING",
+      "source_name": "[폴백] 스포츠 랭킹",
+      "related_names": [
+        "폐암",
+        "의사",
+        "배상",
+        "판결",
+        "핵심지"
+      ],
+      "template": "자산 서열",
+      "score": 7.0,
+      "dup_check": {
+        "is_duplicate": false,
+        "status": "통과",
+        "matched_title": "",
+        "matched_views": 0,
+        "reason": ""
+      },
+      "table": {
+        "headers": [
+          "이름",
+          "주요 수입원",
+          "추정 자산",
+          "자산 특이점"
+        ]
+      },
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "\"아들이랑 형제였다고?\" 놀라운 연예계 가족 TOP10",
+      "angle_type": "가족·혈연",
+      "article_count": 3,
+      "source_article": "약 먹여서 강간 해놓고 뻔뻔하네…'라이어' 유연석, 아들 학폭 사고에 서현진 증오",
+      "source_url": "https://m.entertain.naver.com/article/312/0000786631",
+      "source_name": "엔터 많이 본 뉴스",
+      "related_names": [
+        "아들",
+        "먹여서",
+        "강간",
+        "해놓고",
+        "뻔뻔하"
+      ],
+      "template": "동갑내기",
+      "score": 6.3,
+      "dup_check": {
+        "is_duplicate": false,
+        "status": "통과",
+        "matched_title": "",
+        "matched_views": 0,
+        "reason": ""
+      },
+      "table": {
+        "headers": [
+          "이름",
+          "나이",
+          "대표작",
+          "현재 활동"
+        ]
+      },
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "\"죽을 고비 넘기고 돌아왔다\" 투병 이겨낸 스타 TOP10",
+      "angle_type": "투병·건강",
+      "article_count": 4,
+      "source_article": "박주호, 넷째 갖게 된 뭉클한 사연…암 투병 아내에 \"다 나았으면 우리 애 낳자\" (박주호)",
+      "source_url": "https://m.entertain.naver.com/article/311/0002085161",
+      "source_name": "엔터 많이 본 뉴스",
+      "related_names": [
+        "박주호",
+        "폐암",
+        "의사",
+        "배상",
+        "판결"
+      ],
+      "template": "투병 극복",
+      "score": 6.0,
+      "dup_check": {
+        "is_duplicate": false,
+        "status": "통과",
+        "matched_title": "",
+        "matched_views": 0,
+        "reason": ""
+      },
+      "table": {
+        "headers": [
+          "이름",
+          "투병 질환",
+          "공백기",
+          "복귀 작품"
+        ]
+      },
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "\"올해 대체 무슨 일이\" 팬들 충격 받은 스타 TOP10",
+      "angle_type": "논란·사건",
+      "article_count": 2,
+      "source_article": "\"안하는 X는 뭐냐, 다시 해!\"‥'시의원 갑질' 분노 들끓자 해명이",
+      "source_url": "https://n.news.naver.com/article/214/0001538749?ntype=RANKING",
+      "source_name": "[폴백] 스포츠 랭킹",
+      "related_names": [
+        "안하는",
+        "뭐냐",
+        "시의원",
+        "갑질",
+        "들끓자"
+      ],
+      "template": "논란 집합",
+      "score": 6.0,
+      "dup_check": {
+        "is_duplicate": false,
+        "status": "통과",
+        "matched_title": "",
+        "matched_views": 0,
+        "reason": ""
+      },
+      "table": {
+        "headers": [
+          "이름",
+          "소속·직업",
+          "논란 내용",
+          "현재 상황"
+        ]
+      },
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "\"카리나\" 관련 화제 스타 TOP10",
+      "angle_type": "👤 카리나",
+      "article_count": 4,
+      "source_article": "\"카리나 간호사 친언니, 직장서 동생 몰라\" 카리나, 이모 됐다..\"진짜 예쁘게 생겨\"",
+      "source_url": "https://m.entertain.naver.com/article/109/0005646691",
+      "source_name": "엔터 많이 본 뉴스",
+      "related_names": [
+        "카리나"
+      ],
+      "template": "인맥",
+      "score": 6.0,
+      "dup_check": {
+        "is_duplicate": false,
+        "status": "통과",
+        "matched_title": "",
+        "matched_views": 0,
+        "reason": ""
+      },
+      "table": {
+        "headers": [
+          "이름",
+          "분류",
+          "이슈 내용",
+          "현재 상황"
+        ]
+      },
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "\"승리\" 관련 화제 스타 TOP10",
+      "angle_type": "👤 승리",
+      "article_count": 3,
+      "source_article": "'임신 8개월' 승리 20대 아내, 초음파 들고 얼굴 직접 공개?..AI 조작설도 등장",
+      "source_url": "https://m.entertain.naver.com/article/109/0005646581",
+      "source_name": "엔터 많이 본 뉴스",
+      "related_names": [
+        "승리"
+      ],
+      "template": "인맥",
+      "score": 6.0,
+      "dup_check": {
+        "is_duplicate": false,
+        "status": "통과",
+        "matched_title": "",
+        "matched_views": 0,
+        "reason": ""
+      },
+      "table": {
+        "headers": [
+          "이름",
+          "분류",
+          "이슈 내용",
+          "현재 상황"
+        ]
+      },
+      "channel": "정보주는하마"
+    }
+  ],
+  "keyword_freq": [
+    [
+      "카리나",
+      4
+    ],
+    [
+      "승리",
+      3
+    ],
+    [
+      "이혼",
+      2
+    ],
+    [
+      "임신",
+      2
+    ],
+    [
+      "아내",
+      2
+    ],
+    [
+      "아들",
+      2
+    ],
+    [
+      "이모",
+      2
+    ],
+    [
+      "친언니",
+      2
+    ],
+    [
+      "간호사",
+      2
+    ],
+    [
+      "무슨",
+      2
+    ],
+    [
+      "핑클",
+      2
+    ],
+    [
+      "고백",
+      2
+    ],
+    [
+      "뜻밖의",
+      2
+    ],
+    [
+      "없어",
+      2
+    ],
+    [
+      "주년",
+      2
+    ],
+    [
+      "하루",
+      2
+    ],
+    [
+      "만삭",
+      2
+    ],
+    [
+      "산타걸",
+      2
+    ],
+    [
+      "만원",
+      2
+    ],
+    [
+      "역대급",
+      2
+    ]
+  ],
+  "name_freq": [
+    [
+      "카리나",
+      4
+    ],
+    [
+      "승리",
+      3
+    ],
+    [
+      "이혼",
+      2
+    ],
+    [
+      "임신",
+      2
+    ],
+    [
+      "아내",
+      2
+    ],
+    [
+      "아들",
+      2
+    ],
+    [
+      "이모",
+      2
+    ],
+    [
+      "친언니",
+      2
+    ],
+    [
+      "간호사",
+      2
+    ],
+    [
+      "무슨",
+      2
+    ],
+    [
+      "핑클",
+      2
+    ],
+    [
+      "고백",
+      2
+    ],
+    [
+      "뜻밖의",
+      2
+    ],
+    [
+      "없어",
+      2
+    ],
+    [
+      "주년",
+      2
+    ]
+  ],
+  "total_topics_generated": 7,
+  "valid_topics": 7,
+  "excluded_duplicates": 0
+}
