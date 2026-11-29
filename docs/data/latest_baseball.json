@@ -1,5 +1,5 @@
 {
-  "scan_time": "2026-11-29 08:20:13",
+  "scan_time": "2026-11-29 13:57:40",
   "scanner_version": "v4.0",
   "source_stats": {
     "엔터 많이 본 뉴스": 30,
@@ -9,27 +9,331 @@
     "[폴백] 스포츠 랭킹": 30,
     "DC 연예인 갤러리": 0,
     "DC 국내야구 갤러리": 0,
-    "MLB파크 불펜": 0
+    "MLB파크 불펜": 30
   },
-  "total_articles": 60,
-  "articles": [],
+  "total_articles": 89,
+  "articles": [
+    {
+      "title": "유명세 타자 책값 1만2000원 올리려 한 리트 만점자",
+      "url": "https://n.news.naver.com/article/005/0001888021?ntype=RANKING",
+      "source": "[폴백] 스포츠 랭킹",
+      "category": "스포츠",
+      "views": 0,
+      "rank": 20,
+      "channel": "초구딱"
+    },
+    {
+      "title": "정치 말머리 위반 처리 및 향후 진행 예정 사항 (23.06.19 시행)",
+      "url": "https://mlbpark.donga.com/mp/b.php?p=1&b=notice&id=202306190000001281",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 0,
+      "rank": 1,
+      "channel": "초구딱"
+    },
+    {
+      "title": "[필독] 뉴스저작물 인용 관련 유의사항 및 가이드 안내",
+      "url": "https://mlbpark.donga.com/mp/b.php?p=1&b=notice&id=202508070000001926",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 0,
+      "rank": 2,
+      "channel": "초구딱"
+    },
+    {
+      "title": "🛠️[업데이트] 해외 접속 장애 조치 관련 안내_260814🛠️",
+      "url": "https://mlbpark.donga.com/mp/b.php?b=notice&id=202608130000002151",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 0,
+      "rank": 3,
+      "channel": "초구딱"
+    },
+    {
+      "title": "[공지] 이미지 업로드 시 불법촬영물등 비교·식별 조치 적용 안내",
+      "url": "https://mlbpark.donga.com/mp/b.php?b=notice&id=202609040000002163",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 0,
+      "rank": 4,
+      "channel": "초구딱"
+    },
+    {
+      "title": "⚾2027 KBO FA 선수명단 확인 바로가기⚾",
+      "url": "https://mlbpark.donga.com/mp/b.php?p=1&b=notice&id=202611260000002205",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 0,
+      "rank": 5,
+      "channel": "초구딱"
+    },
+    {
+      "title": "김유정 무기징역 엔딩ㅜ",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202611290120364458&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 0,
+      "rank": 6,
+      "channel": "초구딱"
+    },
+    {
+      "title": "김유정 연기력 원래 잘했나요?",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202611290120364449&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 25,
+      "rank": 7,
+      "channel": "초구딱"
+    },
+    {
+      "title": "30대, 40대 분들도 야동 보시나요?",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202611290120364446&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 16,
+      "rank": 8,
+      "channel": "초구딱"
+    },
+    {
+      "title": "100일  박학기딸 이쁘당",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202611290120364443&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 85,
+      "rank": 9,
+      "channel": "초구딱"
+    },
+    {
+      "title": "이무생 연기가 너무 좋아요",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202611290120364440&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 67,
+      "rank": 10,
+      "channel": "초구딱"
+    },
+    {
+      "title": "축구감독들 거의다 선수빨인게 맞아요 감독능력이란게 한계가 있죠",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202611290120364434&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 32,
+      "rank": 11,
+      "channel": "초구딱"
+    },
+    {
+      "title": "[여배] 베트남 높이 봐라",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202611290120364431&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 62,
+      "rank": 12,
+      "channel": "초구딱"
+    },
+    {
+      "title": "초1 아들이 쉬는시간에도 만화책만 읽는다는데",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202611290120364425&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 59,
+      "rank": 13,
+      "channel": "초구딱"
+    },
+    {
+      "title": "비담 리즈 시절..",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202611290120364419&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 237,
+      "rank": 14,
+      "channel": "초구딱"
+    },
+    {
+      "title": "100일의거짓말 갑자기 말이 안됨 ㅋㅋ",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202611290120364416&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 525,
+      "rank": 15,
+      "channel": "초구딱"
+    },
+    {
+      "title": "[에스파] 카리나.mp4",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202611290120364413&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 106,
+      "rank": 16,
+      "channel": "초구딱"
+    },
+    {
+      "title": "100일의 거짓말 진짜 작가 에휴",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202611290120364410&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 454,
+      "rank": 17,
+      "channel": "초구딱"
+    },
+    {
+      "title": "KBS사극 시즌제 안 되나요?",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202611290120364407&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 53,
+      "rank": 18,
+      "channel": "초구딱"
+    },
+    {
+      "title": "미스터 션샤인 대사 오마주 미쳤네 ㅠㅠ",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202611290120364404&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 281,
+      "rank": 19,
+      "channel": "초구딱"
+    },
+    {
+      "title": "이타쿠라 고 라는 축구선수 어느정도인가요?",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202611290120364401&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 28,
+      "rank": 20,
+      "channel": "초구딱"
+    },
+    {
+      "title": "100일의 거짓말) 김태웅 결국 세상 떠나네요",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202611290120364398&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 181,
+      "rank": 21,
+      "channel": "초구딱"
+    },
+    {
+      "title": "필립은 예수도 아니고",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202611290120364395&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 195,
+      "rank": 22,
+      "channel": "초구딱"
+    },
+    {
+      "title": "100일의거짓말 아 좀 전략적으로 움직이지..",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202611290120364392&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 179,
+      "rank": 23,
+      "channel": "초구딱"
+    },
+    {
+      "title": "덴젤워싱턴  \"배우 영화 대단한거 하나도 없다\"",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202611290120364389&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 80,
+      "rank": 24,
+      "channel": "초구딱"
+    },
+    {
+      "title": "100일. 결국 필립과 가경이 결혼각ㅡㅡ",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202611290120364383&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 371,
+      "rank": 26,
+      "channel": "초구딱"
+    },
+    {
+      "title": "[에스파] 윈터.mp4",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202611290120364380&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 115,
+      "rank": 27,
+      "channel": "초구딱"
+    },
+    {
+      "title": "시험만능주의도 이제 탈피해야죠",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202611290120364368&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 91,
+      "rank": 28,
+      "channel": "초구딱"
+    },
+    {
+      "title": "사실 조선시대에는 주권이라는 개념도 없었는데",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202611290120364365&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=naver.com",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 107,
+      "rank": 29,
+      "channel": "초구딱"
+    },
+    {
+      "title": "진선규 이빨 까느라 5킬은 날려먹네",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202611290120364362&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 291,
+      "rank": 30,
+      "channel": "초구딱"
+    }
+  ],
   "channels": {
     "정보주는하마": {
-      "article_count": 60,
+      "article_count": 59,
       "topics": [
+        {
+          "title": "\"부동산, 자산이 이 정도였다고?\" 연예인 숨은 자산 서열 TOP10",
+          "angle_type": "자산·몸값",
+          "article_count": 6,
+          "source_article": "“로또 3등 당첨 축하합니다” 가짜 문자에 51억 1000만원 뜯겼다",
+          "source_url": "https://n.news.naver.com/article/022/0004178917?ntype=RANKING",
+          "source_name": "[폴백] 스포츠 랭킹",
+          "related_names": [
+            "부동산",
+            "로또",
+            "당첨",
+            "축하합",
+            "니다"
+          ],
+          "template": "자산 서열",
+          "score": 7.5,
+          "dup_check": {
+            "is_duplicate": false,
+            "status": "통과",
+            "matched_title": "",
+            "matched_views": 0,
+            "reason": ""
+          },
+          "table": {
+            "headers": [
+              "이름",
+              "주요 수입원",
+              "추정 자산",
+              "자산 특이점"
+            ]
+          },
+          "channel": "정보주는하마"
+        },
         {
           "title": "\"이혼 결혼 상대가 누구?\" 화제의 결혼 발표 스타 TOP10",
           "angle_type": "결혼·이혼",
-          "article_count": 6,
-          "source_article": "'이범수와 이혼' 이윤진, 당근마켓서 '압구정 아파트' 샀다…\"집값 너무 올라\"",
-          "source_url": "https://m.entertain.naver.com/article/117/0004128922",
+          "article_count": 11,
+          "source_article": "연예계 결혼 소식 또 나왔다…오늘(29일) 깜짝 웨딩마치, 진달래 \"고민 끝에 결정\"",
+          "source_url": "https://m.entertain.naver.com/article/312/0000786680",
           "source_name": "엔터 많이 본 뉴스",
           "related_names": [
             "이혼",
-            "임신",
-            "이범수",
-            "이윤진",
-            "당근마"
+            "결혼",
+            "양홍원",
+            "원현주",
+            "연예계"
           ],
           "template": "결혼 화제",
           "score": 7.1,
@@ -51,18 +355,47 @@
           "channel": "정보주는하마"
         },
         {
-          "title": "\"폐암, 자산이 이 정도였다고?\" 연예인 숨은 자산 서열 TOP10",
-          "angle_type": "자산·몸값",
+          "title": "\"올해 대체 무슨 일이\" 팬들 충격 받은 스타 TOP10",
+          "angle_type": "논란·사건",
+          "article_count": 3,
+          "source_article": "“많이 고쳤다” vs “살 빠진 것” 성형 논란 ‘미스코리아 진’…결국 치아 시술 고백했다",
+          "source_url": "https://m.entertain.naver.com/article/112/0003814744",
+          "source_name": "엔터 많이 본 뉴스",
+          "related_names": [
+            "많이",
+            "고쳤다",
+            "빠진",
+            "성형",
+            "미스코"
+          ],
+          "template": "논란 집합",
+          "score": 7.0,
+          "dup_check": {
+            "is_duplicate": false,
+            "status": "통과",
+            "matched_title": "",
+            "matched_views": 0,
+            "reason": ""
+          },
+          "table": {
+            "headers": [
+              "이름",
+              "소속·직업",
+              "논란 내용",
+              "현재 상황"
+            ]
+          },
+          "channel": "정보주는하마"
+        },
+        {
+          "title": "\"만원 자산이 얼마?\" 만원급 자산가 스타 TOP10",
+          "angle_type": "👤 만원",
           "article_count": 7,
-          "source_article": "“암 아닙니다” 믿었는데 1년 뒤 폐암 4기…의사 3억대 배상 판결",
-          "source_url": "https://n.news.naver.com/article/009/0005770343?ntype=RANKING",
+          "source_article": "삼성전자 1000만원어치 샀다가 457만원 됐다…두 배 올라도 본전 못 찾는 이유",
+          "source_url": "https://n.news.naver.com/article/022/0004178871?ntype=RANKING",
           "source_name": "[폴백] 스포츠 랭킹",
           "related_names": [
-            "폐암",
-            "의사",
-            "배상",
-            "판결",
-            "핵심지"
+            "만원"
           ],
           "template": "자산 서열",
           "score": 7.0,
@@ -84,21 +417,199 @@
           "channel": "정보주는하마"
         },
         {
-          "title": "\"아들이랑 형제였다고?\" 놀라운 연예계 가족 TOP10",
-          "angle_type": "가족·혈연",
+          "title": "\"그때 그 사람, 지금은?\" 근황 궁금한 스타 TOP10",
+          "angle_type": "복귀·근황",
+          "article_count": 2,
+          "source_article": "“양심 터졌네”…‘보복 운전 논란’ 김영광, 한 달 만의 복귀에 네티즌 ‘분노’",
+          "source_url": "https://m.entertain.naver.com/article/468/0001284103",
+          "source_name": "엔터 많이 본 뉴스",
+          "related_names": [
+            "양심",
+            "터졌네",
+            "보복",
+            "운전",
+            "김영광"
+          ],
+          "template": "장기 공백 복귀",
+          "score": 6.6,
+          "dup_check": {
+            "is_duplicate": false,
+            "status": "통과",
+            "matched_title": "",
+            "matched_views": 0,
+            "reason": ""
+          },
+          "table": {
+            "headers": [
+              "이름",
+              "공백 기간",
+              "공백 사유",
+              "복귀 작품"
+            ]
+          },
+          "channel": "정보주는하마"
+        },
+        {
+          "title": "\"집값 결혼설?\" 집값 연애사 총정리",
+          "angle_type": "👤 집값",
           "article_count": 3,
+          "source_article": "'이범수와 이혼' 이윤진, 당근마켓서 '압구정 아파트' 샀다…\"집값 너무 올라\"",
+          "source_url": "https://m.entertain.naver.com/article/117/0004128922",
+          "source_name": "엔터 많이 본 뉴스",
+          "related_names": [
+            "집값"
+          ],
+          "template": "결혼 화제",
+          "score": 6.6,
+          "dup_check": {
+            "is_duplicate": false,
+            "status": "통과",
+            "matched_title": "",
+            "matched_views": 0,
+            "reason": ""
+          },
+          "table": {
+            "headers": [
+              "이름",
+              "배우자",
+              "결혼 시점",
+              "화제 포인트"
+            ]
+          },
+          "channel": "정보주는하마"
+        },
+        {
+          "title": "\"조권 결혼설?\" 조권 연애사 총정리",
+          "angle_type": "👤 조권",
+          "article_count": 3,
+          "source_article": "조권, '양성애자 구용규'와 루머 속 양양서 포착..수영장서 함께 '행복'",
+          "source_url": "https://m.entertain.naver.com/article/108/0003490871",
+          "source_name": "엔터 많이 본 뉴스",
+          "related_names": [
+            "조권"
+          ],
+          "template": "결혼 화제",
+          "score": 6.3,
+          "dup_check": {
+            "is_duplicate": false,
+            "status": "통과",
+            "matched_title": "",
+            "matched_views": 0,
+            "reason": ""
+          },
+          "table": {
+            "headers": [
+              "이름",
+              "배우자",
+              "결혼 시점",
+              "화제 포인트"
+            ]
+          },
+          "channel": "정보주는하마"
+        },
+        {
+          "title": "\"구용규 결혼설?\" 구용규 연애사 총정리",
+          "angle_type": "👤 구용규",
+          "article_count": 3,
+          "source_article": "조권, '양성애자 구용규'와 루머 속 양양서 포착..수영장서 함께 '행복'",
+          "source_url": "https://m.entertain.naver.com/article/108/0003490871",
+          "source_name": "엔터 많이 본 뉴스",
+          "related_names": [
+            "구용규"
+          ],
+          "template": "결혼 화제",
+          "score": 6.3,
+          "dup_check": {
+            "is_duplicate": false,
+            "status": "통과",
+            "matched_title": "",
+            "matched_views": 0,
+            "reason": ""
+          },
+          "table": {
+            "headers": [
+              "이름",
+              "배우자",
+              "결혼 시점",
+              "화제 포인트"
+            ]
+          },
+          "channel": "정보주는하마"
+        },
+        {
+          "title": "\"양성애 결혼설?\" 양성애 연애사 총정리",
+          "angle_type": "👤 양성애",
+          "article_count": 3,
+          "source_article": "조권, '양성애자 구용규'와 루머 속 양양서 포착..수영장서 함께 '행복'",
+          "source_url": "https://m.entertain.naver.com/article/108/0003490871",
+          "source_name": "엔터 많이 본 뉴스",
+          "related_names": [
+            "양성애"
+          ],
+          "template": "결혼 화제",
+          "score": 6.3,
+          "dup_check": {
+            "is_duplicate": false,
+            "status": "통과",
+            "matched_title": "",
+            "matched_views": 0,
+            "reason": ""
+          },
+          "table": {
+            "headers": [
+              "이름",
+              "배우자",
+              "결혼 시점",
+              "화제 포인트"
+            ]
+          },
+          "channel": "정보주는하마"
+        },
+        {
+          "title": "\"더니 결혼설?\" 더니 연애사 총정리",
+          "angle_type": "👤 더니",
+          "article_count": 3,
+          "source_article": "수영, '14년 열애 끝' 결별하더니…대만서 포착된 함박미소",
+          "source_url": "https://m.entertain.naver.com/article/312/0000786652",
+          "source_name": "엔터 많이 본 뉴스",
+          "related_names": [
+            "더니"
+          ],
+          "template": "결혼 화제",
+          "score": 6.3,
+          "dup_check": {
+            "is_duplicate": false,
+            "status": "통과",
+            "matched_title": "",
+            "matched_views": 0,
+            "reason": ""
+          },
+          "table": {
+            "headers": [
+              "이름",
+              "배우자",
+              "결혼 시점",
+              "화제 포인트"
+            ]
+          },
+          "channel": "정보주는하마"
+        },
+        {
+          "title": "\"이 둘이 가족이라고?\" 놀라운 연예계 혈연 TOP10",
+          "angle_type": "가족·혈연",
+          "article_count": 2,
           "source_article": "약 먹여서 강간 해놓고 뻔뻔하네…'라이어' 유연석, 아들 학폭 사고에 서현진 증오",
           "source_url": "https://m.entertain.naver.com/article/312/0000786631",
           "source_name": "엔터 많이 본 뉴스",
           "related_names": [
-            "아들",
             "먹여서",
             "강간",
             "해놓고",
-            "뻔뻔하"
+            "뻔뻔하",
+            "라이어"
           ],
           "template": "동갑내기",
-          "score": 6.3,
+          "score": 6.1,
           "dup_check": {
             "is_duplicate": false,
             "status": "통과",
@@ -125,10 +636,10 @@
           "source_name": "엔터 많이 본 뉴스",
           "related_names": [
             "박주호",
-            "폐암",
-            "의사",
-            "배상",
-            "판결"
+            "넷째",
+            "갖게",
+            "뭉클한",
+            "사연"
           ],
           "template": "투병 극복",
           "score": 6.0,
@@ -150,20 +661,16 @@
           "channel": "정보주는하마"
         },
         {
-          "title": "\"올해 대체 무슨 일이\" 팬들 충격 받은 스타 TOP10",
-          "angle_type": "논란·사건",
-          "article_count": 2,
-          "source_article": "\"안하는 X는 뭐냐, 다시 해!\"‥'시의원 갑질' 분노 들끓자 해명이",
-          "source_url": "https://n.news.naver.com/article/214/0001538749?ntype=RANKING",
-          "source_name": "[폴백] 스포츠 랭킹",
+          "title": "\"하루\" 관련 화제 스타 TOP10",
+          "angle_type": "👤 하루",
+          "article_count": 3,
+          "source_article": "'슈돌'로 사랑받던 하루, 왜 안 보이나 했더니…타블로 \"6살 이후 사진 한 장 없어\"",
+          "source_url": "https://m.entertain.naver.com/article/213/0001409977",
+          "source_name": "엔터 많이 본 뉴스",
           "related_names": [
-            "안하는",
-            "뭐냐",
-            "시의원",
-            "갑질",
-            "들끓자"
+            "하루"
           ],
-          "template": "논란 집합",
+          "template": "인맥",
           "score": 6.0,
           "dup_check": {
             "is_duplicate": false,
@@ -175,8 +682,8 @@
           "table": {
             "headers": [
               "이름",
-              "소속·직업",
-              "논란 내용",
+              "분류",
+              "이슈 내용",
               "현재 상황"
             ]
           },
@@ -185,7 +692,7 @@
         {
           "title": "\"카리나\" 관련 화제 스타 TOP10",
           "angle_type": "👤 카리나",
-          "article_count": 4,
+          "article_count": 3,
           "source_article": "\"카리나 간호사 친언니, 직장서 동생 몰라\" 카리나, 이모 됐다..\"진짜 예쁘게 생겨\"",
           "source_url": "https://m.entertain.naver.com/article/109/0005646691",
           "source_name": "엔터 많이 본 뉴스",
@@ -210,16 +717,257 @@
             ]
           },
           "channel": "정보주는하마"
+        }
+      ],
+      "keyword_freq": [
+        [
+          "만원",
+          7
+        ],
+        [
+          "조권",
+          3
+        ],
+        [
+          "양성애자",
+          3
+        ],
+        [
+          "이혼",
+          3
+        ],
+        [
+          "집값",
+          3
+        ],
+        [
+          "하루",
+          3
+        ],
+        [
+          "카리나",
+          3
+        ],
+        [
+          "결혼",
+          2
+        ],
+        [
+          "포착",
+          2
+        ],
+        [
+          "무슨",
+          2
+        ],
+        [
+          "구용규와",
+          2
+        ],
+        [
+          "없어",
+          2
+        ],
+        [
+          "양홍원",
+          2
+        ],
+        [
+          "개월",
+          2
+        ],
+        [
+          "여성",
+          2
+        ],
+        [
+          "이어",
+          2
+        ],
+        [
+          "진짜",
+          2
+        ],
+        [
+          "배우",
+          2
+        ],
+        [
+          "삼성전자",
+          2
+        ],
+        [
+          "남친",
+          2
+        ]
+      ],
+      "name_freq": [
+        [
+          "만원",
+          7
+        ],
+        [
+          "조권",
+          3
+        ],
+        [
+          "구용규",
+          3
+        ],
+        [
+          "양성애",
+          3
+        ],
+        [
+          "이혼",
+          3
+        ],
+        [
+          "집값",
+          3
+        ],
+        [
+          "더니",
+          3
+        ],
+        [
+          "하루",
+          3
+        ],
+        [
+          "카리나",
+          3
+        ],
+        [
+          "결혼",
+          2
+        ],
+        [
+          "포착",
+          2
+        ],
+        [
+          "수영장",
+          2
+        ],
+        [
+          "무슨",
+          2
+        ],
+        [
+          "없어",
+          2
+        ],
+        [
+          "양홍원",
+          2
+        ]
+      ],
+      "angle_scores": [
+        [
+          "자산·몸값",
+          6
+        ],
+        [
+          "논란·사건",
+          3
+        ],
+        [
+          "결혼·이혼",
+          11
+        ],
+        [
+          "복귀·근황",
+          2
+        ],
+        [
+          "투병·건강",
+          4
+        ],
+        [
+          "가족·혈연",
+          2
+        ]
+      ]
+    },
+    "초구딱": {
+      "article_count": 30,
+      "topics": [
+        {
+          "title": "\"이 기록은 못 깬다\" 역대급 스포츠 기록 TOP10",
+          "angle_type": "스포츠",
+          "article_count": 3,
+          "source_article": "축구감독들 거의다 선수빨인게 맞아요 감독능력이란게 한계가 있죠",
+          "source_url": "https://mlbpark.donga.com/mp/b.php?id=202611290120364434&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+          "source_name": "MLB파크 불펜",
+          "related_names": [
+            "선수명",
+            "바로가",
+            "축구감",
+            "독들",
+            "거의다"
+          ],
+          "template": "스포츠 기록",
+          "score": 6.8,
+          "dup_check": {
+            "is_duplicate": false,
+            "status": "통과",
+            "matched_title": "",
+            "matched_views": 0,
+            "reason": ""
+          },
+          "table": {
+            "headers": [
+              "선수",
+              "소속팀",
+              "기록 내용",
+              "기록 가치"
+            ]
+          },
+          "channel": "초구딱"
         },
         {
-          "title": "\"승리\" 관련 화제 스타 TOP10",
-          "angle_type": "👤 승리",
-          "article_count": 3,
-          "source_article": "'임신 8개월' 승리 20대 아내, 초음파 들고 얼굴 직접 공개?..AI 조작설도 등장",
-          "source_url": "https://m.entertain.naver.com/article/109/0005646581",
-          "source_name": "엔터 많이 본 뉴스",
+          "title": "\"이 둘이 가족이라고?\" 놀라운 연예계 혈연 TOP10",
+          "angle_type": "가족·혈연",
+          "article_count": 2,
+          "source_article": "100일  박학기딸 이쁘당",
+          "source_url": "https://mlbpark.donga.com/mp/b.php?id=202611290120364443&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+          "source_name": "MLB파크 불펜",
           "related_names": [
-            "승리"
+            "박학기",
+            "이쁘당",
+            "아들이",
+            "쉬는시",
+            "간에도"
+          ],
+          "template": "동갑내기",
+          "score": 6.1,
+          "dup_check": {
+            "is_duplicate": false,
+            "status": "통과",
+            "matched_title": "",
+            "matched_views": 0,
+            "reason": ""
+          },
+          "table": {
+            "headers": [
+              "이름",
+              "나이",
+              "대표작",
+              "현재 활동"
+            ]
+          },
+          "channel": "초구딱"
+        },
+        {
+          "title": "\"안내\" 관련 화제 스타 TOP10",
+          "angle_type": "👤 안내",
+          "article_count": 3,
+          "source_article": "[필독] 뉴스저작물 인용 관련 유의사항 및 가이드 안내",
+          "source_url": "https://mlbpark.donga.com/mp/b.php?p=1&b=notice&id=202508070000001926",
+          "source_name": "MLB파크 불펜",
+          "related_names": [
+            "안내"
           ],
           "template": "인맥",
           "score": 6.0,
@@ -238,199 +986,285 @@
               "현재 상황"
             ]
           },
-          "channel": "정보주는하마"
+          "channel": "초구딱"
         }
       ],
       "keyword_freq": [
         [
-          "카리나",
-          4
-        ],
-        [
-          "승리",
+          "안내",
           3
         ],
         [
-          "이혼",
+          "조치",
           2
         ],
         [
-          "임신",
+          "김유정",
           2
         ],
         [
-          "아내",
+          "일의거짓말",
           2
         ],
         [
-          "아들",
+          "에스파",
           2
         ],
         [
-          "이모",
+          "거짓말",
           2
         ],
         [
-          "친언니",
+          "일의",
           2
         ],
         [
-          "간호사",
-          2
+          "유명세",
+          1
         ],
         [
-          "무슨",
-          2
+          "리트",
+          1
         ],
         [
-          "핑클",
-          2
+          "만점자",
+          1
         ],
         [
-          "고백",
-          2
+          "올리려",
+          1
         ],
         [
-          "뜻밖의",
-          2
+          "타자",
+          1
         ],
         [
-          "없어",
-          2
+          "책값",
+          1
         ],
         [
-          "주년",
-          2
+          "위반",
+          1
         ],
         [
-          "하루",
-          2
+          "시행",
+          1
         ],
         [
-          "만삭",
-          2
+          "말머리",
+          1
         ],
         [
-          "산타걸",
-          2
+          "처리",
+          1
         ],
         [
-          "만원",
-          2
+          "사항",
+          1
         ],
         [
-          "역대급",
-          2
+          "향후",
+          1
+        ],
+        [
+          "뉴스저작물",
+          1
         ]
       ],
       "name_freq": [
         [
-          "카리나",
-          4
-        ],
-        [
-          "승리",
+          "안내",
           3
         ],
         [
-          "이혼",
+          "조치",
           2
         ],
         [
-          "임신",
+          "김유정",
           2
         ],
         [
-          "아내",
+          "짓말",
           2
         ],
         [
-          "아들",
+          "일의거",
           2
         ],
         [
-          "이모",
+          "에스파",
           2
         ],
         [
-          "친언니",
+          "거짓말",
           2
         ],
         [
-          "간호사",
+          "일의",
           2
         ],
         [
-          "무슨",
-          2
-        ],
-        [
-          "핑클",
-          2
-        ],
-        [
-          "고백",
-          2
-        ],
-        [
-          "뜻밖의",
-          2
-        ],
-        [
-          "없어",
-          2
-        ],
-        [
-          "주년",
+          "라는",
           2
         ]
       ],
       "angle_scores": [
         [
-          "자산·몸값",
-          7
-        ],
-        [
-          "논란·사건",
-          2
-        ],
-        [
-          "결혼·이혼",
-          6
-        ],
-        [
-          "투병·건강",
-          4
+          "스포츠",
+          3
         ],
         [
           "가족·혈연",
-          3
+          2
         ]
       ]
-    },
-    "초구딱": {
-      "article_count": 0,
-      "topics": [],
-      "keyword_freq": [],
-      "name_freq": [],
-      "angle_scores": []
     }
   },
-  "topics": [],
+  "topics": [
+    {
+      "title": "\"이 기록은 못 깬다\" 역대급 스포츠 기록 TOP10",
+      "angle_type": "스포츠",
+      "article_count": 3,
+      "source_article": "축구감독들 거의다 선수빨인게 맞아요 감독능력이란게 한계가 있죠",
+      "source_url": "https://mlbpark.donga.com/mp/b.php?id=202611290120364434&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source_name": "MLB파크 불펜",
+      "related_names": [
+        "선수명",
+        "바로가",
+        "축구감",
+        "독들",
+        "거의다"
+      ],
+      "template": "스포츠 기록",
+      "score": 6.8,
+      "dup_check": {
+        "is_duplicate": false,
+        "status": "통과",
+        "matched_title": "",
+        "matched_views": 0,
+        "reason": ""
+      },
+      "table": {
+        "headers": [
+          "선수",
+          "소속팀",
+          "기록 내용",
+          "기록 가치"
+        ]
+      },
+      "channel": "초구딱"
+    },
+    {
+      "title": "\"이 둘이 가족이라고?\" 놀라운 연예계 혈연 TOP10",
+      "angle_type": "가족·혈연",
+      "article_count": 2,
+      "source_article": "100일  박학기딸 이쁘당",
+      "source_url": "https://mlbpark.donga.com/mp/b.php?id=202611290120364443&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source_name": "MLB파크 불펜",
+      "related_names": [
+        "박학기",
+        "이쁘당",
+        "아들이",
+        "쉬는시",
+        "간에도"
+      ],
+      "template": "동갑내기",
+      "score": 6.1,
+      "dup_check": {
+        "is_duplicate": false,
+        "status": "통과",
+        "matched_title": "",
+        "matched_views": 0,
+        "reason": ""
+      },
+      "table": {
+        "headers": [
+          "이름",
+          "나이",
+          "대표작",
+          "현재 활동"
+        ]
+      },
+      "channel": "초구딱"
+    },
+    {
+      "title": "\"안내\" 관련 화제 스타 TOP10",
+      "angle_type": "👤 안내",
+      "article_count": 3,
+      "source_article": "[필독] 뉴스저작물 인용 관련 유의사항 및 가이드 안내",
+      "source_url": "https://mlbpark.donga.com/mp/b.php?p=1&b=notice&id=202508070000001926",
+      "source_name": "MLB파크 불펜",
+      "related_names": [
+        "안내"
+      ],
+      "template": "인맥",
+      "score": 6.0,
+      "dup_check": {
+        "is_duplicate": false,
+        "status": "통과",
+        "matched_title": "",
+        "matched_views": 0,
+        "reason": ""
+      },
+      "table": {
+        "headers": [
+          "이름",
+          "분류",
+          "이슈 내용",
+          "현재 상황"
+        ]
+      },
+      "channel": "초구딱"
+    }
+  ],
   "all_topics": [
+    {
+      "title": "\"부동산, 자산이 이 정도였다고?\" 연예인 숨은 자산 서열 TOP10",
+      "angle_type": "자산·몸값",
+      "article_count": 6,
+      "source_article": "“로또 3등 당첨 축하합니다” 가짜 문자에 51억 1000만원 뜯겼다",
+      "source_url": "https://n.news.naver.com/article/022/0004178917?ntype=RANKING",
+      "source_name": "[폴백] 스포츠 랭킹",
+      "related_names": [
+        "부동산",
+        "로또",
+        "당첨",
+        "축하합",
+        "니다"
+      ],
+      "template": "자산 서열",
+      "score": 7.5,
+      "dup_check": {
+        "is_duplicate": false,
+        "status": "통과",
+        "matched_title": "",
+        "matched_views": 0,
+        "reason": ""
+      },
+      "table": {
+        "headers": [
+          "이름",
+          "주요 수입원",
+          "추정 자산",
+          "자산 특이점"
+        ]
+      },
+      "channel": "정보주는하마"
+    },
     {
       "title": "\"이혼 결혼 상대가 누구?\" 화제의 결혼 발표 스타 TOP10",
       "angle_type": "결혼·이혼",
-      "article_count": 6,
-      "source_article": "'이범수와 이혼' 이윤진, 당근마켓서 '압구정 아파트' 샀다…\"집값 너무 올라\"",
-      "source_url": "https://m.entertain.naver.com/article/117/0004128922",
+      "article_count": 11,
+      "source_article": "연예계 결혼 소식 또 나왔다…오늘(29일) 깜짝 웨딩마치, 진달래 \"고민 끝에 결정\"",
+      "source_url": "https://m.entertain.naver.com/article/312/0000786680",
       "source_name": "엔터 많이 본 뉴스",
       "related_names": [
         "이혼",
-        "임신",
-        "이범수",
-        "이윤진",
-        "당근마"
+        "결혼",
+        "양홍원",
+        "원현주",
+        "연예계"
       ],
       "template": "결혼 화제",
       "score": 7.1,
@@ -452,18 +1286,47 @@
       "channel": "정보주는하마"
     },
     {
-      "title": "\"폐암, 자산이 이 정도였다고?\" 연예인 숨은 자산 서열 TOP10",
-      "angle_type": "자산·몸값",
+      "title": "\"올해 대체 무슨 일이\" 팬들 충격 받은 스타 TOP10",
+      "angle_type": "논란·사건",
+      "article_count": 3,
+      "source_article": "“많이 고쳤다” vs “살 빠진 것” 성형 논란 ‘미스코리아 진’…결국 치아 시술 고백했다",
+      "source_url": "https://m.entertain.naver.com/article/112/0003814744",
+      "source_name": "엔터 많이 본 뉴스",
+      "related_names": [
+        "많이",
+        "고쳤다",
+        "빠진",
+        "성형",
+        "미스코"
+      ],
+      "template": "논란 집합",
+      "score": 7.0,
+      "dup_check": {
+        "is_duplicate": false,
+        "status": "통과",
+        "matched_title": "",
+        "matched_views": 0,
+        "reason": ""
+      },
+      "table": {
+        "headers": [
+          "이름",
+          "소속·직업",
+          "논란 내용",
+          "현재 상황"
+        ]
+      },
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "\"만원 자산이 얼마?\" 만원급 자산가 스타 TOP10",
+      "angle_type": "👤 만원",
       "article_count": 7,
-      "source_article": "“암 아닙니다” 믿었는데 1년 뒤 폐암 4기…의사 3억대 배상 판결",
-      "source_url": "https://n.news.naver.com/article/009/0005770343?ntype=RANKING",
+      "source_article": "삼성전자 1000만원어치 샀다가 457만원 됐다…두 배 올라도 본전 못 찾는 이유",
+      "source_url": "https://n.news.naver.com/article/022/0004178871?ntype=RANKING",
       "source_name": "[폴백] 스포츠 랭킹",
       "related_names": [
-        "폐암",
-        "의사",
-        "배상",
-        "판결",
-        "핵심지"
+        "만원"
       ],
       "template": "자산 서열",
       "score": 7.0,
@@ -485,21 +1348,199 @@
       "channel": "정보주는하마"
     },
     {
-      "title": "\"아들이랑 형제였다고?\" 놀라운 연예계 가족 TOP10",
-      "angle_type": "가족·혈연",
+      "title": "\"그때 그 사람, 지금은?\" 근황 궁금한 스타 TOP10",
+      "angle_type": "복귀·근황",
+      "article_count": 2,
+      "source_article": "“양심 터졌네”…‘보복 운전 논란’ 김영광, 한 달 만의 복귀에 네티즌 ‘분노’",
+      "source_url": "https://m.entertain.naver.com/article/468/0001284103",
+      "source_name": "엔터 많이 본 뉴스",
+      "related_names": [
+        "양심",
+        "터졌네",
+        "보복",
+        "운전",
+        "김영광"
+      ],
+      "template": "장기 공백 복귀",
+      "score": 6.6,
+      "dup_check": {
+        "is_duplicate": false,
+        "status": "통과",
+        "matched_title": "",
+        "matched_views": 0,
+        "reason": ""
+      },
+      "table": {
+        "headers": [
+          "이름",
+          "공백 기간",
+          "공백 사유",
+          "복귀 작품"
+        ]
+      },
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "\"집값 결혼설?\" 집값 연애사 총정리",
+      "angle_type": "👤 집값",
       "article_count": 3,
+      "source_article": "'이범수와 이혼' 이윤진, 당근마켓서 '압구정 아파트' 샀다…\"집값 너무 올라\"",
+      "source_url": "https://m.entertain.naver.com/article/117/0004128922",
+      "source_name": "엔터 많이 본 뉴스",
+      "related_names": [
+        "집값"
+      ],
+      "template": "결혼 화제",
+      "score": 6.6,
+      "dup_check": {
+        "is_duplicate": false,
+        "status": "통과",
+        "matched_title": "",
+        "matched_views": 0,
+        "reason": ""
+      },
+      "table": {
+        "headers": [
+          "이름",
+          "배우자",
+          "결혼 시점",
+          "화제 포인트"
+        ]
+      },
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "\"조권 결혼설?\" 조권 연애사 총정리",
+      "angle_type": "👤 조권",
+      "article_count": 3,
+      "source_article": "조권, '양성애자 구용규'와 루머 속 양양서 포착..수영장서 함께 '행복'",
+      "source_url": "https://m.entertain.naver.com/article/108/0003490871",
+      "source_name": "엔터 많이 본 뉴스",
+      "related_names": [
+        "조권"
+      ],
+      "template": "결혼 화제",
+      "score": 6.3,
+      "dup_check": {
+        "is_duplicate": false,
+        "status": "통과",
+        "matched_title": "",
+        "matched_views": 0,
+        "reason": ""
+      },
+      "table": {
+        "headers": [
+          "이름",
+          "배우자",
+          "결혼 시점",
+          "화제 포인트"
+        ]
+      },
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "\"구용규 결혼설?\" 구용규 연애사 총정리",
+      "angle_type": "👤 구용규",
+      "article_count": 3,
+      "source_article": "조권, '양성애자 구용규'와 루머 속 양양서 포착..수영장서 함께 '행복'",
+      "source_url": "https://m.entertain.naver.com/article/108/0003490871",
+      "source_name": "엔터 많이 본 뉴스",
+      "related_names": [
+        "구용규"
+      ],
+      "template": "결혼 화제",
+      "score": 6.3,
+      "dup_check": {
+        "is_duplicate": false,
+        "status": "통과",
+        "matched_title": "",
+        "matched_views": 0,
+        "reason": ""
+      },
+      "table": {
+        "headers": [
+          "이름",
+          "배우자",
+          "결혼 시점",
+          "화제 포인트"
+        ]
+      },
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "\"양성애 결혼설?\" 양성애 연애사 총정리",
+      "angle_type": "👤 양성애",
+      "article_count": 3,
+      "source_article": "조권, '양성애자 구용규'와 루머 속 양양서 포착..수영장서 함께 '행복'",
+      "source_url": "https://m.entertain.naver.com/article/108/0003490871",
+      "source_name": "엔터 많이 본 뉴스",
+      "related_names": [
+        "양성애"
+      ],
+      "template": "결혼 화제",
+      "score": 6.3,
+      "dup_check": {
+        "is_duplicate": false,
+        "status": "통과",
+        "matched_title": "",
+        "matched_views": 0,
+        "reason": ""
+      },
+      "table": {
+        "headers": [
+          "이름",
+          "배우자",
+          "결혼 시점",
+          "화제 포인트"
+        ]
+      },
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "\"더니 결혼설?\" 더니 연애사 총정리",
+      "angle_type": "👤 더니",
+      "article_count": 3,
+      "source_article": "수영, '14년 열애 끝' 결별하더니…대만서 포착된 함박미소",
+      "source_url": "https://m.entertain.naver.com/article/312/0000786652",
+      "source_name": "엔터 많이 본 뉴스",
+      "related_names": [
+        "더니"
+      ],
+      "template": "결혼 화제",
+      "score": 6.3,
+      "dup_check": {
+        "is_duplicate": false,
+        "status": "통과",
+        "matched_title": "",
+        "matched_views": 0,
+        "reason": ""
+      },
+      "table": {
+        "headers": [
+          "이름",
+          "배우자",
+          "결혼 시점",
+          "화제 포인트"
+        ]
+      },
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "\"이 둘이 가족이라고?\" 놀라운 연예계 혈연 TOP10",
+      "angle_type": "가족·혈연",
+      "article_count": 2,
       "source_article": "약 먹여서 강간 해놓고 뻔뻔하네…'라이어' 유연석, 아들 학폭 사고에 서현진 증오",
       "source_url": "https://m.entertain.naver.com/article/312/0000786631",
       "source_name": "엔터 많이 본 뉴스",
       "related_names": [
-        "아들",
         "먹여서",
         "강간",
         "해놓고",
-        "뻔뻔하"
+        "뻔뻔하",
+        "라이어"
       ],
       "template": "동갑내기",
-      "score": 6.3,
+      "score": 6.1,
       "dup_check": {
         "is_duplicate": false,
         "status": "통과",
@@ -526,10 +1567,10 @@
       "source_name": "엔터 많이 본 뉴스",
       "related_names": [
         "박주호",
-        "폐암",
-        "의사",
-        "배상",
-        "판결"
+        "넷째",
+        "갖게",
+        "뭉클한",
+        "사연"
       ],
       "template": "투병 극복",
       "score": 6.0,
@@ -551,20 +1592,16 @@
       "channel": "정보주는하마"
     },
     {
-      "title": "\"올해 대체 무슨 일이\" 팬들 충격 받은 스타 TOP10",
-      "angle_type": "논란·사건",
-      "article_count": 2,
-      "source_article": "\"안하는 X는 뭐냐, 다시 해!\"‥'시의원 갑질' 분노 들끓자 해명이",
-      "source_url": "https://n.news.naver.com/article/214/0001538749?ntype=RANKING",
-      "source_name": "[폴백] 스포츠 랭킹",
+      "title": "\"하루\" 관련 화제 스타 TOP10",
+      "angle_type": "👤 하루",
+      "article_count": 3,
+      "source_article": "'슈돌'로 사랑받던 하루, 왜 안 보이나 했더니…타블로 \"6살 이후 사진 한 장 없어\"",
+      "source_url": "https://m.entertain.naver.com/article/213/0001409977",
+      "source_name": "엔터 많이 본 뉴스",
       "related_names": [
-        "안하는",
-        "뭐냐",
-        "시의원",
-        "갑질",
-        "들끓자"
+        "하루"
       ],
-      "template": "논란 집합",
+      "template": "인맥",
       "score": 6.0,
       "dup_check": {
         "is_duplicate": false,
@@ -576,8 +1613,8 @@
       "table": {
         "headers": [
           "이름",
-          "소속·직업",
-          "논란 내용",
+          "분류",
+          "이슈 내용",
           "현재 상황"
         ]
       },
@@ -586,7 +1623,7 @@
     {
       "title": "\"카리나\" 관련 화제 스타 TOP10",
       "angle_type": "👤 카리나",
-      "article_count": 4,
+      "article_count": 3,
       "source_article": "\"카리나 간호사 친언니, 직장서 동생 몰라\" 카리나, 이모 됐다..\"진짜 예쁘게 생겨\"",
       "source_url": "https://m.entertain.naver.com/article/109/0005646691",
       "source_name": "엔터 많이 본 뉴스",
@@ -613,14 +1650,80 @@
       "channel": "정보주는하마"
     },
     {
-      "title": "\"승리\" 관련 화제 스타 TOP10",
-      "angle_type": "👤 승리",
+      "title": "\"이 기록은 못 깬다\" 역대급 스포츠 기록 TOP10",
+      "angle_type": "스포츠",
       "article_count": 3,
-      "source_article": "'임신 8개월' 승리 20대 아내, 초음파 들고 얼굴 직접 공개?..AI 조작설도 등장",
-      "source_url": "https://m.entertain.naver.com/article/109/0005646581",
-      "source_name": "엔터 많이 본 뉴스",
+      "source_article": "축구감독들 거의다 선수빨인게 맞아요 감독능력이란게 한계가 있죠",
+      "source_url": "https://mlbpark.donga.com/mp/b.php?id=202611290120364434&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source_name": "MLB파크 불펜",
       "related_names": [
-        "승리"
+        "선수명",
+        "바로가",
+        "축구감",
+        "독들",
+        "거의다"
+      ],
+      "template": "스포츠 기록",
+      "score": 6.8,
+      "dup_check": {
+        "is_duplicate": false,
+        "status": "통과",
+        "matched_title": "",
+        "matched_views": 0,
+        "reason": ""
+      },
+      "table": {
+        "headers": [
+          "선수",
+          "소속팀",
+          "기록 내용",
+          "기록 가치"
+        ]
+      },
+      "channel": "초구딱"
+    },
+    {
+      "title": "\"이 둘이 가족이라고?\" 놀라운 연예계 혈연 TOP10",
+      "angle_type": "가족·혈연",
+      "article_count": 2,
+      "source_article": "100일  박학기딸 이쁘당",
+      "source_url": "https://mlbpark.donga.com/mp/b.php?id=202611290120364443&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source_name": "MLB파크 불펜",
+      "related_names": [
+        "박학기",
+        "이쁘당",
+        "아들이",
+        "쉬는시",
+        "간에도"
+      ],
+      "template": "동갑내기",
+      "score": 6.1,
+      "dup_check": {
+        "is_duplicate": false,
+        "status": "통과",
+        "matched_title": "",
+        "matched_views": 0,
+        "reason": ""
+      },
+      "table": {
+        "headers": [
+          "이름",
+          "나이",
+          "대표작",
+          "현재 활동"
+        ]
+      },
+      "channel": "초구딱"
+    },
+    {
+      "title": "\"안내\" 관련 화제 스타 TOP10",
+      "angle_type": "👤 안내",
+      "article_count": 3,
+      "source_article": "[필독] 뉴스저작물 인용 관련 유의사항 및 가이드 안내",
+      "source_url": "https://mlbpark.donga.com/mp/b.php?p=1&b=notice&id=202508070000001926",
+      "source_name": "MLB파크 불펜",
+      "related_names": [
+        "안내"
       ],
       "template": "인맥",
       "score": 6.0,
@@ -639,44 +1742,44 @@
           "현재 상황"
         ]
       },
-      "channel": "정보주는하마"
+      "channel": "초구딱"
     }
   ],
   "keyword_freq": [
     [
-      "카리나",
-      4
+      "만원",
+      7
     ],
     [
-      "승리",
+      "조권",
+      3
+    ],
+    [
+      "양성애자",
       3
     ],
     [
       "이혼",
+      3
+    ],
+    [
+      "집값",
+      3
+    ],
+    [
+      "하루",
+      3
+    ],
+    [
+      "카리나",
+      3
+    ],
+    [
+      "결혼",
       2
     ],
     [
-      "임신",
-      2
-    ],
-    [
-      "아내",
-      2
-    ],
-    [
-      "아들",
-      2
-    ],
-    [
-      "이모",
-      2
-    ],
-    [
-      "친언니",
-      2
-    ],
-    [
-      "간호사",
+      "포착",
       2
     ],
     [
@@ -684,15 +1787,7 @@
       2
     ],
     [
-      "핑클",
-      2
-    ],
-    [
-      "고백",
-      2
-    ],
-    [
-      "뜻밖의",
+      "구용규와",
       2
     ],
     [
@@ -700,65 +1795,85 @@
       2
     ],
     [
-      "주년",
+      "양홍원",
       2
     ],
     [
-      "하루",
+      "개월",
       2
     ],
     [
-      "만삭",
+      "여성",
       2
     ],
     [
-      "산타걸",
+      "이어",
       2
     ],
     [
-      "만원",
+      "진짜",
       2
     ],
     [
-      "역대급",
+      "배우",
+      2
+    ],
+    [
+      "삼성전자",
+      2
+    ],
+    [
+      "남친",
       2
     ]
   ],
   "name_freq": [
     [
-      "카리나",
-      4
+      "만원",
+      7
     ],
     [
-      "승리",
+      "조권",
+      3
+    ],
+    [
+      "구용규",
+      3
+    ],
+    [
+      "양성애",
       3
     ],
     [
       "이혼",
+      3
+    ],
+    [
+      "집값",
+      3
+    ],
+    [
+      "더니",
+      3
+    ],
+    [
+      "하루",
+      3
+    ],
+    [
+      "카리나",
+      3
+    ],
+    [
+      "결혼",
       2
     ],
     [
-      "임신",
+      "포착",
       2
     ],
     [
-      "아내",
-      2
-    ],
-    [
-      "아들",
-      2
-    ],
-    [
-      "이모",
-      2
-    ],
-    [
-      "친언니",
-      2
-    ],
-    [
-      "간호사",
+      "수영장",
       2
     ],
     [
@@ -766,27 +1881,15 @@
       2
     ],
     [
-      "핑클",
-      2
-    ],
-    [
-      "고백",
-      2
-    ],
-    [
-      "뜻밖의",
-      2
-    ],
-    [
       "없어",
       2
     ],
     [
-      "주년",
+      "양홍원",
       2
     ]
   ],
-  "total_topics_generated": 7,
-  "valid_topics": 7,
+  "total_topics_generated": 17,
+  "valid_topics": 17,
   "excluded_duplicates": 0
 }
