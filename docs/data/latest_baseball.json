@@ -1,5 +1,5 @@
 {
-  "scan_time": "2026-12-02 22:24:46",
+  "scan_time": "2026-12-03 04:35:36",
   "scanner_version": "v4.0",
   "source_stats": {
     "엔터 많이 본 뉴스": 30,
@@ -9,127 +9,325 @@
     "[폴백] 스포츠 랭킹": 30,
     "DC 연예인 갤러리": 0,
     "DC 국내야구 갤러리": 0,
-    "MLB파크 불펜": 0
+    "MLB파크 불펜": 30
   },
-  "total_articles": 60,
+  "total_articles": 90,
   "articles": [
     {
-      "title": "MLB, 결국 문 닫았다…5년 만에 직장폐쇄",
-      "url": "https://n.news.naver.com/article/032/0003486617?ntype=RANKING",
+      "title": "대법, 김건희 여사 '매관매직' 혐의 징역 5년 확정…바쉐론 시계는 무죄",
+      "url": "https://n.news.naver.com/article/008/0005450172?ntype=RANKING",
       "source": "[폴백] 스포츠 랭킹",
       "category": "스포츠",
       "views": 0,
+      "rank": 2,
+      "channel": "초구딱"
+    },
+    {
+      "title": "김건희 ‘매관매직’ 징역 5년 확정…바쉐론 시계 무죄",
+      "url": "https://n.news.naver.com/article/005/0001889014?ntype=RANKING",
+      "source": "[폴백] 스포츠 랭킹",
+      "category": "스포츠",
+      "views": 0,
+      "rank": 16,
+      "channel": "초구딱"
+    },
+    {
+      "title": "계엄 2년 당일, '매관매직' 김건희 징역 5년 확정",
+      "url": "https://n.news.naver.com/article/660/0000122790?ntype=RANKING",
+      "source": "[폴백] 스포츠 랭킹",
+      "category": "스포츠",
+      "views": 0,
+      "rank": 25,
+      "channel": "초구딱"
+    },
+    {
+      "title": "김건희, '매관매직' 징역 5년 확정…'시계'는 무죄",
+      "url": "https://n.news.naver.com/article/055/0001407769?ntype=RANKING",
+      "source": "[폴백] 스포츠 랭킹",
+      "category": "스포츠",
+      "views": 0,
+      "rank": 29,
+      "channel": "초구딱"
+    },
+    {
+      "title": "정치 말머리 위반 처리 및 향후 진행 예정 사항 (23.06.19 시행)",
+      "url": "https://mlbpark.donga.com/mp/b.php?p=1&b=notice&id=202306190000001281",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 0,
+      "rank": 1,
+      "channel": "초구딱"
+    },
+    {
+      "title": "[필독] 뉴스저작물 인용 관련 유의사항 및 가이드 안내",
+      "url": "https://mlbpark.donga.com/mp/b.php?p=1&b=notice&id=202508070000001926",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 0,
+      "rank": 2,
+      "channel": "초구딱"
+    },
+    {
+      "title": "🛠️[업데이트] 해외 접속 장애 조치 관련 안내_260814🛠️",
+      "url": "https://mlbpark.donga.com/mp/b.php?b=notice&id=202608130000002151",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 0,
+      "rank": 3,
+      "channel": "초구딱"
+    },
+    {
+      "title": "[공지] 이미지 업로드 시 불법촬영물등 비교·식별 조치 적용 안내",
+      "url": "https://mlbpark.donga.com/mp/b.php?b=notice&id=202609040000002163",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 0,
+      "rank": 4,
+      "channel": "초구딱"
+    },
+    {
+      "title": "⚾2027 KBO FA 선수명단 확인 바로가기⚾",
+      "url": "https://mlbpark.donga.com/mp/b.php?p=1&b=notice&id=202611260000002205",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 0,
+      "rank": 5,
+      "channel": "초구딱"
+    },
+    {
+      "title": "레고 신상 주토피아 닉과 주디 ㄷㄷㄷ",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202612030120419943&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 0,
+      "rank": 6,
+      "channel": "초구딱"
+    },
+    {
+      "title": "대한전선 현재 19.75% 올랐네요",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202612030120419940&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 0,
+      "rank": 7,
+      "channel": "초구딱"
+    },
+    {
+      "title": "현재 여러분들 지갑에 현금 얼마 잇나요?",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202612030120419937&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 0,
+      "rank": 8,
+      "channel": "초구딱"
+    },
+    {
+      "title": "4만전자 이주완 박사 근황 ㄷㄷ",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202612030120419922&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 108,
+      "rank": 9,
+      "channel": "초구딱"
+    },
+    {
+      "title": "현재 스포츠 아나 1선발맞죠???.jpg",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202612030120419919&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 35,
+      "rank": 10,
+      "channel": "초구딱"
+    },
+    {
+      "title": "해외에서 투표한 여돌 인기 순위.jpg",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202612030120419913&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 33,
+      "rank": 11,
+      "channel": "초구딱"
+    },
+    {
+      "title": "젠슨황 청문회",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202612030120419898&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 28,
+      "rank": 12,
+      "channel": "초구딱"
+    },
+    {
+      "title": "정부, 아파트 단지 초호화 커뮤니티 규제 시동",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202612030120419895&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=naver.com",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 69,
+      "rank": 13,
+      "channel": "초구딱"
+    },
+    {
+      "title": "아디다스 옷은 돈값 하죠?",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202612030120419892&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 11,
+      "rank": 14,
+      "channel": "초구딱"
+    },
+    {
+      "title": "하츠투하츠에서 이쁘긴 에이나가 제일 이쁘지 않나요?",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202612030120419883&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 36,
+      "rank": 15,
+      "channel": "초구딱"
+    },
+    {
+      "title": "CCTV있다고 7번외쳤는데 8개월옥살이.mp4",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202612030120419880&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 91,
+      "rank": 16,
+      "channel": "초구딱"
+    },
+    {
+      "title": "한국의 슈퍼맨ㄷㄷ",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202612030120419877&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 59,
+      "rank": 17,
+      "channel": "초구딱"
+    },
+    {
+      "title": "데블스플랜2 뒤늦게 다 봤습니다",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202612030120419874&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 68,
+      "rank": 18,
+      "channel": "초구딱"
+    },
+    {
+      "title": "MBC: 10대 민주시민교육을 강화하자",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202612030120419862&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=naver.com",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 120,
+      "rank": 19,
+      "channel": "초구딱"
+    },
+    {
+      "title": "프랑스 리그 1 진짜 그지네요. ㅎㅎㅎ 작년에 수익배당금 절반으로 아무말없이 줄이고 올해는 그절반에 1/6만 주기로 함",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202612030120419850&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 67,
+      "rank": 20,
+      "channel": "초구딱"
+    },
+    {
+      "title": "[생활용품][18,480원]군인핫팩 160g 대형 50매",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202612030120414981&b=bullpen&m=view&select=spf&query=%ED%95%AB%EB%94%9C",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 425,
+      "rank": 21,
+      "channel": "초구딱"
+    },
+    {
+      "title": "요즘 여자들의 워너비 박진영 흑역사.mp4",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202612030120419847&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 117,
+      "rank": 22,
+      "channel": "초구딱"
+    },
+    {
+      "title": "선벳낙첨 및 당첨",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202612030120419838&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 30,
+      "rank": 23,
+      "channel": "초구딱"
+    },
+    {
+      "title": "7번 아이언 거리 다들 얼마 나가시나요?",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202612030120419829&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 84,
+      "rank": 24,
+      "channel": "초구딱"
+    },
+    {
+      "title": "아일릿 원희 ㅋ",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202612030120419826&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 162,
+      "rank": 25,
+      "channel": "초구딱"
+    },
+    {
+      "title": "미국 시상식에서 한국말로 이창동감독 부르는 미국 배우ㄷㄷ.SWF",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202612030120419820&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 78,
+      "rank": 26,
+      "channel": "초구딱"
+    },
+    {
+      "title": "환율 하락폭 차트로 보면 굉장하네요.JPG",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202612030120419808&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 264,
+      "rank": 27,
+      "channel": "초구딱"
+    },
+    {
+      "title": "광운대 공대 리즈시절",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202612030120419784&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 405,
       "rank": 28,
+      "channel": "초구딱"
+    },
+    {
+      "title": "미국 가보면 카드결제는 컨택리스가 거의 대부분입니다.",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202612030120419778&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 189,
+      "rank": 29,
+      "channel": "초구딱"
+    },
+    {
+      "title": "롱vs숏....싸움남....",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202612030120419769&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 343,
+      "rank": 30,
       "channel": "초구딱"
     }
   ],
   "channels": {
     "정보주는하마": {
-      "article_count": 59,
+      "article_count": 56,
       "topics": [
-        {
-          "title": "\"숨은 부자였다고?\" 연예인 자산 서열 TOP10",
-          "angle_type": "자산·몸값",
-          "article_count": 6,
-          "source_article": "“중국에서 살아라” 이다해, 50억 상하이 집 자랑하더니…조리원 발언에 비난 쇄도",
-          "source_url": "https://m.entertain.naver.com/article/468/0001285043",
-          "source_name": "엔터 많이 본 뉴스",
-          "related_names": [
-            "중국에",
-            "살아라",
-            "이다해",
-            "상하이",
-            "자랑하"
-          ],
-          "template": "자산 서열",
-          "score": 7.0,
-          "dup_check": {
-            "is_duplicate": false,
-            "status": "통과",
-            "matched_title": "",
-            "matched_views": 0,
-            "reason": ""
-          },
-          "table": {
-            "headers": [
-              "이름",
-              "주요 수입원",
-              "추정 자산",
-              "자산 특이점"
-            ]
-          },
-          "channel": "정보주는하마"
-        },
-        {
-          "title": "\"비난까지 이럴 줄은...\" 올해 팬들 분노 터진 스타 TOP10",
-          "angle_type": "논란·사건",
-          "article_count": 6,
-          "source_article": "션, 도심 마라톤 논란에 작심 발언..\"교통 통제 너무 잦아, 시민과 공생해야\"",
-          "source_url": "https://m.entertain.naver.com/article/076/0004471218",
-          "source_name": "엔터 많이 본 뉴스",
-          "related_names": [
-            "비난",
-            "쇄도",
-            "도심",
-            "마라톤",
-            "논란에"
-          ],
-          "template": "논란 집합",
-          "score": 7.0,
-          "dup_check": {
-            "is_duplicate": false,
-            "status": "통과",
-            "matched_title": "",
-            "matched_views": 0,
-            "reason": ""
-          },
-          "table": {
-            "headers": [
-              "이름",
-              "소속·직업",
-              "논란 내용",
-              "현재 상황"
-            ]
-          },
-          "channel": "정보주는하마"
-        },
-        {
-          "title": "\"양홍원 결혼 상대가 누구?\" 화제의 결혼 발표 스타 TOP10",
-          "angle_type": "결혼·이혼",
-          "article_count": 7,
-          "source_article": "'38세' 규현, 13살 연하와 ♥열애설 터졌다..결국 \"지겹다 지겨워\" 직접 해명",
-          "source_url": "https://m.entertain.naver.com/article/076/0004471421",
-          "source_name": "엔터 많이 본 뉴스",
-          "related_names": [
-            "양홍원",
-            "열애설",
-            "직접",
-            "결혼",
-            "이혼"
-          ],
-          "template": "결혼 화제",
-          "score": 6.8,
-          "dup_check": {
-            "is_duplicate": false,
-            "status": "통과",
-            "matched_title": "",
-            "matched_views": 0,
-            "reason": ""
-          },
-          "table": {
-            "headers": [
-              "이름",
-              "배우자",
-              "결혼 시점",
-              "화제 포인트"
-            ]
-          },
-          "channel": "정보주는하마"
-        },
         {
           "title": "\"이 둘이 가족이라고?\" 놀라운 연예계 혈연 TOP10",
           "angle_type": "가족·혈연",
-          "article_count": 3,
+          "article_count": 5,
           "source_article": "“한국과 비교가 안돼” 첫딸 낳은 이다해, 中 조리원 찬양",
           "source_url": "https://m.entertain.naver.com/article/112/0003815034",
           "source_name": "엔터 많이 본 뉴스",
@@ -141,7 +339,7 @@
             "낳은"
           ],
           "template": "동갑내기",
-          "score": 6.6,
+          "score": 7.1,
           "dup_check": {
             "is_duplicate": false,
             "status": "통과",
@@ -160,17 +358,54 @@
           "channel": "정보주는하마"
         },
         {
-          "title": "\"경찰, 대체 무슨 일이?\" 경찰 관련 이슈 총정리",
-          "angle_type": "👤 경찰",
-          "article_count": 3,
-          "source_article": "‘원현주와 이혼’ 양홍원, 상의 탈의한 채 길거리 난투극…결국 경찰 출동",
-          "source_url": "https://m.entertain.naver.com/article/144/0001152854",
+          "title": "\"결혼 결혼 상대가 누구?\" 화제의 결혼 발표 스타 TOP10",
+          "angle_type": "결혼·이혼",
+          "article_count": 4,
+          "source_article": "'이혼·길거리 난투극' 양홍원, 이번엔 '실내 흡연' 논란…전자담배 연기 '뿜뿜'",
+          "source_url": "https://m.entertain.naver.com/article/213/0001410453",
           "source_name": "엔터 많이 본 뉴스",
           "related_names": [
-            "경찰"
+            "결혼",
+            "이혼",
+            "길거리",
+            "난투극",
+            "양홍원"
+          ],
+          "template": "결혼 화제",
+          "score": 7.1,
+          "dup_check": {
+            "is_duplicate": false,
+            "status": "통과",
+            "matched_title": "",
+            "matched_views": 0,
+            "reason": ""
+          },
+          "table": {
+            "headers": [
+              "이름",
+              "배우자",
+              "결혼 시점",
+              "화제 포인트"
+            ]
+          },
+          "channel": "정보주는하마"
+        },
+        {
+          "title": "\"제자까지 이럴 줄은...\" 올해 팬들 분노 터진 스타 TOP10",
+          "angle_type": "논란·사건",
+          "article_count": 6,
+          "source_article": "제자 성폭행 중 \"술 마시고 절대 운전 마\" 아내 전화받았다..남경주, '또' 음주운전 자백 촌극",
+          "source_url": "https://m.entertain.naver.com/article/108/0003491686",
+          "source_name": "엔터 많이 본 뉴스",
+          "related_names": [
+            "제자",
+            "성폭행",
+            "남경주",
+            "음주운",
+            "자백"
           ],
           "template": "논란 집합",
-          "score": 6.3,
+          "score": 7.0,
           "dup_check": {
             "is_duplicate": false,
             "status": "통과",
@@ -189,21 +424,21 @@
           "channel": "정보주는하마"
         },
         {
-          "title": "\"그때 그 사람, 지금은?\" 근황 궁금한 스타 TOP10",
-          "angle_type": "복귀·근황",
-          "article_count": 2,
-          "source_article": "'박위♥' 송지은, 한동안 안 보이더니…44일만 밝은 얼굴로 MC 복귀",
-          "source_url": "https://m.entertain.naver.com/article/311/0002086024",
+          "title": "\"숨은 부자였다고?\" 연예인 자산 서열 TOP10",
+          "angle_type": "자산·몸값",
+          "article_count": 3,
+          "source_article": "김병만, '45만 평' 뉴질랜드 땅 알고 보니…\"2억 들여 100년 장기 임대\"",
+          "source_url": "https://m.entertain.naver.com/article/311/0002086323",
           "source_name": "엔터 많이 본 뉴스",
           "related_names": [
-            "박위",
-            "송지은",
-            "한동안",
-            "보이더",
-            "일만"
+            "김병만",
+            "뉴질랜",
+            "알고",
+            "보니",
+            "들여"
           ],
-          "template": "장기 공백 복귀",
-          "score": 6.1,
+          "template": "자산 서열",
+          "score": 6.5,
           "dup_check": {
             "is_duplicate": false,
             "status": "통과",
@@ -214,22 +449,109 @@
           "table": {
             "headers": [
               "이름",
-              "공백 기간",
-              "공백 사유",
-              "복귀 작품"
+              "주요 수입원",
+              "추정 자산",
+              "자산 특이점"
             ]
           },
           "channel": "정보주는하마"
         },
         {
-          "title": "\"유준상\" 관련 화제 스타 TOP10",
-          "angle_type": "👤 유준상",
+          "title": "\"남경주\" 관련 화제 스타 TOP10",
+          "angle_type": "👤 남경주",
           "article_count": 3,
-          "source_article": "유준상, 끝까지 대중 배신..46만 SNS 두고 4천명 채널에 '도둑 사과' 역풍",
-          "source_url": "https://m.entertain.naver.com/article/108/0003491285",
+          "source_article": "제자 성폭행 중 \"술 마시고 절대 운전 마\" 아내 전화받았다..남경주, '또' 음주운전 자백 촌극",
+          "source_url": "https://m.entertain.naver.com/article/108/0003491686",
           "source_name": "엔터 많이 본 뉴스",
           "related_names": [
-            "유준상"
+            "남경주"
+          ],
+          "template": "인맥",
+          "score": 6.5,
+          "dup_check": {
+            "is_duplicate": false,
+            "status": "재활용 가능",
+            "matched_title": "\"면허 취소됐는데 엄마 차를 몰았다고?\" 무면허 운전·음주 스타 TOP 7 #연예인 #연예계소식 #남경주",
+            "matched_views": 57508,
+            "reason": "기간 경과 266일"
+          },
+          "table": {
+            "headers": [
+              "이름",
+              "분류",
+              "이슈 내용",
+              "현재 상황"
+            ]
+          },
+          "channel": "정보주는하마"
+        },
+        {
+          "title": "\"성폭행\" 관련 화제 스타 TOP10",
+          "angle_type": "👤 성폭행",
+          "article_count": 3,
+          "source_article": "제자 성폭행 중 \"술 마시고 절대 운전 마\" 아내 전화받았다..남경주, '또' 음주운전 자백 촌극",
+          "source_url": "https://m.entertain.naver.com/article/108/0003491686",
+          "source_name": "엔터 많이 본 뉴스",
+          "related_names": [
+            "성폭행"
+          ],
+          "template": "인맥",
+          "score": 6.5,
+          "dup_check": {
+            "is_duplicate": false,
+            "status": "통과",
+            "matched_title": "",
+            "matched_views": 0,
+            "reason": ""
+          },
+          "table": {
+            "headers": [
+              "이름",
+              "분류",
+              "이슈 내용",
+              "현재 상황"
+            ]
+          },
+          "channel": "정보주는하마"
+        },
+        {
+          "title": "\"침입\" 관련 화제 스타 TOP10",
+          "angle_type": "👤 침입",
+          "article_count": 3,
+          "source_article": "세종 중학교 흉기 난동 30대 공무원, 택배기사로 위장해 침입",
+          "source_url": "https://n.news.naver.com/article/023/0004013222?ntype=RANKING",
+          "source_name": "[폴백] 스포츠 랭킹",
+          "related_names": [
+            "침입"
+          ],
+          "template": "인맥",
+          "score": 6.0,
+          "dup_check": {
+            "is_duplicate": false,
+            "status": "통과",
+            "matched_title": "",
+            "matched_views": 0,
+            "reason": ""
+          },
+          "table": {
+            "headers": [
+              "이름",
+              "분류",
+              "이슈 내용",
+              "현재 상황"
+            ]
+          },
+          "channel": "정보주는하마"
+        },
+        {
+          "title": "\"중학교\" 관련 화제 스타 TOP10",
+          "angle_type": "👤 중학교",
+          "article_count": 3,
+          "source_article": "세종 중학교 흉기 난동 30대 공무원, 택배기사로 위장해 침입",
+          "source_url": "https://n.news.naver.com/article/023/0004013222?ntype=RANKING",
+          "source_name": "[폴백] 스포츠 랭킹",
+          "related_names": [
+            "중학교"
           ],
           "template": "인맥",
           "score": 6.0,
@@ -253,71 +575,43 @@
       ],
       "keyword_freq": [
         [
-          "경찰",
+          "남경주",
           3
         ],
         [
-          "비난",
+          "성폭행",
           3
         ],
         [
-          "유준상",
+          "침입",
           3
         ],
         [
-          "직접",
+          "중학교",
+          3
+        ],
+        [
+          "음주운전",
           2
         ],
         [
-          "결혼",
+          "제자",
           2
         ],
         [
-          "하루",
+          "자백",
           2
         ],
         [
-          "소식",
+          "아내",
           2
         ],
         [
-          "열었다",
+          "이렇게",
           2
         ],
         [
-          "화사",
-          2
-        ],
-        [
-          "행동",
-          2
-        ],
-        [
-          "관객석으로",
-          2
-        ],
-        [
-          "직후",
-          2
-        ],
-        [
-          "마이크",
-          2
-        ],
-        [
-          "사고",
-          2
-        ],
-        [
-          "보인",
-          2
-        ],
-        [
-          "이다해",
-          2
-        ],
-        [
-          "조리원",
+          "길거리",
           2
         ],
         [
@@ -325,37 +619,89 @@
           2
         ],
         [
-          "이혼",
+          "이번엔",
           2
         ],
         [
-          "엄마",
+          "결혼",
+          2
+        ],
+        [
+          "사람",
+          2
+        ],
+        [
+          "같은",
+          2
+        ],
+        [
+          "추모",
+          2
+        ],
+        [
+          "년째",
+          2
+        ],
+        [
+          "하루",
+          2
+        ],
+        [
+          "유퀴즈",
+          2
+        ],
+        [
+          "카리나",
           2
         ]
       ],
       "name_freq": [
         [
-          "양홍원",
+          "남경주",
           3
         ],
         [
-          "경찰",
+          "성폭행",
           3
         ],
         [
-          "비난",
+          "침입",
           3
         ],
         [
-          "유준상",
+          "중학교",
           3
         ],
         [
-          "직접",
+          "제자",
           2
         ],
         [
-          "열애설",
+          "음주운",
+          2
+        ],
+        [
+          "자백",
+          2
+        ],
+        [
+          "아내",
+          2
+        ],
+        [
+          "이렇게",
+          2
+        ],
+        [
+          "길거리",
+          2
+        ],
+        [
+          "양홍원",
+          2
+        ],
+        [
+          "이번엔",
           2
         ],
         [
@@ -363,42 +709,18 @@
           2
         ],
         [
-          "하루",
+          "사람",
           2
         ],
         [
-          "소식",
-          2
-        ],
-        [
-          "열었다",
-          2
-        ],
-        [
-          "화사",
-          2
-        ],
-        [
-          "관객석",
-          2
-        ],
-        [
-          "행동",
-          2
-        ],
-        [
-          "직후",
-          2
-        ],
-        [
-          "콘서트",
+          "같은",
           2
         ]
       ],
       "angle_scores": [
         [
           "자산·몸값",
-          6
+          3
         ],
         [
           "논란·사건",
@@ -406,53 +728,378 @@
         ],
         [
           "결혼·이혼",
-          7
-        ],
-        [
-          "복귀·근황",
-          2
+          4
         ],
         [
           "가족·혈연",
-          3
+          5
         ]
       ]
     },
     "초구딱": {
-      "article_count": 1,
-      "topics": [],
+      "article_count": 34,
+      "topics": [
+        {
+          "title": "\"미국, 역대급 기록?\" 스포츠 레전드 기록 TOP10",
+          "angle_type": "스포츠",
+          "article_count": 3,
+          "source_article": "미국 시상식에서 한국말로 이창동감독 부르는 미국 배우ㄷㄷ.SWF",
+          "source_url": "https://mlbpark.donga.com/mp/b.php?id=202612030120419820&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+          "source_name": "MLB파크 불펜",
+          "related_names": [
+            "미국",
+            "선수명",
+            "바로가",
+            "아나",
+            "선발맞"
+          ],
+          "template": "스포츠 기록",
+          "score": 6.3,
+          "dup_check": {
+            "is_duplicate": false,
+            "status": "통과",
+            "matched_title": "",
+            "matched_views": 0,
+            "reason": ""
+          },
+          "table": {
+            "headers": [
+              "선수",
+              "소속팀",
+              "기록 내용",
+              "기록 가치"
+            ]
+          },
+          "channel": "초구딱"
+        },
+        {
+          "title": "\"징역\" 관련 화제 스타 TOP10",
+          "angle_type": "👤 징역",
+          "article_count": 4,
+          "source_article": "대법, 김건희 여사 '매관매직' 혐의 징역 5년 확정…바쉐론 시계는 무죄",
+          "source_url": "https://n.news.naver.com/article/008/0005450172?ntype=RANKING",
+          "source_name": "[폴백] 스포츠 랭킹",
+          "related_names": [
+            "징역"
+          ],
+          "template": "인맥",
+          "score": 6.0,
+          "dup_check": {
+            "is_duplicate": false,
+            "status": "통과",
+            "matched_title": "",
+            "matched_views": 0,
+            "reason": ""
+          },
+          "table": {
+            "headers": [
+              "이름",
+              "분류",
+              "이슈 내용",
+              "현재 상황"
+            ]
+          },
+          "channel": "초구딱"
+        },
+        {
+          "title": "\"확정\" 관련 화제 스타 TOP10",
+          "angle_type": "👤 확정",
+          "article_count": 4,
+          "source_article": "대법, 김건희 여사 '매관매직' 혐의 징역 5년 확정…바쉐론 시계는 무죄",
+          "source_url": "https://n.news.naver.com/article/008/0005450172?ntype=RANKING",
+          "source_name": "[폴백] 스포츠 랭킹",
+          "related_names": [
+            "확정"
+          ],
+          "template": "인맥",
+          "score": 6.0,
+          "dup_check": {
+            "is_duplicate": false,
+            "status": "통과",
+            "matched_title": "",
+            "matched_views": 0,
+            "reason": ""
+          },
+          "table": {
+            "headers": [
+              "이름",
+              "분류",
+              "이슈 내용",
+              "현재 상황"
+            ]
+          },
+          "channel": "초구딱"
+        },
+        {
+          "title": "\"매관매\" 관련 화제 스타 TOP10",
+          "angle_type": "👤 매관매",
+          "article_count": 4,
+          "source_article": "대법, 김건희 여사 '매관매직' 혐의 징역 5년 확정…바쉐론 시계는 무죄",
+          "source_url": "https://n.news.naver.com/article/008/0005450172?ntype=RANKING",
+          "source_name": "[폴백] 스포츠 랭킹",
+          "related_names": [
+            "매관매"
+          ],
+          "template": "인맥",
+          "score": 6.0,
+          "dup_check": {
+            "is_duplicate": false,
+            "status": "통과",
+            "matched_title": "",
+            "matched_views": 0,
+            "reason": ""
+          },
+          "table": {
+            "headers": [
+              "이름",
+              "분류",
+              "이슈 내용",
+              "현재 상황"
+            ]
+          },
+          "channel": "초구딱"
+        },
+        {
+          "title": "\"김건희\" 관련 화제 스타 TOP10",
+          "angle_type": "👤 김건희",
+          "article_count": 4,
+          "source_article": "대법, 김건희 여사 '매관매직' 혐의 징역 5년 확정…바쉐론 시계는 무죄",
+          "source_url": "https://n.news.naver.com/article/008/0005450172?ntype=RANKING",
+          "source_name": "[폴백] 스포츠 랭킹",
+          "related_names": [
+            "김건희"
+          ],
+          "template": "인맥",
+          "score": 6.0,
+          "dup_check": {
+            "is_duplicate": false,
+            "status": "통과",
+            "matched_title": "",
+            "matched_views": 0,
+            "reason": ""
+          },
+          "table": {
+            "headers": [
+              "이름",
+              "분류",
+              "이슈 내용",
+              "현재 상황"
+            ]
+          },
+          "channel": "초구딱"
+        },
+        {
+          "title": "\"무죄\" 관련 화제 스타 TOP10",
+          "angle_type": "👤 무죄",
+          "article_count": 3,
+          "source_article": "대법, 김건희 여사 '매관매직' 혐의 징역 5년 확정…바쉐론 시계는 무죄",
+          "source_url": "https://n.news.naver.com/article/008/0005450172?ntype=RANKING",
+          "source_name": "[폴백] 스포츠 랭킹",
+          "related_names": [
+            "무죄"
+          ],
+          "template": "인맥",
+          "score": 6.0,
+          "dup_check": {
+            "is_duplicate": false,
+            "status": "통과",
+            "matched_title": "",
+            "matched_views": 0,
+            "reason": ""
+          },
+          "table": {
+            "headers": [
+              "이름",
+              "분류",
+              "이슈 내용",
+              "현재 상황"
+            ]
+          },
+          "channel": "초구딱"
+        },
+        {
+          "title": "\"안내\" 관련 화제 스타 TOP10",
+          "angle_type": "👤 안내",
+          "article_count": 3,
+          "source_article": "[필독] 뉴스저작물 인용 관련 유의사항 및 가이드 안내",
+          "source_url": "https://mlbpark.donga.com/mp/b.php?p=1&b=notice&id=202508070000001926",
+          "source_name": "MLB파크 불펜",
+          "related_names": [
+            "안내"
+          ],
+          "template": "인맥",
+          "score": 6.0,
+          "dup_check": {
+            "is_duplicate": false,
+            "status": "통과",
+            "matched_title": "",
+            "matched_views": 0,
+            "reason": ""
+          },
+          "table": {
+            "headers": [
+              "이름",
+              "분류",
+              "이슈 내용",
+              "현재 상황"
+            ]
+          },
+          "channel": "초구딱"
+        }
+      ],
       "keyword_freq": [
         [
-          "직장폐쇄",
+          "매관매직",
+          4
+        ],
+        [
+          "징역",
+          4
+        ],
+        [
+          "확정",
+          4
+        ],
+        [
+          "김건희",
+          4
+        ],
+        [
+          "무죄",
+          3
+        ],
+        [
+          "안내",
+          3
+        ],
+        [
+          "바쉐론",
+          2
+        ],
+        [
+          "시계",
+          2
+        ],
+        [
+          "조치",
+          2
+        ],
+        [
+          "얼마",
+          2
+        ],
+        [
+          "미국",
+          2
+        ],
+        [
+          "혐의",
           1
         ],
         [
-          "닫았다",
+          "여사",
+          1
+        ],
+        [
+          "시계는",
+          1
+        ],
+        [
+          "대법",
+          1
+        ],
+        [
+          "당일",
+          1
+        ],
+        [
+          "계엄",
+          1
+        ],
+        [
+          "시행",
+          1
+        ],
+        [
+          "처리",
+          1
+        ],
+        [
+          "사항",
           1
         ]
       ],
-      "name_freq": [],
-      "angle_scores": []
+      "name_freq": [
+        [
+          "징역",
+          4
+        ],
+        [
+          "확정",
+          4
+        ],
+        [
+          "매관매",
+          4
+        ],
+        [
+          "김건희",
+          4
+        ],
+        [
+          "무죄",
+          3
+        ],
+        [
+          "안내",
+          3
+        ],
+        [
+          "바쉐론",
+          2
+        ],
+        [
+          "시계",
+          2
+        ],
+        [
+          "조치",
+          2
+        ],
+        [
+          "얼마",
+          2
+        ],
+        [
+          "미국",
+          2
+        ]
+      ],
+      "angle_scores": [
+        [
+          "스포츠",
+          3
+        ]
+      ]
     }
   },
-  "topics": [],
-  "all_topics": [
+  "topics": [
     {
-      "title": "\"숨은 부자였다고?\" 연예인 자산 서열 TOP10",
-      "angle_type": "자산·몸값",
-      "article_count": 6,
-      "source_article": "“중국에서 살아라” 이다해, 50억 상하이 집 자랑하더니…조리원 발언에 비난 쇄도",
-      "source_url": "https://m.entertain.naver.com/article/468/0001285043",
-      "source_name": "엔터 많이 본 뉴스",
+      "title": "\"미국, 역대급 기록?\" 스포츠 레전드 기록 TOP10",
+      "angle_type": "스포츠",
+      "article_count": 3,
+      "source_article": "미국 시상식에서 한국말로 이창동감독 부르는 미국 배우ㄷㄷ.SWF",
+      "source_url": "https://mlbpark.donga.com/mp/b.php?id=202612030120419820&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source_name": "MLB파크 불펜",
       "related_names": [
-        "중국에",
-        "살아라",
-        "이다해",
-        "상하이",
-        "자랑하"
+        "미국",
+        "선수명",
+        "바로가",
+        "아나",
+        "선발맞"
       ],
-      "template": "자산 서열",
-      "score": 7.0,
+      "template": "스포츠 기록",
+      "score": 6.3,
       "dup_check": {
         "is_duplicate": false,
         "status": "통과",
@@ -462,30 +1109,26 @@
       },
       "table": {
         "headers": [
-          "이름",
-          "주요 수입원",
-          "추정 자산",
-          "자산 특이점"
+          "선수",
+          "소속팀",
+          "기록 내용",
+          "기록 가치"
         ]
       },
-      "channel": "정보주는하마"
+      "channel": "초구딱"
     },
     {
-      "title": "\"비난까지 이럴 줄은...\" 올해 팬들 분노 터진 스타 TOP10",
-      "angle_type": "논란·사건",
-      "article_count": 6,
-      "source_article": "션, 도심 마라톤 논란에 작심 발언..\"교통 통제 너무 잦아, 시민과 공생해야\"",
-      "source_url": "https://m.entertain.naver.com/article/076/0004471218",
-      "source_name": "엔터 많이 본 뉴스",
+      "title": "\"징역\" 관련 화제 스타 TOP10",
+      "angle_type": "👤 징역",
+      "article_count": 4,
+      "source_article": "대법, 김건희 여사 '매관매직' 혐의 징역 5년 확정…바쉐론 시계는 무죄",
+      "source_url": "https://n.news.naver.com/article/008/0005450172?ntype=RANKING",
+      "source_name": "[폴백] 스포츠 랭킹",
       "related_names": [
-        "비난",
-        "쇄도",
-        "도심",
-        "마라톤",
-        "논란에"
+        "징역"
       ],
-      "template": "논란 집합",
-      "score": 7.0,
+      "template": "인맥",
+      "score": 6.0,
       "dup_check": {
         "is_duplicate": false,
         "status": "통과",
@@ -496,29 +1139,25 @@
       "table": {
         "headers": [
           "이름",
-          "소속·직업",
-          "논란 내용",
+          "분류",
+          "이슈 내용",
           "현재 상황"
         ]
       },
-      "channel": "정보주는하마"
+      "channel": "초구딱"
     },
     {
-      "title": "\"양홍원 결혼 상대가 누구?\" 화제의 결혼 발표 스타 TOP10",
-      "angle_type": "결혼·이혼",
-      "article_count": 7,
-      "source_article": "'38세' 규현, 13살 연하와 ♥열애설 터졌다..결국 \"지겹다 지겨워\" 직접 해명",
-      "source_url": "https://m.entertain.naver.com/article/076/0004471421",
-      "source_name": "엔터 많이 본 뉴스",
+      "title": "\"확정\" 관련 화제 스타 TOP10",
+      "angle_type": "👤 확정",
+      "article_count": 4,
+      "source_article": "대법, 김건희 여사 '매관매직' 혐의 징역 5년 확정…바쉐론 시계는 무죄",
+      "source_url": "https://n.news.naver.com/article/008/0005450172?ntype=RANKING",
+      "source_name": "[폴백] 스포츠 랭킹",
       "related_names": [
-        "양홍원",
-        "열애설",
-        "직접",
-        "결혼",
-        "이혼"
+        "확정"
       ],
-      "template": "결혼 화제",
-      "score": 6.8,
+      "template": "인맥",
+      "score": 6.0,
       "dup_check": {
         "is_duplicate": false,
         "status": "통과",
@@ -529,17 +1168,135 @@
       "table": {
         "headers": [
           "이름",
-          "배우자",
-          "결혼 시점",
-          "화제 포인트"
+          "분류",
+          "이슈 내용",
+          "현재 상황"
         ]
       },
-      "channel": "정보주는하마"
+      "channel": "초구딱"
     },
+    {
+      "title": "\"매관매\" 관련 화제 스타 TOP10",
+      "angle_type": "👤 매관매",
+      "article_count": 4,
+      "source_article": "대법, 김건희 여사 '매관매직' 혐의 징역 5년 확정…바쉐론 시계는 무죄",
+      "source_url": "https://n.news.naver.com/article/008/0005450172?ntype=RANKING",
+      "source_name": "[폴백] 스포츠 랭킹",
+      "related_names": [
+        "매관매"
+      ],
+      "template": "인맥",
+      "score": 6.0,
+      "dup_check": {
+        "is_duplicate": false,
+        "status": "통과",
+        "matched_title": "",
+        "matched_views": 0,
+        "reason": ""
+      },
+      "table": {
+        "headers": [
+          "이름",
+          "분류",
+          "이슈 내용",
+          "현재 상황"
+        ]
+      },
+      "channel": "초구딱"
+    },
+    {
+      "title": "\"김건희\" 관련 화제 스타 TOP10",
+      "angle_type": "👤 김건희",
+      "article_count": 4,
+      "source_article": "대법, 김건희 여사 '매관매직' 혐의 징역 5년 확정…바쉐론 시계는 무죄",
+      "source_url": "https://n.news.naver.com/article/008/0005450172?ntype=RANKING",
+      "source_name": "[폴백] 스포츠 랭킹",
+      "related_names": [
+        "김건희"
+      ],
+      "template": "인맥",
+      "score": 6.0,
+      "dup_check": {
+        "is_duplicate": false,
+        "status": "통과",
+        "matched_title": "",
+        "matched_views": 0,
+        "reason": ""
+      },
+      "table": {
+        "headers": [
+          "이름",
+          "분류",
+          "이슈 내용",
+          "현재 상황"
+        ]
+      },
+      "channel": "초구딱"
+    },
+    {
+      "title": "\"무죄\" 관련 화제 스타 TOP10",
+      "angle_type": "👤 무죄",
+      "article_count": 3,
+      "source_article": "대법, 김건희 여사 '매관매직' 혐의 징역 5년 확정…바쉐론 시계는 무죄",
+      "source_url": "https://n.news.naver.com/article/008/0005450172?ntype=RANKING",
+      "source_name": "[폴백] 스포츠 랭킹",
+      "related_names": [
+        "무죄"
+      ],
+      "template": "인맥",
+      "score": 6.0,
+      "dup_check": {
+        "is_duplicate": false,
+        "status": "통과",
+        "matched_title": "",
+        "matched_views": 0,
+        "reason": ""
+      },
+      "table": {
+        "headers": [
+          "이름",
+          "분류",
+          "이슈 내용",
+          "현재 상황"
+        ]
+      },
+      "channel": "초구딱"
+    },
+    {
+      "title": "\"안내\" 관련 화제 스타 TOP10",
+      "angle_type": "👤 안내",
+      "article_count": 3,
+      "source_article": "[필독] 뉴스저작물 인용 관련 유의사항 및 가이드 안내",
+      "source_url": "https://mlbpark.donga.com/mp/b.php?p=1&b=notice&id=202508070000001926",
+      "source_name": "MLB파크 불펜",
+      "related_names": [
+        "안내"
+      ],
+      "template": "인맥",
+      "score": 6.0,
+      "dup_check": {
+        "is_duplicate": false,
+        "status": "통과",
+        "matched_title": "",
+        "matched_views": 0,
+        "reason": ""
+      },
+      "table": {
+        "headers": [
+          "이름",
+          "분류",
+          "이슈 내용",
+          "현재 상황"
+        ]
+      },
+      "channel": "초구딱"
+    }
+  ],
+  "all_topics": [
     {
       "title": "\"이 둘이 가족이라고?\" 놀라운 연예계 혈연 TOP10",
       "angle_type": "가족·혈연",
-      "article_count": 3,
+      "article_count": 5,
       "source_article": "“한국과 비교가 안돼” 첫딸 낳은 이다해, 中 조리원 찬양",
       "source_url": "https://m.entertain.naver.com/article/112/0003815034",
       "source_name": "엔터 많이 본 뉴스",
@@ -551,7 +1308,7 @@
         "낳은"
       ],
       "template": "동갑내기",
-      "score": 6.6,
+      "score": 7.1,
       "dup_check": {
         "is_duplicate": false,
         "status": "통과",
@@ -570,17 +1327,54 @@
       "channel": "정보주는하마"
     },
     {
-      "title": "\"경찰, 대체 무슨 일이?\" 경찰 관련 이슈 총정리",
-      "angle_type": "👤 경찰",
-      "article_count": 3,
-      "source_article": "‘원현주와 이혼’ 양홍원, 상의 탈의한 채 길거리 난투극…결국 경찰 출동",
-      "source_url": "https://m.entertain.naver.com/article/144/0001152854",
+      "title": "\"결혼 결혼 상대가 누구?\" 화제의 결혼 발표 스타 TOP10",
+      "angle_type": "결혼·이혼",
+      "article_count": 4,
+      "source_article": "'이혼·길거리 난투극' 양홍원, 이번엔 '실내 흡연' 논란…전자담배 연기 '뿜뿜'",
+      "source_url": "https://m.entertain.naver.com/article/213/0001410453",
       "source_name": "엔터 많이 본 뉴스",
       "related_names": [
-        "경찰"
+        "결혼",
+        "이혼",
+        "길거리",
+        "난투극",
+        "양홍원"
+      ],
+      "template": "결혼 화제",
+      "score": 7.1,
+      "dup_check": {
+        "is_duplicate": false,
+        "status": "통과",
+        "matched_title": "",
+        "matched_views": 0,
+        "reason": ""
+      },
+      "table": {
+        "headers": [
+          "이름",
+          "배우자",
+          "결혼 시점",
+          "화제 포인트"
+        ]
+      },
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "\"제자까지 이럴 줄은...\" 올해 팬들 분노 터진 스타 TOP10",
+      "angle_type": "논란·사건",
+      "article_count": 6,
+      "source_article": "제자 성폭행 중 \"술 마시고 절대 운전 마\" 아내 전화받았다..남경주, '또' 음주운전 자백 촌극",
+      "source_url": "https://m.entertain.naver.com/article/108/0003491686",
+      "source_name": "엔터 많이 본 뉴스",
+      "related_names": [
+        "제자",
+        "성폭행",
+        "남경주",
+        "음주운",
+        "자백"
       ],
       "template": "논란 집합",
-      "score": 6.3,
+      "score": 7.0,
       "dup_check": {
         "is_duplicate": false,
         "status": "통과",
@@ -599,21 +1393,21 @@
       "channel": "정보주는하마"
     },
     {
-      "title": "\"그때 그 사람, 지금은?\" 근황 궁금한 스타 TOP10",
-      "angle_type": "복귀·근황",
-      "article_count": 2,
-      "source_article": "'박위♥' 송지은, 한동안 안 보이더니…44일만 밝은 얼굴로 MC 복귀",
-      "source_url": "https://m.entertain.naver.com/article/311/0002086024",
+      "title": "\"숨은 부자였다고?\" 연예인 자산 서열 TOP10",
+      "angle_type": "자산·몸값",
+      "article_count": 3,
+      "source_article": "김병만, '45만 평' 뉴질랜드 땅 알고 보니…\"2억 들여 100년 장기 임대\"",
+      "source_url": "https://m.entertain.naver.com/article/311/0002086323",
       "source_name": "엔터 많이 본 뉴스",
       "related_names": [
-        "박위",
-        "송지은",
-        "한동안",
-        "보이더",
-        "일만"
+        "김병만",
+        "뉴질랜",
+        "알고",
+        "보니",
+        "들여"
       ],
-      "template": "장기 공백 복귀",
-      "score": 6.1,
+      "template": "자산 서열",
+      "score": 6.5,
       "dup_check": {
         "is_duplicate": false,
         "status": "통과",
@@ -624,22 +1418,80 @@
       "table": {
         "headers": [
           "이름",
-          "공백 기간",
-          "공백 사유",
-          "복귀 작품"
+          "주요 수입원",
+          "추정 자산",
+          "자산 특이점"
         ]
       },
       "channel": "정보주는하마"
     },
     {
-      "title": "\"유준상\" 관련 화제 스타 TOP10",
-      "angle_type": "👤 유준상",
+      "title": "\"남경주\" 관련 화제 스타 TOP10",
+      "angle_type": "👤 남경주",
       "article_count": 3,
-      "source_article": "유준상, 끝까지 대중 배신..46만 SNS 두고 4천명 채널에 '도둑 사과' 역풍",
-      "source_url": "https://m.entertain.naver.com/article/108/0003491285",
+      "source_article": "제자 성폭행 중 \"술 마시고 절대 운전 마\" 아내 전화받았다..남경주, '또' 음주운전 자백 촌극",
+      "source_url": "https://m.entertain.naver.com/article/108/0003491686",
       "source_name": "엔터 많이 본 뉴스",
       "related_names": [
-        "유준상"
+        "남경주"
+      ],
+      "template": "인맥",
+      "score": 6.5,
+      "dup_check": {
+        "is_duplicate": false,
+        "status": "재활용 가능",
+        "matched_title": "\"면허 취소됐는데 엄마 차를 몰았다고?\" 무면허 운전·음주 스타 TOP 7 #연예인 #연예계소식 #남경주",
+        "matched_views": 57508,
+        "reason": "기간 경과 266일"
+      },
+      "table": {
+        "headers": [
+          "이름",
+          "분류",
+          "이슈 내용",
+          "현재 상황"
+        ]
+      },
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "\"성폭행\" 관련 화제 스타 TOP10",
+      "angle_type": "👤 성폭행",
+      "article_count": 3,
+      "source_article": "제자 성폭행 중 \"술 마시고 절대 운전 마\" 아내 전화받았다..남경주, '또' 음주운전 자백 촌극",
+      "source_url": "https://m.entertain.naver.com/article/108/0003491686",
+      "source_name": "엔터 많이 본 뉴스",
+      "related_names": [
+        "성폭행"
+      ],
+      "template": "인맥",
+      "score": 6.5,
+      "dup_check": {
+        "is_duplicate": false,
+        "status": "통과",
+        "matched_title": "",
+        "matched_views": 0,
+        "reason": ""
+      },
+      "table": {
+        "headers": [
+          "이름",
+          "분류",
+          "이슈 내용",
+          "현재 상황"
+        ]
+      },
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "\"침입\" 관련 화제 스타 TOP10",
+      "angle_type": "👤 침입",
+      "article_count": 3,
+      "source_article": "세종 중학교 흉기 난동 30대 공무원, 택배기사로 위장해 침입",
+      "source_url": "https://n.news.naver.com/article/023/0004013222?ntype=RANKING",
+      "source_name": "[폴백] 스포츠 랭킹",
+      "related_names": [
+        "침입"
       ],
       "template": "인맥",
       "score": 6.0,
@@ -659,75 +1511,283 @@
         ]
       },
       "channel": "정보주는하마"
+    },
+    {
+      "title": "\"중학교\" 관련 화제 스타 TOP10",
+      "angle_type": "👤 중학교",
+      "article_count": 3,
+      "source_article": "세종 중학교 흉기 난동 30대 공무원, 택배기사로 위장해 침입",
+      "source_url": "https://n.news.naver.com/article/023/0004013222?ntype=RANKING",
+      "source_name": "[폴백] 스포츠 랭킹",
+      "related_names": [
+        "중학교"
+      ],
+      "template": "인맥",
+      "score": 6.0,
+      "dup_check": {
+        "is_duplicate": false,
+        "status": "통과",
+        "matched_title": "",
+        "matched_views": 0,
+        "reason": ""
+      },
+      "table": {
+        "headers": [
+          "이름",
+          "분류",
+          "이슈 내용",
+          "현재 상황"
+        ]
+      },
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "\"미국, 역대급 기록?\" 스포츠 레전드 기록 TOP10",
+      "angle_type": "스포츠",
+      "article_count": 3,
+      "source_article": "미국 시상식에서 한국말로 이창동감독 부르는 미국 배우ㄷㄷ.SWF",
+      "source_url": "https://mlbpark.donga.com/mp/b.php?id=202612030120419820&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source_name": "MLB파크 불펜",
+      "related_names": [
+        "미국",
+        "선수명",
+        "바로가",
+        "아나",
+        "선발맞"
+      ],
+      "template": "스포츠 기록",
+      "score": 6.3,
+      "dup_check": {
+        "is_duplicate": false,
+        "status": "통과",
+        "matched_title": "",
+        "matched_views": 0,
+        "reason": ""
+      },
+      "table": {
+        "headers": [
+          "선수",
+          "소속팀",
+          "기록 내용",
+          "기록 가치"
+        ]
+      },
+      "channel": "초구딱"
+    },
+    {
+      "title": "\"징역\" 관련 화제 스타 TOP10",
+      "angle_type": "👤 징역",
+      "article_count": 4,
+      "source_article": "대법, 김건희 여사 '매관매직' 혐의 징역 5년 확정…바쉐론 시계는 무죄",
+      "source_url": "https://n.news.naver.com/article/008/0005450172?ntype=RANKING",
+      "source_name": "[폴백] 스포츠 랭킹",
+      "related_names": [
+        "징역"
+      ],
+      "template": "인맥",
+      "score": 6.0,
+      "dup_check": {
+        "is_duplicate": false,
+        "status": "통과",
+        "matched_title": "",
+        "matched_views": 0,
+        "reason": ""
+      },
+      "table": {
+        "headers": [
+          "이름",
+          "분류",
+          "이슈 내용",
+          "현재 상황"
+        ]
+      },
+      "channel": "초구딱"
+    },
+    {
+      "title": "\"확정\" 관련 화제 스타 TOP10",
+      "angle_type": "👤 확정",
+      "article_count": 4,
+      "source_article": "대법, 김건희 여사 '매관매직' 혐의 징역 5년 확정…바쉐론 시계는 무죄",
+      "source_url": "https://n.news.naver.com/article/008/0005450172?ntype=RANKING",
+      "source_name": "[폴백] 스포츠 랭킹",
+      "related_names": [
+        "확정"
+      ],
+      "template": "인맥",
+      "score": 6.0,
+      "dup_check": {
+        "is_duplicate": false,
+        "status": "통과",
+        "matched_title": "",
+        "matched_views": 0,
+        "reason": ""
+      },
+      "table": {
+        "headers": [
+          "이름",
+          "분류",
+          "이슈 내용",
+          "현재 상황"
+        ]
+      },
+      "channel": "초구딱"
+    },
+    {
+      "title": "\"매관매\" 관련 화제 스타 TOP10",
+      "angle_type": "👤 매관매",
+      "article_count": 4,
+      "source_article": "대법, 김건희 여사 '매관매직' 혐의 징역 5년 확정…바쉐론 시계는 무죄",
+      "source_url": "https://n.news.naver.com/article/008/0005450172?ntype=RANKING",
+      "source_name": "[폴백] 스포츠 랭킹",
+      "related_names": [
+        "매관매"
+      ],
+      "template": "인맥",
+      "score": 6.0,
+      "dup_check": {
+        "is_duplicate": false,
+        "status": "통과",
+        "matched_title": "",
+        "matched_views": 0,
+        "reason": ""
+      },
+      "table": {
+        "headers": [
+          "이름",
+          "분류",
+          "이슈 내용",
+          "현재 상황"
+        ]
+      },
+      "channel": "초구딱"
+    },
+    {
+      "title": "\"김건희\" 관련 화제 스타 TOP10",
+      "angle_type": "👤 김건희",
+      "article_count": 4,
+      "source_article": "대법, 김건희 여사 '매관매직' 혐의 징역 5년 확정…바쉐론 시계는 무죄",
+      "source_url": "https://n.news.naver.com/article/008/0005450172?ntype=RANKING",
+      "source_name": "[폴백] 스포츠 랭킹",
+      "related_names": [
+        "김건희"
+      ],
+      "template": "인맥",
+      "score": 6.0,
+      "dup_check": {
+        "is_duplicate": false,
+        "status": "통과",
+        "matched_title": "",
+        "matched_views": 0,
+        "reason": ""
+      },
+      "table": {
+        "headers": [
+          "이름",
+          "분류",
+          "이슈 내용",
+          "현재 상황"
+        ]
+      },
+      "channel": "초구딱"
+    },
+    {
+      "title": "\"무죄\" 관련 화제 스타 TOP10",
+      "angle_type": "👤 무죄",
+      "article_count": 3,
+      "source_article": "대법, 김건희 여사 '매관매직' 혐의 징역 5년 확정…바쉐론 시계는 무죄",
+      "source_url": "https://n.news.naver.com/article/008/0005450172?ntype=RANKING",
+      "source_name": "[폴백] 스포츠 랭킹",
+      "related_names": [
+        "무죄"
+      ],
+      "template": "인맥",
+      "score": 6.0,
+      "dup_check": {
+        "is_duplicate": false,
+        "status": "통과",
+        "matched_title": "",
+        "matched_views": 0,
+        "reason": ""
+      },
+      "table": {
+        "headers": [
+          "이름",
+          "분류",
+          "이슈 내용",
+          "현재 상황"
+        ]
+      },
+      "channel": "초구딱"
+    },
+    {
+      "title": "\"안내\" 관련 화제 스타 TOP10",
+      "angle_type": "👤 안내",
+      "article_count": 3,
+      "source_article": "[필독] 뉴스저작물 인용 관련 유의사항 및 가이드 안내",
+      "source_url": "https://mlbpark.donga.com/mp/b.php?p=1&b=notice&id=202508070000001926",
+      "source_name": "MLB파크 불펜",
+      "related_names": [
+        "안내"
+      ],
+      "template": "인맥",
+      "score": 6.0,
+      "dup_check": {
+        "is_duplicate": false,
+        "status": "통과",
+        "matched_title": "",
+        "matched_views": 0,
+        "reason": ""
+      },
+      "table": {
+        "headers": [
+          "이름",
+          "분류",
+          "이슈 내용",
+          "현재 상황"
+        ]
+      },
+      "channel": "초구딱"
     }
   ],
   "keyword_freq": [
     [
-      "경찰",
+      "남경주",
       3
     ],
     [
-      "비난",
+      "성폭행",
       3
     ],
     [
-      "유준상",
+      "침입",
       3
     ],
     [
-      "직접",
+      "중학교",
+      3
+    ],
+    [
+      "음주운전",
       2
     ],
     [
-      "결혼",
+      "제자",
       2
     ],
     [
-      "하루",
+      "자백",
       2
     ],
     [
-      "소식",
+      "아내",
       2
     ],
     [
-      "열었다",
+      "이렇게",
       2
     ],
     [
-      "화사",
-      2
-    ],
-    [
-      "행동",
-      2
-    ],
-    [
-      "관객석으로",
-      2
-    ],
-    [
-      "직후",
-      2
-    ],
-    [
-      "마이크",
-      2
-    ],
-    [
-      "사고",
-      2
-    ],
-    [
-      "보인",
-      2
-    ],
-    [
-      "이다해",
-      2
-    ],
-    [
-      "조리원",
+      "길거리",
       2
     ],
     [
@@ -735,37 +1795,89 @@
       2
     ],
     [
-      "이혼",
+      "이번엔",
       2
     ],
     [
-      "엄마",
+      "결혼",
+      2
+    ],
+    [
+      "사람",
+      2
+    ],
+    [
+      "같은",
+      2
+    ],
+    [
+      "추모",
+      2
+    ],
+    [
+      "년째",
+      2
+    ],
+    [
+      "하루",
+      2
+    ],
+    [
+      "유퀴즈",
+      2
+    ],
+    [
+      "카리나",
       2
     ]
   ],
   "name_freq": [
     [
-      "양홍원",
+      "남경주",
       3
     ],
     [
-      "경찰",
+      "성폭행",
       3
     ],
     [
-      "비난",
+      "침입",
       3
     ],
     [
-      "유준상",
+      "중학교",
       3
     ],
     [
-      "직접",
+      "제자",
       2
     ],
     [
-      "열애설",
+      "음주운",
+      2
+    ],
+    [
+      "자백",
+      2
+    ],
+    [
+      "아내",
+      2
+    ],
+    [
+      "이렇게",
+      2
+    ],
+    [
+      "길거리",
+      2
+    ],
+    [
+      "양홍원",
+      2
+    ],
+    [
+      "이번엔",
       2
     ],
     [
@@ -773,39 +1885,15 @@
       2
     ],
     [
-      "하루",
+      "사람",
       2
     ],
     [
-      "소식",
-      2
-    ],
-    [
-      "열었다",
-      2
-    ],
-    [
-      "화사",
-      2
-    ],
-    [
-      "관객석",
-      2
-    ],
-    [
-      "행동",
-      2
-    ],
-    [
-      "직후",
-      2
-    ],
-    [
-      "콘서트",
+      "같은",
       2
     ]
   ],
-  "total_topics_generated": 7,
-  "valid_topics": 7,
+  "total_topics_generated": 15,
+  "valid_topics": 15,
   "excluded_duplicates": 0
 }
