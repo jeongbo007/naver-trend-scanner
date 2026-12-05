@@ -1,5 +1,5 @@
 {
-  "scan_time": "2026-12-05 17:33:13",
+  "scan_time": "2026-12-05 20:58:48",
   "scanner_version": "v4.0",
   "source_stats": {
     "엔터 많이 본 뉴스": 30,
@@ -9,9 +9,9 @@
     "[폴백] 스포츠 랭킹": 30,
     "DC 연예인 갤러리": 0,
     "DC 국내야구 갤러리": 0,
-    "MLB파크 불펜": 0
+    "MLB파크 불펜": 30
   },
-  "total_articles": 60,
+  "total_articles": 90,
   "articles": [
     {
       "title": "'마운자로 투약' 윤남노, 확 달라진 안색인데…체중은 \"고작 1kg 감량\" (요할배2)",
@@ -284,8 +284,8 @@
       "channel": "정보주는하마"
     },
     {
-      "title": "거제 캠핑장서 SUV가 앉아있던 아이들 치어 3명 사상(종합2보)",
-      "url": "https://n.news.naver.com/article/001/0016482071?ntype=RANKING",
+      "title": "“냉동실에 가득 쟁여둘 필요 없네”…‘한 판 대신 1인분’ 작아진 치킨·피자",
+      "url": "https://n.news.naver.com/article/009/0005773764?ntype=RANKING",
       "source": "[폴백] 스포츠 랭킹",
       "category": "스포츠",
       "views": 0,
@@ -293,8 +293,8 @@
       "channel": "정보주는하마"
     },
     {
-      "title": "野 \"韓 학력세탁 고발\"…'연대 출신' 與의원 \"동문 자랑스럽다\"(종합2보)",
-      "url": "https://n.news.naver.com/article/001/0016482249?ntype=RANKING",
+      "title": "“죽겠다” 말한 뒤 추락사한 아들…보험금 지급 거절한 보험사, 법원 판단은",
+      "url": "https://n.news.naver.com/article/009/0005773779?ntype=RANKING",
       "source": "[폴백] 스포츠 랭킹",
       "category": "스포츠",
       "views": 0,
@@ -302,8 +302,8 @@
       "channel": "정보주는하마"
     },
     {
-      "title": "결혼 약속한 남자친구 살해…30대 여성 범행 후 도주했다 검거(종합2보)",
-      "url": "https://n.news.naver.com/article/001/0016482166?ntype=RANKING",
+      "title": "“앨리스 황, 결혼한 거 알면서도 내가 먼저 접근했다”…젠슨 황의 불륜 전말",
+      "url": "https://n.news.naver.com/article/009/0005773744?ntype=RANKING",
       "source": "[폴백] 스포츠 랭킹",
       "category": "스포츠",
       "views": 0,
@@ -311,8 +311,8 @@
       "channel": "정보주는하마"
     },
     {
-      "title": "李대통령 \"사욕을 가치로 포장…극좌·극우선동 사익 연합 심각\"(종합)",
-      "url": "https://n.news.naver.com/article/001/0016482242?ntype=RANKING",
+      "title": "“국회의원들, 봉사 안 하고 사진만” 분노한 김장훈, 연탄 집어던졌다",
+      "url": "https://n.news.naver.com/article/009/0005773736?ntype=RANKING",
       "source": "[폴백] 스포츠 랭킹",
       "category": "스포츠",
       "views": 0,
@@ -320,12 +320,192 @@
       "channel": "정보주는하마"
     },
     {
-      "title": "범죄 미드 '덱스터' 심취해 모방 살인…英 대학생 종신형",
-      "url": "https://n.news.naver.com/article/001/0016482254?ntype=RANKING",
+      "title": "유독 한국서 잘나가네…매출 2000억원 돌파한 ‘요가복계 샤넬’ 뭐길래",
+      "url": "https://n.news.naver.com/article/009/0005773758?ntype=RANKING",
       "source": "[폴백] 스포츠 랭킹",
       "category": "스포츠",
       "views": 0,
       "rank": 5,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "“탄핵 기각되면 민주당 해산”…“내란 침묵한 법관들, 탄핵엔 반대”",
+      "url": "https://n.news.naver.com/article/056/0012307539?ntype=RANKING",
+      "source": "[폴백] 스포츠 랭킹",
+      "category": "스포츠",
+      "views": 0,
+      "rank": 6,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "‘암’ 가족력의 경고…같은 암만 조심하면 될까?",
+      "url": "https://n.news.naver.com/article/056/0012307548?ntype=RANKING",
+      "source": "[폴백] 스포츠 랭킹",
+      "category": "스포츠",
+      "views": 0,
+      "rank": 7,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "내일도 전국에 겨울비…곳곳 최대 100mm↑",
+      "url": "https://n.news.naver.com/article/056/0012307559?ntype=RANKING",
+      "source": "[폴백] 스포츠 랭킹",
+      "category": "스포츠",
+      "views": 0,
+      "rank": 8,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "캠핑장서 SUV에 치여 어린이 3명 사상…광명서도 돌진 사고",
+      "url": "https://n.news.naver.com/article/056/0012307544?ntype=RANKING",
+      "source": "[폴백] 스포츠 랭킹",
+      "category": "스포츠",
+      "views": 0,
+      "rank": 9,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "강풍에 집중호우까지…때아닌 겨울비, 안전 유의해야",
+      "url": "https://n.news.naver.com/article/056/0012307543?ntype=RANKING",
+      "source": "[폴백] 스포츠 랭킹",
+      "category": "스포츠",
+      "views": 0,
+      "rank": 10,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "대장내시경 받을 때마다 고역이었는데…내년엔 달라진다",
+      "url": "https://n.news.naver.com/article/215/0001275098?ntype=RANKING",
+      "source": "[폴백] 스포츠 랭킹",
+      "category": "스포츠",
+      "views": 0,
+      "rank": 11,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "\"12월에 이게 무슨 일\"…강수량 기록 줄줄이 깨졌다",
+      "url": "https://n.news.naver.com/article/215/0001275125?ntype=RANKING",
+      "source": "[폴백] 스포츠 랭킹",
+      "category": "스포츠",
+      "views": 0,
+      "rank": 12,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "삼전닉스 급락에 개미들 '조마조마'…월요일 장 앞두고 나온 분석",
+      "url": "https://n.news.naver.com/article/215/0001275130?ntype=RANKING",
+      "source": "[폴백] 스포츠 랭킹",
+      "category": "스포츠",
+      "views": 0,
+      "rank": 13,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "매달 임대료만 '1억원'...박찬호 빌딩 '143억원→800억원' 됐다",
+      "url": "https://n.news.naver.com/article/215/0001275127?ntype=RANKING",
+      "source": "[폴백] 스포츠 랭킹",
+      "category": "스포츠",
+      "views": 0,
+      "rank": 14,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "삼성전자, '사상 최대' 인수 나섰다...'어떤 회사길래'",
+      "url": "https://n.news.naver.com/article/215/0001275091?ntype=RANKING",
+      "source": "[폴백] 스포츠 랭킹",
+      "category": "스포츠",
+      "views": 0,
+      "rank": 15,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "\"손절·물타기 하지 말고 버텨야\"…삼전닉스 물린 개미들에 조언 \"더 빠질 여지 없다\"",
+      "url": "https://n.news.naver.com/article/014/0005614692?ntype=RANKING",
+      "source": "[폴백] 스포츠 랭킹",
+      "category": "스포츠",
+      "views": 0,
+      "rank": 16,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "\"분명 왼팔을 쳤는데?\"···오른 어깨 파열로 돈 받아낸 40대",
+      "url": "https://n.news.naver.com/article/014/0005614641?ntype=RANKING",
+      "source": "[폴백] 스포츠 랭킹",
+      "category": "스포츠",
+      "views": 0,
+      "rank": 17,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "\"10억 아파트 고작 3000만원 올랐다\" 믿었는데...같은 주택, 다른 통계",
+      "url": "https://n.news.naver.com/article/014/0005614701?ntype=RANKING",
+      "source": "[폴백] 스포츠 랭킹",
+      "category": "스포츠",
+      "views": 0,
+      "rank": 18,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "\"3만9000원에 사서 23만원에 팔았다\"…워런 버핏 만난 전문가의 조언",
+      "url": "https://n.news.naver.com/article/014/0005614663?ntype=RANKING",
+      "source": "[폴백] 스포츠 랭킹",
+      "category": "스포츠",
+      "views": 0,
+      "rank": 19,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "박명수 \"커닝해서 대학 간 연예인 알고 있다…말하면 끝난다\"",
+      "url": "https://n.news.naver.com/article/014/0005614667?ntype=RANKING",
+      "source": "[폴백] 스포츠 랭킹",
+      "category": "스포츠",
+      "views": 0,
+      "rank": 20,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "“엄마한테 왜 그래” 부부싸움 말리던 10대 아들 폭행·흉기 휘두른 50대父",
+      "url": "https://n.news.naver.com/article/081/0003706238?ntype=RANKING",
+      "source": "[폴백] 스포츠 랭킹",
+      "category": "스포츠",
+      "views": 0,
+      "rank": 21,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "10대들 집단 폭행에 40대 가장 사망…하루종일 일해 아들 부양하던 中남성",
+      "url": "https://n.news.naver.com/article/081/0003706259?ntype=RANKING",
+      "source": "[폴백] 스포츠 랭킹",
+      "category": "스포츠",
+      "views": 0,
+      "rank": 22,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "토스트 굽는 영상 올리자 ‘500만원’ 포상…‘천만뷰’ 화제의 알바생 정체",
+      "url": "https://n.news.naver.com/article/081/0003706252?ntype=RANKING",
+      "source": "[폴백] 스포츠 랭킹",
+      "category": "스포츠",
+      "views": 0,
+      "rank": 23,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "이선영 아나 “임신 8개월, 가슴에 붕대 감고 뉴스 진행…복귀 전엔 공포”",
+      "url": "https://n.news.naver.com/article/081/0003706240?ntype=RANKING",
+      "source": "[폴백] 스포츠 랭킹",
+      "category": "스포츠",
+      "views": 0,
+      "rank": 24,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "“어깨 아프면 혈당 재보세요”…오십견과 ‘이 병’ 의외의 연결고리 나왔다",
+      "url": "https://n.news.naver.com/article/081/0003706261?ntype=RANKING",
+      "source": "[폴백] 스포츠 랭킹",
+      "category": "스포츠",
+      "views": 0,
+      "rank": 25,
       "channel": "정보주는하마"
     },
     {
@@ -334,7 +514,7 @@
       "source": "[폴백] 스포츠 랭킹",
       "category": "스포츠",
       "views": 0,
-      "rank": 6,
+      "rank": 26,
       "channel": "정보주는하마"
     },
     {
@@ -343,7 +523,7 @@
       "source": "[폴백] 스포츠 랭킹",
       "category": "스포츠",
       "views": 0,
-      "rank": 7,
+      "rank": 27,
       "channel": "정보주는하마"
     },
     {
@@ -352,7 +532,7 @@
       "source": "[폴백] 스포츠 랭킹",
       "category": "스포츠",
       "views": 0,
-      "rank": 8,
+      "rank": 28,
       "channel": "정보주는하마"
     },
     {
@@ -361,192 +541,12 @@
       "source": "[폴백] 스포츠 랭킹",
       "category": "스포츠",
       "views": 0,
-      "rank": 9,
+      "rank": 29,
       "channel": "정보주는하마"
     },
     {
       "title": "'학력 누락' 중수청 고발에 외신 보도까지…한준호 '첩첩산중'",
       "url": "https://n.news.naver.com/article/437/0000524131?ntype=RANKING",
-      "source": "[폴백] 스포츠 랭킹",
-      "category": "스포츠",
-      "views": 0,
-      "rank": 10,
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "내가 내일 죽는다면…소중한 사람에게 쓰레기 남기지 않는 ‘데스 클리닝’",
-      "url": "https://n.news.naver.com/article/028/0002835486?ntype=RANKING",
-      "source": "[폴백] 스포츠 랭킹",
-      "category": "스포츠",
-      "views": 0,
-      "rank": 11,
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "뉴욕 지하철서 10대들 폭행…중국계 셰프 치료받다 숨져",
-      "url": "https://n.news.naver.com/article/028/0002835528?ntype=RANKING",
-      "source": "[폴백] 스포츠 랭킹",
-      "category": "스포츠",
-      "views": 0,
-      "rank": 12,
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "토스트 굽는 영상 하나로 1000만뷰…본사, 알바생에 500만원 쐈다",
-      "url": "https://n.news.naver.com/article/028/0002835522?ntype=RANKING",
-      "source": "[폴백] 스포츠 랭킹",
-      "category": "스포츠",
-      "views": 0,
-      "rank": 13,
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "“머리카락은 안 들켜, 카메라 고정”…이번엔 내신 시험 ‘AI 커닝’ 글 논란",
-      "url": "https://n.news.naver.com/article/028/0002835524?ntype=RANKING",
-      "source": "[폴백] 스포츠 랭킹",
-      "category": "스포츠",
-      "views": 0,
-      "rank": 14,
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "“더러운…” 한준호 ‘인종 비하’ 발언, 홍콩 언론도 보도",
-      "url": "https://n.news.naver.com/article/028/0002835527?ntype=RANKING",
-      "source": "[폴백] 스포츠 랭킹",
-      "category": "스포츠",
-      "views": 0,
-      "rank": 15,
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "‘12월에 20도’ 역대 최강 엘니뇨, 내년 봄까지 간다",
-      "url": "https://n.news.naver.com/article/005/0001889405?ntype=RANKING",
-      "source": "[폴백] 스포츠 랭킹",
-      "category": "스포츠",
-      "views": 0,
-      "rank": 16,
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "“머리카락에 카메라, 수학 빼고 1등급”…고교 내신 커닝 주장에 경찰 조사",
-      "url": "https://n.news.naver.com/article/005/0001889417?ntype=RANKING",
-      "source": "[폴백] 스포츠 랭킹",
-      "category": "스포츠",
-      "views": 0,
-      "rank": 17,
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "트럼프, 한국 콕 집어 경고…“美에 공장 안 지으면 300% 관세”",
-      "url": "https://n.news.naver.com/article/005/0001889418?ntype=RANKING",
-      "source": "[폴백] 스포츠 랭킹",
-      "category": "스포츠",
-      "views": 0,
-      "rank": 18,
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "뉴욕 지하철서 10대 3명에게 폭행당한 40대 중국계 남성 사망",
-      "url": "https://n.news.naver.com/article/005/0001889422?ntype=RANKING",
-      "source": "[폴백] 스포츠 랭킹",
-      "category": "스포츠",
-      "views": 0,
-      "rank": 19,
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "로이터 “SK하이닉스, 美 60조원 규모 낸드 공장 계획 철회”",
-      "url": "https://n.news.naver.com/article/005/0001889409?ntype=RANKING",
-      "source": "[폴백] 스포츠 랭킹",
-      "category": "스포츠",
-      "views": 0,
-      "rank": 20,
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "“전염력 높아” 코로나19 새 변이 ‘페리조브’ 확산",
-      "url": "https://n.news.naver.com/article/016/0002733012?ntype=RANKING",
-      "source": "[폴백] 스포츠 랭킹",
-      "category": "스포츠",
-      "views": 0,
-      "rank": 21,
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "263억 나인원한남 산 형, 19살 동생에게 68억 집 팔았다…알고보니 반도체 회장家",
-      "url": "https://n.news.naver.com/article/016/0002732850?ntype=RANKING",
-      "source": "[폴백] 스포츠 랭킹",
-      "category": "스포츠",
-      "views": 0,
-      "rank": 22,
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "‘300만원 주고 명품패딩 사느니’…2030女 꽂혔다는 ‘이 옷’",
-      "url": "https://n.news.naver.com/article/016/0002732930?ntype=RANKING",
-      "source": "[폴백] 스포츠 랭킹",
-      "category": "스포츠",
-      "views": 0,
-      "rank": 23,
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "예비신랑 살해 후 음주운전 도주한 예비신부, 검거",
-      "url": "https://n.news.naver.com/article/016/0002732997?ntype=RANKING",
-      "source": "[폴백] 스포츠 랭킹",
-      "category": "스포츠",
-      "views": 0,
-      "rank": 24,
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "한국 여권, 최상위권인 줄 알았는데…종합 경쟁력 ‘29위’",
-      "url": "https://n.news.naver.com/article/016/0002733016?ntype=RANKING",
-      "source": "[폴백] 스포츠 랭킹",
-      "category": "스포츠",
-      "views": 0,
-      "rank": 25,
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "AI에 13만원 주고 \"돈 벌어와\" 시킨 직장인, 10개월 만에 4억대 매출",
-      "url": "https://n.news.naver.com/article/018/0006420684?ntype=RANKING",
-      "source": "[폴백] 스포츠 랭킹",
-      "category": "스포츠",
-      "views": 0,
-      "rank": 26,
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "아버지에 6000만원 빌려 창업…게임 역사를 바꾼 26세 청년",
-      "url": "https://n.news.naver.com/article/018/0006420676?ntype=RANKING",
-      "source": "[폴백] 스포츠 랭킹",
-      "category": "스포츠",
-      "views": 0,
-      "rank": 27,
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "\"10대들에 맞아 숨진 中남성\"...'뉴욕 지하철 참변'에 21억 모여",
-      "url": "https://n.news.naver.com/article/018/0006420717?ntype=RANKING",
-      "source": "[폴백] 스포츠 랭킹",
-      "category": "스포츠",
-      "views": 0,
-      "rank": 28,
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "'피 묻은 옷 입고 경찰서에'...예비신랑 살해한 女, 음주운전 도주했다가",
-      "url": "https://n.news.naver.com/article/018/0006420715?ntype=RANKING",
-      "source": "[폴백] 스포츠 랭킹",
-      "category": "스포츠",
-      "views": 0,
-      "rank": 29,
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "일본서 사 오던 ‘그 라면’…웃돈 4배 거래되더니 국내 풀린다",
-      "url": "https://n.news.naver.com/article/018/0006420687?ntype=RANKING",
       "source": "[폴백] 스포츠 랭킹",
       "category": "스포츠",
       "views": 0,
@@ -559,18 +559,18 @@
       "article_count": 60,
       "topics": [
         {
-          "title": "\"숨은 부자였다고?\" 연예인 자산 서열 TOP10",
+          "title": "\"억원, 자산이 이 정도였다고?\" 연예인 숨은 자산 서열 TOP10",
           "angle_type": "자산·몸값",
-          "article_count": 6,
+          "article_count": 5,
           "source_article": "“너무 처참하다” “차라리 한국서 떠나라” 날벼락 맞더니…결국 회당 출연료 5억 쐈다",
           "source_url": "https://m.entertain.naver.com/article/112/0003815321",
           "source_name": "엔터 많이 본 뉴스",
           "related_names": [
+            "억원",
+            "한국서",
             "너무",
             "처참하",
-            "차라리",
-            "한국서",
-            "떠나라"
+            "차라리"
           ],
           "template": "자산 서열",
           "score": 7.6,
@@ -592,21 +592,21 @@
           "channel": "정보주는하마"
         },
         {
-          "title": "\"음주운까지 이럴 줄은...\" 올해 팬들 분노 터진 스타 TOP10",
-          "angle_type": "논란·사건",
+          "title": "\"아들이랑 형제였다고?\" 놀라운 연예계 가족 TOP10",
+          "angle_type": "가족·혈연",
           "article_count": 6,
-          "source_article": "野 \"韓 학력세탁 고발\"…'연대 출신' 與의원 \"동문 자랑스럽다\"(종합2보)",
-          "source_url": "https://n.news.naver.com/article/001/0016482249?ntype=RANKING",
-          "source_name": "[폴백] 스포츠 랭킹",
+          "source_article": "주진모♥민혜연, 결혼 7년 만에 생긴 2세 성별 확인…\"내 예상이 맞네\" ('의사 혜연')",
+          "source_url": "https://m.entertain.naver.com/article/312/0000787650",
+          "source_name": "엔터 많이 본 뉴스",
           "related_names": [
-            "음주운",
-            "예비신",
-            "살해",
-            "학력세",
-            "고발"
+            "아들",
+            "주진모",
+            "민혜연",
+            "결혼",
+            "생긴"
           ],
-          "template": "논란 집합",
-          "score": 7.5,
+          "template": "동갑내기",
+          "score": 7.1,
           "dup_check": {
             "is_duplicate": false,
             "status": "통과",
@@ -617,9 +617,9 @@
           "table": {
             "headers": [
               "이름",
-              "소속·직업",
-              "논란 내용",
-              "현재 상황"
+              "나이",
+              "대표작",
+              "현재 활동"
             ]
           },
           "channel": "정보주는하마"
@@ -627,16 +627,16 @@
         {
           "title": "\"결혼 결혼 상대가 누구?\" 화제의 결혼 발표 스타 TOP10",
           "angle_type": "결혼·이혼",
-          "article_count": 5,
+          "article_count": 6,
           "source_article": "조권, ‘양성애자’ 구용구와 열애설 결국 해명 “우리 우정 포에버”",
           "source_url": "https://m.entertain.naver.com/article/109/0005649575",
           "source_name": "엔터 많이 본 뉴스",
           "related_names": [
             "결혼",
-            "약속한",
-            "살해",
             "조권",
-            "양성애"
+            "양성애",
+            "구용구",
+            "열애설"
           ],
           "template": "결혼 화제",
           "score": 6.8,
@@ -658,137 +658,21 @@
           "channel": "정보주는하마"
         },
         {
-          "title": "\"만원 자산이 얼마?\" 만원급 자산가 스타 TOP10",
-          "angle_type": "👤 만원",
-          "article_count": 4,
-          "source_article": "토스트 굽는 영상 하나로 1000만뷰…본사, 알바생에 500만원 쐈다",
-          "source_url": "https://n.news.naver.com/article/028/0002835522?ntype=RANKING",
-          "source_name": "[폴백] 스포츠 랭킹",
-          "related_names": [
-            "만원"
-          ],
-          "template": "자산 서열",
-          "score": 6.5,
-          "dup_check": {
-            "is_duplicate": false,
-            "status": "통과",
-            "matched_title": "",
-            "matched_views": 0,
-            "reason": ""
-          },
-          "table": {
-            "headers": [
-              "이름",
-              "주요 수입원",
-              "추정 자산",
-              "자산 특이점"
-            ]
-          },
-          "channel": "정보주는하마"
-        },
-        {
-          "title": "\"지하철 자산이 얼마?\" 지하철급 자산가 스타 TOP10",
-          "angle_type": "👤 지하철",
-          "article_count": 3,
-          "source_article": "뉴욕 지하철서 10대들 폭행…중국계 셰프 치료받다 숨져",
-          "source_url": "https://n.news.naver.com/article/028/0002835528?ntype=RANKING",
-          "source_name": "[폴백] 스포츠 랭킹",
-          "related_names": [
-            "지하철"
-          ],
-          "template": "자산 서열",
-          "score": 6.5,
-          "dup_check": {
-            "is_duplicate": false,
-            "status": "통과",
-            "matched_title": "",
-            "matched_views": 0,
-            "reason": ""
-          },
-          "table": {
-            "headers": [
-              "이름",
-              "주요 수입원",
-              "추정 자산",
-              "자산 특이점"
-            ]
-          },
-          "channel": "정보주는하마"
-        },
-        {
-          "title": "\"뉴욕 자산이 얼마?\" 뉴욕급 자산가 스타 TOP10",
-          "angle_type": "👤 뉴욕",
-          "article_count": 3,
-          "source_article": "뉴욕 지하철서 10대들 폭행…중국계 셰프 치료받다 숨져",
-          "source_url": "https://n.news.naver.com/article/028/0002835528?ntype=RANKING",
-          "source_name": "[폴백] 스포츠 랭킹",
-          "related_names": [
-            "뉴욕"
-          ],
-          "template": "자산 서열",
-          "score": 6.5,
-          "dup_check": {
-            "is_duplicate": false,
-            "status": "통과",
-            "matched_title": "",
-            "matched_views": 0,
-            "reason": ""
-          },
-          "table": {
-            "headers": [
-              "이름",
-              "주요 수입원",
-              "추정 자산",
-              "자산 특이점"
-            ]
-          },
-          "channel": "정보주는하마"
-        },
-        {
-          "title": "\"이 둘이 가족이라고?\" 놀라운 연예계 혈연 TOP10",
-          "angle_type": "가족·혈연",
+          "title": "\"올해 대체 무슨 일이\" 팬들 충격 받은 스타 TOP10",
+          "angle_type": "논란·사건",
           "article_count": 2,
-          "source_article": "주진모♥민혜연, 결혼 7년 만에 생긴 2세 성별 확인…\"내 예상이 맞네\" ('의사 혜연')",
-          "source_url": "https://m.entertain.naver.com/article/312/0000787650",
-          "source_name": "엔터 많이 본 뉴스",
-          "related_names": [
-            "주진모",
-            "민혜연",
-            "결혼",
-            "생긴",
-            "성별"
-          ],
-          "template": "동갑내기",
-          "score": 6.4,
-          "dup_check": {
-            "is_duplicate": false,
-            "status": "통과",
-            "matched_title": "",
-            "matched_views": 0,
-            "reason": ""
-          },
-          "table": {
-            "headers": [
-              "이름",
-              "나이",
-              "대표작",
-              "현재 활동"
-            ]
-          },
-          "channel": "정보주는하마"
-        },
-        {
-          "title": "\"살해 결혼설?\" 살해 연애사 총정리",
-          "angle_type": "👤 살해",
-          "article_count": 3,
-          "source_article": "결혼 약속한 남자친구 살해…30대 여성 범행 후 도주했다 검거(종합2보)",
-          "source_url": "https://n.news.naver.com/article/001/0016482166?ntype=RANKING",
+          "source_article": "결혼 약속한 연인 살해…음주운전해 서울까지 도주",
+          "source_url": "https://n.news.naver.com/article/437/0000524126?ntype=RANKING",
           "source_name": "[폴백] 스포츠 랭킹",
           "related_names": [
-            "살해"
+            "결혼",
+            "약속한",
+            "연인",
+            "살해",
+            "음주운"
           ],
-          "template": "결혼 화제",
-          "score": 6.3,
+          "template": "논란 집합",
+          "score": 6.8,
           "dup_check": {
             "is_duplicate": false,
             "status": "통과",
@@ -799,24 +683,28 @@
           "table": {
             "headers": [
               "이름",
-              "배우자",
-              "결혼 시점",
-              "화제 포인트"
+              "소속·직업",
+              "논란 내용",
+              "현재 상황"
             ]
           },
           "channel": "정보주는하마"
         },
         {
-          "title": "\"달라진\" 관련 화제 스타 TOP10",
-          "angle_type": "👤 달라진",
+          "title": "\"죽을 고비 넘기고 돌아왔다\" 투병 이겨낸 스타 TOP10",
+          "angle_type": "투병·건강",
           "article_count": 3,
-          "source_article": "'마운자로 투약' 윤남노, 확 달라진 안색인데…체중은 \"고작 1kg 감량\" (요할배2)",
-          "source_url": "https://m.entertain.naver.com/article/311/0002087277",
+          "source_article": "쌍꺼풀 수술 의혹 후…브아글 가인, 트레이드마크 '무쌍' 공개",
+          "source_url": "https://m.entertain.naver.com/article/109/0005649549",
           "source_name": "엔터 많이 본 뉴스",
           "related_names": [
-            "달라진"
+            "쌍꺼풀",
+            "수술",
+            "의혹",
+            "브아글",
+            "가인"
           ],
-          "template": "인맥",
+          "template": "투병 극복",
           "score": 6.0,
           "dup_check": {
             "is_duplicate": false,
@@ -828,22 +716,22 @@
           "table": {
             "headers": [
               "이름",
-              "분류",
-              "이슈 내용",
-              "현재 상황"
+              "투병 질환",
+              "공백기",
+              "복귀 작품"
             ]
           },
           "channel": "정보주는하마"
         },
         {
-          "title": "\"김우빈\" 관련 화제 스타 TOP10",
-          "angle_type": "👤 김우빈",
-          "article_count": 3,
-          "source_article": "'기프트' 김우빈, 장례식장 당당 등장...서은수와 뜻밖의 만남",
-          "source_url": "https://m.entertain.naver.com/article/465/0000021534",
+          "title": "\"달라진\" 관련 화제 스타 TOP10",
+          "angle_type": "👤 달라진",
+          "article_count": 4,
+          "source_article": "'마운자로 투약' 윤남노, 확 달라진 안색인데…체중은 \"고작 1kg 감량\" (요할배2)",
+          "source_url": "https://m.entertain.naver.com/article/311/0002087277",
           "source_name": "엔터 많이 본 뉴스",
           "related_names": [
-            "김우빈"
+            "달라진"
           ],
           "template": "인맥",
           "score": 6.0,
@@ -894,14 +782,14 @@
           "channel": "정보주는하마"
         },
         {
-          "title": "\"예비신\" 관련 화제 스타 TOP10",
-          "angle_type": "👤 예비신",
+          "title": "\"김우빈\" 관련 화제 스타 TOP10",
+          "angle_type": "👤 김우빈",
           "article_count": 3,
-          "source_article": "“남친이 산타 카리나 봐서 화나요”…‘예비신부’ 러블리즈 진, 뜻밖의 반응",
-          "source_url": "https://m.entertain.naver.com/article/144/0001153408",
+          "source_article": "'기프트' 김우빈, 장례식장 당당 등장...서은수와 뜻밖의 만남",
+          "source_url": "https://m.entertain.naver.com/article/465/0000021534",
           "source_name": "엔터 많이 본 뉴스",
           "related_names": [
-            "예비신"
+            "김우빈"
           ],
           "template": "인맥",
           "score": 6.0,
@@ -918,68 +806,6 @@
               "분류",
               "이슈 내용",
               "현재 상황"
-            ]
-          },
-          "channel": "정보주는하마"
-        },
-        {
-          "title": "\"이번엔, 대체 무슨 일이?\" 이번엔 관련 이슈 총정리",
-          "angle_type": "👤 이번엔",
-          "article_count": 3,
-          "source_article": "'박보검 닮은 사위' 자랑하더니…환갑 이승철, 이번엔 잘생긴 손자 공개",
-          "source_url": "https://m.entertain.naver.com/article/117/0004130770",
-          "source_name": "엔터 많이 본 뉴스",
-          "related_names": [
-            "이번엔"
-          ],
-          "template": "논란 집합",
-          "score": 6.0,
-          "dup_check": {
-            "is_duplicate": false,
-            "status": "통과",
-            "matched_title": "",
-            "matched_views": 0,
-            "reason": ""
-          },
-          "table": {
-            "headers": [
-              "이름",
-              "소속·직업",
-              "논란 내용",
-              "현재 상황"
-            ]
-          },
-          "channel": "정보주는하마"
-        },
-        {
-          "title": "\"죽을 고비 넘기고 돌아왔다\" 투병 이겨낸 스타 TOP10",
-          "angle_type": "투병·건강",
-          "article_count": 2,
-          "source_article": "쌍꺼풀 수술 의혹 후…브아글 가인, 트레이드마크 '무쌍' 공개",
-          "source_url": "https://m.entertain.naver.com/article/109/0005649549",
-          "source_name": "엔터 많이 본 뉴스",
-          "related_names": [
-            "쌍꺼풀",
-            "수술",
-            "의혹",
-            "브아글",
-            "가인"
-          ],
-          "template": "투병 극복",
-          "score": 5.5,
-          "dup_check": {
-            "is_duplicate": false,
-            "status": "통과",
-            "matched_title": "",
-            "matched_views": 0,
-            "reason": ""
-          },
-          "table": {
-            "headers": [
-              "이름",
-              "투병 질환",
-              "공백기",
-              "복귀 작품"
             ]
           },
           "channel": "정보주는하마"
@@ -1016,15 +842,11 @@
       ],
       "keyword_freq": [
         [
-          "결혼",
-          4
-        ],
-        [
-          "만원",
-          4
-        ],
-        [
           "달라진",
+          3
+        ],
+        [
+          "결혼",
           3
         ],
         [
@@ -1032,23 +854,15 @@
           3
         ],
         [
-          "김우빈",
-          3
-        ],
-        [
           "기프트",
           3
         ],
         [
-          "이번엔",
+          "김우빈",
           3
         ],
         [
-          "살해",
-          3
-        ],
-        [
-          "뉴욕",
+          "아들",
           3
         ],
         [
@@ -1056,11 +870,15 @@
           2
         ],
         [
-          "쐈다",
+          "고작",
           2
         ],
         [
-          "류효영",
+          "올랐다",
+          2
+        ],
+        [
+          "한국서",
           2
         ],
         [
@@ -1068,11 +886,15 @@
           2
         ],
         [
-          "뜻밖의",
+          "류효영",
           2
         ],
         [
-          "얼굴",
+          "나왔다",
+          2
+        ],
+        [
+          "뜻밖의",
           2
         ],
         [
@@ -1080,7 +902,11 @@
           2
         ],
         [
-          "출신",
+          "얼굴",
+          2
+        ],
+        [
+          "알고",
           2
         ],
         [
@@ -1092,21 +918,17 @@
           2
         ],
         [
-          "산타",
+          "반대",
           2
         ]
       ],
       "name_freq": [
         [
-          "결혼",
-          4
-        ],
-        [
-          "만원",
-          4
-        ],
-        [
           "달라진",
+          4
+        ],
+        [
+          "결혼",
           3
         ],
         [
@@ -1114,35 +936,15 @@
           3
         ],
         [
-          "김우빈",
-          3
-        ],
-        [
           "기프트",
           3
         ],
         [
-          "예비신",
+          "김우빈",
           3
         ],
         [
-          "이번엔",
-          3
-        ],
-        [
-          "살해",
-          3
-        ],
-        [
-          "음주운",
-          3
-        ],
-        [
-          "지하철",
-          3
-        ],
-        [
-          "뉴욕",
+          "아들",
           3
         ],
         [
@@ -1150,59 +952,319 @@
           2
         ],
         [
-          "쐈다",
+          "고작",
+          2
+        ],
+        [
+          "올랐다",
+          2
+        ],
+        [
+          "한국서",
           2
         ],
         [
           "류효영",
+          2
+        ],
+        [
+          "이태성",
+          2
+        ],
+        [
+          "신랑수",
+          2
+        ],
+        [
+          "나왔다",
+          2
+        ],
+        [
+          "뜻밖의",
           2
         ]
       ],
       "angle_scores": [
         [
           "자산·몸값",
-          6
-        ],
-        [
-          "논란·사건",
-          6
-        ],
-        [
-          "결혼·이혼",
           5
         ],
         [
-          "투병·건강",
+          "논란·사건",
           2
         ],
         [
+          "결혼·이혼",
+          6
+        ],
+        [
+          "투병·건강",
+          3
+        ],
+        [
           "가족·혈연",
-          2
+          6
         ]
       ]
     },
     "초구딱": {
-      "article_count": 0,
-      "topics": [],
-      "keyword_freq": [],
-      "name_freq": [],
-      "angle_scores": []
+      "article_count": 30,
+      "topics": [
+        {
+          "title": "\"네요\" 관련 화제 스타 TOP10",
+          "angle_type": "👤 네요",
+          "article_count": 4,
+          "source_article": "팰리스는 승점 6을 먹어야할 상황이 1로 바뀌었네요",
+          "source_url": "https://mlbpark.donga.com/mp/b.php?id=202612060120496200&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+          "source_name": "MLB파크 불펜",
+          "related_names": [
+            "네요"
+          ],
+          "template": "인맥",
+          "score": 6.0,
+          "dup_check": {
+            "is_duplicate": false,
+            "status": "통과",
+            "matched_title": "",
+            "matched_views": 0,
+            "reason": ""
+          },
+          "table": {
+            "headers": [
+              "이름",
+              "분류",
+              "이슈 내용",
+              "현재 상황"
+            ]
+          },
+          "channel": "초구딱"
+        },
+        {
+          "title": "\"안내\" 관련 화제 스타 TOP10",
+          "angle_type": "👤 안내",
+          "article_count": 3,
+          "source_article": "[필독] 뉴스저작물 인용 관련 유의사항 및 가이드 안내",
+          "source_url": "https://mlbpark.donga.com/mp/b.php?p=1&b=notice&id=202508070000001926",
+          "source_name": "MLB파크 불펜",
+          "related_names": [
+            "안내"
+          ],
+          "template": "인맥",
+          "score": 6.0,
+          "dup_check": {
+            "is_duplicate": false,
+            "status": "통과",
+            "matched_title": "",
+            "matched_views": 0,
+            "reason": ""
+          },
+          "table": {
+            "headers": [
+              "이름",
+              "분류",
+              "이슈 내용",
+              "현재 상황"
+            ]
+          },
+          "channel": "초구딱"
+        },
+        {
+          "title": "\"개리\" 관련 화제 스타 TOP10",
+          "angle_type": "👤 개리",
+          "article_count": 3,
+          "source_article": "이안 개리 몸이 너무 깨끗함 ㄷㄷ",
+          "source_url": "https://mlbpark.donga.com/mp/b.php?id=202612060120496197&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+          "source_name": "MLB파크 불펜",
+          "related_names": [
+            "개리"
+          ],
+          "template": "인맥",
+          "score": 6.0,
+          "dup_check": {
+            "is_duplicate": false,
+            "status": "통과",
+            "matched_title": "",
+            "matched_views": 0,
+            "reason": ""
+          },
+          "table": {
+            "headers": [
+              "이름",
+              "분류",
+              "이슈 내용",
+              "현재 상황"
+            ]
+          },
+          "channel": "초구딱"
+        },
+        {
+          "title": "\"이 기록은 못 깬다\" 역대급 스포츠 기록 TOP10",
+          "angle_type": "스포츠",
+          "article_count": 2,
+          "source_article": "와 지금 나온 저 브라질선수",
+          "source_url": "https://mlbpark.donga.com/mp/b.php?id=202612060120496071&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+          "source_name": "MLB파크 불펜",
+          "related_names": [
+            "선수명",
+            "바로가",
+            "업데이",
+            "지금",
+            "나온"
+          ],
+          "template": "스포츠 기록",
+          "score": 5.8,
+          "dup_check": {
+            "is_duplicate": false,
+            "status": "통과",
+            "matched_title": "",
+            "matched_views": 0,
+            "reason": ""
+          },
+          "table": {
+            "headers": [
+              "선수",
+              "소속팀",
+              "기록 내용",
+              "기록 가치"
+            ]
+          },
+          "channel": "초구딱"
+        }
+      ],
+      "keyword_freq": [
+        [
+          "안내",
+          3
+        ],
+        [
+          "개리",
+          3
+        ],
+        [
+          "업데이트",
+          2
+        ],
+        [
+          "조치",
+          2
+        ],
+        [
+          "이안",
+          2
+        ],
+        [
+          "리센느",
+          2
+        ],
+        [
+          "위반",
+          1
+        ],
+        [
+          "말머리",
+          1
+        ],
+        [
+          "사항",
+          1
+        ],
+        [
+          "시행",
+          1
+        ],
+        [
+          "처리",
+          1
+        ],
+        [
+          "향후",
+          1
+        ],
+        [
+          "필독",
+          1
+        ],
+        [
+          "뉴스저작물",
+          1
+        ],
+        [
+          "가이드",
+          1
+        ],
+        [
+          "유의사항",
+          1
+        ],
+        [
+          "인용",
+          1
+        ],
+        [
+          "해외",
+          1
+        ],
+        [
+          "접속",
+          1
+        ],
+        [
+          "장애",
+          1
+        ]
+      ],
+      "name_freq": [
+        [
+          "네요",
+          4
+        ],
+        [
+          "안내",
+          3
+        ],
+        [
+          "개리",
+          3
+        ],
+        [
+          "업데이",
+          2
+        ],
+        [
+          "조치",
+          2
+        ],
+        [
+          "이안",
+          2
+        ],
+        [
+          "리센느",
+          2
+        ]
+      ],
+      "angle_scores": [
+        [
+          "스포츠",
+          2
+        ]
+      ]
     }
   },
   "topics": [
     {
-      "title": "\"숨은 부자였다고?\" 연예인 자산 서열 TOP10",
+      "title": "\"억원, 자산이 이 정도였다고?\" 연예인 숨은 자산 서열 TOP10",
       "angle_type": "자산·몸값",
-      "article_count": 6,
+      "article_count": 5,
       "source_article": "“너무 처참하다” “차라리 한국서 떠나라” 날벼락 맞더니…결국 회당 출연료 5억 쐈다",
       "source_url": "https://m.entertain.naver.com/article/112/0003815321",
       "source_name": "엔터 많이 본 뉴스",
       "related_names": [
+        "억원",
+        "한국서",
         "너무",
         "처참하",
-        "차라리",
-        "한국서",
-        "떠나라"
+        "차라리"
       ],
       "template": "자산 서열",
       "score": 7.6,
@@ -1224,21 +1286,21 @@
       "channel": "정보주는하마"
     },
     {
-      "title": "\"음주운까지 이럴 줄은...\" 올해 팬들 분노 터진 스타 TOP10",
-      "angle_type": "논란·사건",
+      "title": "\"아들이랑 형제였다고?\" 놀라운 연예계 가족 TOP10",
+      "angle_type": "가족·혈연",
       "article_count": 6,
-      "source_article": "野 \"韓 학력세탁 고발\"…'연대 출신' 與의원 \"동문 자랑스럽다\"(종합2보)",
-      "source_url": "https://n.news.naver.com/article/001/0016482249?ntype=RANKING",
-      "source_name": "[폴백] 스포츠 랭킹",
+      "source_article": "주진모♥민혜연, 결혼 7년 만에 생긴 2세 성별 확인…\"내 예상이 맞네\" ('의사 혜연')",
+      "source_url": "https://m.entertain.naver.com/article/312/0000787650",
+      "source_name": "엔터 많이 본 뉴스",
       "related_names": [
-        "음주운",
-        "예비신",
-        "살해",
-        "학력세",
-        "고발"
+        "아들",
+        "주진모",
+        "민혜연",
+        "결혼",
+        "생긴"
       ],
-      "template": "논란 집합",
-      "score": 7.5,
+      "template": "동갑내기",
+      "score": 7.1,
       "dup_check": {
         "is_duplicate": false,
         "status": "통과",
@@ -1249,9 +1311,9 @@
       "table": {
         "headers": [
           "이름",
-          "소속·직업",
-          "논란 내용",
-          "현재 상황"
+          "나이",
+          "대표작",
+          "현재 활동"
         ]
       },
       "channel": "정보주는하마"
@@ -1259,16 +1321,16 @@
     {
       "title": "\"결혼 결혼 상대가 누구?\" 화제의 결혼 발표 스타 TOP10",
       "angle_type": "결혼·이혼",
-      "article_count": 5,
+      "article_count": 6,
       "source_article": "조권, ‘양성애자’ 구용구와 열애설 결국 해명 “우리 우정 포에버”",
       "source_url": "https://m.entertain.naver.com/article/109/0005649575",
       "source_name": "엔터 많이 본 뉴스",
       "related_names": [
         "결혼",
-        "약속한",
-        "살해",
         "조권",
-        "양성애"
+        "양성애",
+        "구용구",
+        "열애설"
       ],
       "template": "결혼 화제",
       "score": 6.8,
@@ -1290,137 +1352,21 @@
       "channel": "정보주는하마"
     },
     {
-      "title": "\"만원 자산이 얼마?\" 만원급 자산가 스타 TOP10",
-      "angle_type": "👤 만원",
-      "article_count": 4,
-      "source_article": "토스트 굽는 영상 하나로 1000만뷰…본사, 알바생에 500만원 쐈다",
-      "source_url": "https://n.news.naver.com/article/028/0002835522?ntype=RANKING",
-      "source_name": "[폴백] 스포츠 랭킹",
-      "related_names": [
-        "만원"
-      ],
-      "template": "자산 서열",
-      "score": 6.5,
-      "dup_check": {
-        "is_duplicate": false,
-        "status": "통과",
-        "matched_title": "",
-        "matched_views": 0,
-        "reason": ""
-      },
-      "table": {
-        "headers": [
-          "이름",
-          "주요 수입원",
-          "추정 자산",
-          "자산 특이점"
-        ]
-      },
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "\"지하철 자산이 얼마?\" 지하철급 자산가 스타 TOP10",
-      "angle_type": "👤 지하철",
-      "article_count": 3,
-      "source_article": "뉴욕 지하철서 10대들 폭행…중국계 셰프 치료받다 숨져",
-      "source_url": "https://n.news.naver.com/article/028/0002835528?ntype=RANKING",
-      "source_name": "[폴백] 스포츠 랭킹",
-      "related_names": [
-        "지하철"
-      ],
-      "template": "자산 서열",
-      "score": 6.5,
-      "dup_check": {
-        "is_duplicate": false,
-        "status": "통과",
-        "matched_title": "",
-        "matched_views": 0,
-        "reason": ""
-      },
-      "table": {
-        "headers": [
-          "이름",
-          "주요 수입원",
-          "추정 자산",
-          "자산 특이점"
-        ]
-      },
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "\"뉴욕 자산이 얼마?\" 뉴욕급 자산가 스타 TOP10",
-      "angle_type": "👤 뉴욕",
-      "article_count": 3,
-      "source_article": "뉴욕 지하철서 10대들 폭행…중국계 셰프 치료받다 숨져",
-      "source_url": "https://n.news.naver.com/article/028/0002835528?ntype=RANKING",
-      "source_name": "[폴백] 스포츠 랭킹",
-      "related_names": [
-        "뉴욕"
-      ],
-      "template": "자산 서열",
-      "score": 6.5,
-      "dup_check": {
-        "is_duplicate": false,
-        "status": "통과",
-        "matched_title": "",
-        "matched_views": 0,
-        "reason": ""
-      },
-      "table": {
-        "headers": [
-          "이름",
-          "주요 수입원",
-          "추정 자산",
-          "자산 특이점"
-        ]
-      },
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "\"이 둘이 가족이라고?\" 놀라운 연예계 혈연 TOP10",
-      "angle_type": "가족·혈연",
+      "title": "\"올해 대체 무슨 일이\" 팬들 충격 받은 스타 TOP10",
+      "angle_type": "논란·사건",
       "article_count": 2,
-      "source_article": "주진모♥민혜연, 결혼 7년 만에 생긴 2세 성별 확인…\"내 예상이 맞네\" ('의사 혜연')",
-      "source_url": "https://m.entertain.naver.com/article/312/0000787650",
-      "source_name": "엔터 많이 본 뉴스",
-      "related_names": [
-        "주진모",
-        "민혜연",
-        "결혼",
-        "생긴",
-        "성별"
-      ],
-      "template": "동갑내기",
-      "score": 6.4,
-      "dup_check": {
-        "is_duplicate": false,
-        "status": "통과",
-        "matched_title": "",
-        "matched_views": 0,
-        "reason": ""
-      },
-      "table": {
-        "headers": [
-          "이름",
-          "나이",
-          "대표작",
-          "현재 활동"
-        ]
-      },
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "\"살해 결혼설?\" 살해 연애사 총정리",
-      "angle_type": "👤 살해",
-      "article_count": 3,
-      "source_article": "결혼 약속한 남자친구 살해…30대 여성 범행 후 도주했다 검거(종합2보)",
-      "source_url": "https://n.news.naver.com/article/001/0016482166?ntype=RANKING",
+      "source_article": "결혼 약속한 연인 살해…음주운전해 서울까지 도주",
+      "source_url": "https://n.news.naver.com/article/437/0000524126?ntype=RANKING",
       "source_name": "[폴백] 스포츠 랭킹",
       "related_names": [
-        "살해"
+        "결혼",
+        "약속한",
+        "연인",
+        "살해",
+        "음주운"
       ],
-      "template": "결혼 화제",
-      "score": 6.3,
+      "template": "논란 집합",
+      "score": 6.8,
       "dup_check": {
         "is_duplicate": false,
         "status": "통과",
@@ -1431,24 +1377,28 @@
       "table": {
         "headers": [
           "이름",
-          "배우자",
-          "결혼 시점",
-          "화제 포인트"
+          "소속·직업",
+          "논란 내용",
+          "현재 상황"
         ]
       },
       "channel": "정보주는하마"
     },
     {
-      "title": "\"달라진\" 관련 화제 스타 TOP10",
-      "angle_type": "👤 달라진",
+      "title": "\"죽을 고비 넘기고 돌아왔다\" 투병 이겨낸 스타 TOP10",
+      "angle_type": "투병·건강",
       "article_count": 3,
-      "source_article": "'마운자로 투약' 윤남노, 확 달라진 안색인데…체중은 \"고작 1kg 감량\" (요할배2)",
-      "source_url": "https://m.entertain.naver.com/article/311/0002087277",
+      "source_article": "쌍꺼풀 수술 의혹 후…브아글 가인, 트레이드마크 '무쌍' 공개",
+      "source_url": "https://m.entertain.naver.com/article/109/0005649549",
       "source_name": "엔터 많이 본 뉴스",
       "related_names": [
-        "달라진"
+        "쌍꺼풀",
+        "수술",
+        "의혹",
+        "브아글",
+        "가인"
       ],
-      "template": "인맥",
+      "template": "투병 극복",
       "score": 6.0,
       "dup_check": {
         "is_duplicate": false,
@@ -1460,22 +1410,22 @@
       "table": {
         "headers": [
           "이름",
-          "분류",
-          "이슈 내용",
-          "현재 상황"
+          "투병 질환",
+          "공백기",
+          "복귀 작품"
         ]
       },
       "channel": "정보주는하마"
     },
     {
-      "title": "\"김우빈\" 관련 화제 스타 TOP10",
-      "angle_type": "👤 김우빈",
-      "article_count": 3,
-      "source_article": "'기프트' 김우빈, 장례식장 당당 등장...서은수와 뜻밖의 만남",
-      "source_url": "https://m.entertain.naver.com/article/465/0000021534",
+      "title": "\"달라진\" 관련 화제 스타 TOP10",
+      "angle_type": "👤 달라진",
+      "article_count": 4,
+      "source_article": "'마운자로 투약' 윤남노, 확 달라진 안색인데…체중은 \"고작 1kg 감량\" (요할배2)",
+      "source_url": "https://m.entertain.naver.com/article/311/0002087277",
       "source_name": "엔터 많이 본 뉴스",
       "related_names": [
-        "김우빈"
+        "달라진"
       ],
       "template": "인맥",
       "score": 6.0,
@@ -1526,14 +1476,14 @@
       "channel": "정보주는하마"
     },
     {
-      "title": "\"예비신\" 관련 화제 스타 TOP10",
-      "angle_type": "👤 예비신",
+      "title": "\"김우빈\" 관련 화제 스타 TOP10",
+      "angle_type": "👤 김우빈",
       "article_count": 3,
-      "source_article": "“남친이 산타 카리나 봐서 화나요”…‘예비신부’ 러블리즈 진, 뜻밖의 반응",
-      "source_url": "https://m.entertain.naver.com/article/144/0001153408",
+      "source_article": "'기프트' 김우빈, 장례식장 당당 등장...서은수와 뜻밖의 만남",
+      "source_url": "https://m.entertain.naver.com/article/465/0000021534",
       "source_name": "엔터 많이 본 뉴스",
       "related_names": [
-        "예비신"
+        "김우빈"
       ],
       "template": "인맥",
       "score": 6.0,
@@ -1550,68 +1500,6 @@
           "분류",
           "이슈 내용",
           "현재 상황"
-        ]
-      },
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "\"이번엔, 대체 무슨 일이?\" 이번엔 관련 이슈 총정리",
-      "angle_type": "👤 이번엔",
-      "article_count": 3,
-      "source_article": "'박보검 닮은 사위' 자랑하더니…환갑 이승철, 이번엔 잘생긴 손자 공개",
-      "source_url": "https://m.entertain.naver.com/article/117/0004130770",
-      "source_name": "엔터 많이 본 뉴스",
-      "related_names": [
-        "이번엔"
-      ],
-      "template": "논란 집합",
-      "score": 6.0,
-      "dup_check": {
-        "is_duplicate": false,
-        "status": "통과",
-        "matched_title": "",
-        "matched_views": 0,
-        "reason": ""
-      },
-      "table": {
-        "headers": [
-          "이름",
-          "소속·직업",
-          "논란 내용",
-          "현재 상황"
-        ]
-      },
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "\"죽을 고비 넘기고 돌아왔다\" 투병 이겨낸 스타 TOP10",
-      "angle_type": "투병·건강",
-      "article_count": 2,
-      "source_article": "쌍꺼풀 수술 의혹 후…브아글 가인, 트레이드마크 '무쌍' 공개",
-      "source_url": "https://m.entertain.naver.com/article/109/0005649549",
-      "source_name": "엔터 많이 본 뉴스",
-      "related_names": [
-        "쌍꺼풀",
-        "수술",
-        "의혹",
-        "브아글",
-        "가인"
-      ],
-      "template": "투병 극복",
-      "score": 5.5,
-      "dup_check": {
-        "is_duplicate": false,
-        "status": "통과",
-        "matched_title": "",
-        "matched_views": 0,
-        "reason": ""
-      },
-      "table": {
-        "headers": [
-          "이름",
-          "투병 질환",
-          "공백기",
-          "복귀 작품"
         ]
       },
       "channel": "정보주는하마"
@@ -1648,18 +1536,18 @@
   ],
   "all_topics": [
     {
-      "title": "\"숨은 부자였다고?\" 연예인 자산 서열 TOP10",
+      "title": "\"억원, 자산이 이 정도였다고?\" 연예인 숨은 자산 서열 TOP10",
       "angle_type": "자산·몸값",
-      "article_count": 6,
+      "article_count": 5,
       "source_article": "“너무 처참하다” “차라리 한국서 떠나라” 날벼락 맞더니…결국 회당 출연료 5억 쐈다",
       "source_url": "https://m.entertain.naver.com/article/112/0003815321",
       "source_name": "엔터 많이 본 뉴스",
       "related_names": [
+        "억원",
+        "한국서",
         "너무",
         "처참하",
-        "차라리",
-        "한국서",
-        "떠나라"
+        "차라리"
       ],
       "template": "자산 서열",
       "score": 7.6,
@@ -1681,21 +1569,21 @@
       "channel": "정보주는하마"
     },
     {
-      "title": "\"음주운까지 이럴 줄은...\" 올해 팬들 분노 터진 스타 TOP10",
-      "angle_type": "논란·사건",
+      "title": "\"아들이랑 형제였다고?\" 놀라운 연예계 가족 TOP10",
+      "angle_type": "가족·혈연",
       "article_count": 6,
-      "source_article": "野 \"韓 학력세탁 고발\"…'연대 출신' 與의원 \"동문 자랑스럽다\"(종합2보)",
-      "source_url": "https://n.news.naver.com/article/001/0016482249?ntype=RANKING",
-      "source_name": "[폴백] 스포츠 랭킹",
+      "source_article": "주진모♥민혜연, 결혼 7년 만에 생긴 2세 성별 확인…\"내 예상이 맞네\" ('의사 혜연')",
+      "source_url": "https://m.entertain.naver.com/article/312/0000787650",
+      "source_name": "엔터 많이 본 뉴스",
       "related_names": [
-        "음주운",
-        "예비신",
-        "살해",
-        "학력세",
-        "고발"
+        "아들",
+        "주진모",
+        "민혜연",
+        "결혼",
+        "생긴"
       ],
-      "template": "논란 집합",
-      "score": 7.5,
+      "template": "동갑내기",
+      "score": 7.1,
       "dup_check": {
         "is_duplicate": false,
         "status": "통과",
@@ -1706,9 +1594,9 @@
       "table": {
         "headers": [
           "이름",
-          "소속·직업",
-          "논란 내용",
-          "현재 상황"
+          "나이",
+          "대표작",
+          "현재 활동"
         ]
       },
       "channel": "정보주는하마"
@@ -1716,16 +1604,16 @@
     {
       "title": "\"결혼 결혼 상대가 누구?\" 화제의 결혼 발표 스타 TOP10",
       "angle_type": "결혼·이혼",
-      "article_count": 5,
+      "article_count": 6,
       "source_article": "조권, ‘양성애자’ 구용구와 열애설 결국 해명 “우리 우정 포에버”",
       "source_url": "https://m.entertain.naver.com/article/109/0005649575",
       "source_name": "엔터 많이 본 뉴스",
       "related_names": [
         "결혼",
-        "약속한",
-        "살해",
         "조권",
-        "양성애"
+        "양성애",
+        "구용구",
+        "열애설"
       ],
       "template": "결혼 화제",
       "score": 6.8,
@@ -1747,137 +1635,21 @@
       "channel": "정보주는하마"
     },
     {
-      "title": "\"만원 자산이 얼마?\" 만원급 자산가 스타 TOP10",
-      "angle_type": "👤 만원",
-      "article_count": 4,
-      "source_article": "토스트 굽는 영상 하나로 1000만뷰…본사, 알바생에 500만원 쐈다",
-      "source_url": "https://n.news.naver.com/article/028/0002835522?ntype=RANKING",
-      "source_name": "[폴백] 스포츠 랭킹",
-      "related_names": [
-        "만원"
-      ],
-      "template": "자산 서열",
-      "score": 6.5,
-      "dup_check": {
-        "is_duplicate": false,
-        "status": "통과",
-        "matched_title": "",
-        "matched_views": 0,
-        "reason": ""
-      },
-      "table": {
-        "headers": [
-          "이름",
-          "주요 수입원",
-          "추정 자산",
-          "자산 특이점"
-        ]
-      },
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "\"지하철 자산이 얼마?\" 지하철급 자산가 스타 TOP10",
-      "angle_type": "👤 지하철",
-      "article_count": 3,
-      "source_article": "뉴욕 지하철서 10대들 폭행…중국계 셰프 치료받다 숨져",
-      "source_url": "https://n.news.naver.com/article/028/0002835528?ntype=RANKING",
-      "source_name": "[폴백] 스포츠 랭킹",
-      "related_names": [
-        "지하철"
-      ],
-      "template": "자산 서열",
-      "score": 6.5,
-      "dup_check": {
-        "is_duplicate": false,
-        "status": "통과",
-        "matched_title": "",
-        "matched_views": 0,
-        "reason": ""
-      },
-      "table": {
-        "headers": [
-          "이름",
-          "주요 수입원",
-          "추정 자산",
-          "자산 특이점"
-        ]
-      },
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "\"뉴욕 자산이 얼마?\" 뉴욕급 자산가 스타 TOP10",
-      "angle_type": "👤 뉴욕",
-      "article_count": 3,
-      "source_article": "뉴욕 지하철서 10대들 폭행…중국계 셰프 치료받다 숨져",
-      "source_url": "https://n.news.naver.com/article/028/0002835528?ntype=RANKING",
-      "source_name": "[폴백] 스포츠 랭킹",
-      "related_names": [
-        "뉴욕"
-      ],
-      "template": "자산 서열",
-      "score": 6.5,
-      "dup_check": {
-        "is_duplicate": false,
-        "status": "통과",
-        "matched_title": "",
-        "matched_views": 0,
-        "reason": ""
-      },
-      "table": {
-        "headers": [
-          "이름",
-          "주요 수입원",
-          "추정 자산",
-          "자산 특이점"
-        ]
-      },
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "\"이 둘이 가족이라고?\" 놀라운 연예계 혈연 TOP10",
-      "angle_type": "가족·혈연",
+      "title": "\"올해 대체 무슨 일이\" 팬들 충격 받은 스타 TOP10",
+      "angle_type": "논란·사건",
       "article_count": 2,
-      "source_article": "주진모♥민혜연, 결혼 7년 만에 생긴 2세 성별 확인…\"내 예상이 맞네\" ('의사 혜연')",
-      "source_url": "https://m.entertain.naver.com/article/312/0000787650",
-      "source_name": "엔터 많이 본 뉴스",
-      "related_names": [
-        "주진모",
-        "민혜연",
-        "결혼",
-        "생긴",
-        "성별"
-      ],
-      "template": "동갑내기",
-      "score": 6.4,
-      "dup_check": {
-        "is_duplicate": false,
-        "status": "통과",
-        "matched_title": "",
-        "matched_views": 0,
-        "reason": ""
-      },
-      "table": {
-        "headers": [
-          "이름",
-          "나이",
-          "대표작",
-          "현재 활동"
-        ]
-      },
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "\"살해 결혼설?\" 살해 연애사 총정리",
-      "angle_type": "👤 살해",
-      "article_count": 3,
-      "source_article": "결혼 약속한 남자친구 살해…30대 여성 범행 후 도주했다 검거(종합2보)",
-      "source_url": "https://n.news.naver.com/article/001/0016482166?ntype=RANKING",
+      "source_article": "결혼 약속한 연인 살해…음주운전해 서울까지 도주",
+      "source_url": "https://n.news.naver.com/article/437/0000524126?ntype=RANKING",
       "source_name": "[폴백] 스포츠 랭킹",
       "related_names": [
-        "살해"
+        "결혼",
+        "약속한",
+        "연인",
+        "살해",
+        "음주운"
       ],
-      "template": "결혼 화제",
-      "score": 6.3,
+      "template": "논란 집합",
+      "score": 6.8,
       "dup_check": {
         "is_duplicate": false,
         "status": "통과",
@@ -1888,24 +1660,28 @@
       "table": {
         "headers": [
           "이름",
-          "배우자",
-          "결혼 시점",
-          "화제 포인트"
+          "소속·직업",
+          "논란 내용",
+          "현재 상황"
         ]
       },
       "channel": "정보주는하마"
     },
     {
-      "title": "\"달라진\" 관련 화제 스타 TOP10",
-      "angle_type": "👤 달라진",
+      "title": "\"죽을 고비 넘기고 돌아왔다\" 투병 이겨낸 스타 TOP10",
+      "angle_type": "투병·건강",
       "article_count": 3,
-      "source_article": "'마운자로 투약' 윤남노, 확 달라진 안색인데…체중은 \"고작 1kg 감량\" (요할배2)",
-      "source_url": "https://m.entertain.naver.com/article/311/0002087277",
+      "source_article": "쌍꺼풀 수술 의혹 후…브아글 가인, 트레이드마크 '무쌍' 공개",
+      "source_url": "https://m.entertain.naver.com/article/109/0005649549",
       "source_name": "엔터 많이 본 뉴스",
       "related_names": [
-        "달라진"
+        "쌍꺼풀",
+        "수술",
+        "의혹",
+        "브아글",
+        "가인"
       ],
-      "template": "인맥",
+      "template": "투병 극복",
       "score": 6.0,
       "dup_check": {
         "is_duplicate": false,
@@ -1917,22 +1693,22 @@
       "table": {
         "headers": [
           "이름",
-          "분류",
-          "이슈 내용",
-          "현재 상황"
+          "투병 질환",
+          "공백기",
+          "복귀 작품"
         ]
       },
       "channel": "정보주는하마"
     },
     {
-      "title": "\"김우빈\" 관련 화제 스타 TOP10",
-      "angle_type": "👤 김우빈",
-      "article_count": 3,
-      "source_article": "'기프트' 김우빈, 장례식장 당당 등장...서은수와 뜻밖의 만남",
-      "source_url": "https://m.entertain.naver.com/article/465/0000021534",
+      "title": "\"달라진\" 관련 화제 스타 TOP10",
+      "angle_type": "👤 달라진",
+      "article_count": 4,
+      "source_article": "'마운자로 투약' 윤남노, 확 달라진 안색인데…체중은 \"고작 1kg 감량\" (요할배2)",
+      "source_url": "https://m.entertain.naver.com/article/311/0002087277",
       "source_name": "엔터 많이 본 뉴스",
       "related_names": [
-        "김우빈"
+        "달라진"
       ],
       "template": "인맥",
       "score": 6.0,
@@ -1983,14 +1759,14 @@
       "channel": "정보주는하마"
     },
     {
-      "title": "\"예비신\" 관련 화제 스타 TOP10",
-      "angle_type": "👤 예비신",
+      "title": "\"김우빈\" 관련 화제 스타 TOP10",
+      "angle_type": "👤 김우빈",
       "article_count": 3,
-      "source_article": "“남친이 산타 카리나 봐서 화나요”…‘예비신부’ 러블리즈 진, 뜻밖의 반응",
-      "source_url": "https://m.entertain.naver.com/article/144/0001153408",
+      "source_article": "'기프트' 김우빈, 장례식장 당당 등장...서은수와 뜻밖의 만남",
+      "source_url": "https://m.entertain.naver.com/article/465/0000021534",
       "source_name": "엔터 많이 본 뉴스",
       "related_names": [
-        "예비신"
+        "김우빈"
       ],
       "template": "인맥",
       "score": 6.0,
@@ -2007,68 +1783,6 @@
           "분류",
           "이슈 내용",
           "현재 상황"
-        ]
-      },
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "\"이번엔, 대체 무슨 일이?\" 이번엔 관련 이슈 총정리",
-      "angle_type": "👤 이번엔",
-      "article_count": 3,
-      "source_article": "'박보검 닮은 사위' 자랑하더니…환갑 이승철, 이번엔 잘생긴 손자 공개",
-      "source_url": "https://m.entertain.naver.com/article/117/0004130770",
-      "source_name": "엔터 많이 본 뉴스",
-      "related_names": [
-        "이번엔"
-      ],
-      "template": "논란 집합",
-      "score": 6.0,
-      "dup_check": {
-        "is_duplicate": false,
-        "status": "통과",
-        "matched_title": "",
-        "matched_views": 0,
-        "reason": ""
-      },
-      "table": {
-        "headers": [
-          "이름",
-          "소속·직업",
-          "논란 내용",
-          "현재 상황"
-        ]
-      },
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "\"죽을 고비 넘기고 돌아왔다\" 투병 이겨낸 스타 TOP10",
-      "angle_type": "투병·건강",
-      "article_count": 2,
-      "source_article": "쌍꺼풀 수술 의혹 후…브아글 가인, 트레이드마크 '무쌍' 공개",
-      "source_url": "https://m.entertain.naver.com/article/109/0005649549",
-      "source_name": "엔터 많이 본 뉴스",
-      "related_names": [
-        "쌍꺼풀",
-        "수술",
-        "의혹",
-        "브아글",
-        "가인"
-      ],
-      "template": "투병 극복",
-      "score": 5.5,
-      "dup_check": {
-        "is_duplicate": false,
-        "status": "통과",
-        "matched_title": "",
-        "matched_views": 0,
-        "reason": ""
-      },
-      "table": {
-        "headers": [
-          "이름",
-          "투병 질환",
-          "공백기",
-          "복귀 작품"
         ]
       },
       "channel": "정보주는하마"
@@ -2101,19 +1815,135 @@
         ]
       },
       "channel": "정보주는하마"
+    },
+    {
+      "title": "\"네요\" 관련 화제 스타 TOP10",
+      "angle_type": "👤 네요",
+      "article_count": 4,
+      "source_article": "팰리스는 승점 6을 먹어야할 상황이 1로 바뀌었네요",
+      "source_url": "https://mlbpark.donga.com/mp/b.php?id=202612060120496200&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source_name": "MLB파크 불펜",
+      "related_names": [
+        "네요"
+      ],
+      "template": "인맥",
+      "score": 6.0,
+      "dup_check": {
+        "is_duplicate": false,
+        "status": "통과",
+        "matched_title": "",
+        "matched_views": 0,
+        "reason": ""
+      },
+      "table": {
+        "headers": [
+          "이름",
+          "분류",
+          "이슈 내용",
+          "현재 상황"
+        ]
+      },
+      "channel": "초구딱"
+    },
+    {
+      "title": "\"안내\" 관련 화제 스타 TOP10",
+      "angle_type": "👤 안내",
+      "article_count": 3,
+      "source_article": "[필독] 뉴스저작물 인용 관련 유의사항 및 가이드 안내",
+      "source_url": "https://mlbpark.donga.com/mp/b.php?p=1&b=notice&id=202508070000001926",
+      "source_name": "MLB파크 불펜",
+      "related_names": [
+        "안내"
+      ],
+      "template": "인맥",
+      "score": 6.0,
+      "dup_check": {
+        "is_duplicate": false,
+        "status": "통과",
+        "matched_title": "",
+        "matched_views": 0,
+        "reason": ""
+      },
+      "table": {
+        "headers": [
+          "이름",
+          "분류",
+          "이슈 내용",
+          "현재 상황"
+        ]
+      },
+      "channel": "초구딱"
+    },
+    {
+      "title": "\"개리\" 관련 화제 스타 TOP10",
+      "angle_type": "👤 개리",
+      "article_count": 3,
+      "source_article": "이안 개리 몸이 너무 깨끗함 ㄷㄷ",
+      "source_url": "https://mlbpark.donga.com/mp/b.php?id=202612060120496197&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source_name": "MLB파크 불펜",
+      "related_names": [
+        "개리"
+      ],
+      "template": "인맥",
+      "score": 6.0,
+      "dup_check": {
+        "is_duplicate": false,
+        "status": "통과",
+        "matched_title": "",
+        "matched_views": 0,
+        "reason": ""
+      },
+      "table": {
+        "headers": [
+          "이름",
+          "분류",
+          "이슈 내용",
+          "현재 상황"
+        ]
+      },
+      "channel": "초구딱"
+    },
+    {
+      "title": "\"이 기록은 못 깬다\" 역대급 스포츠 기록 TOP10",
+      "angle_type": "스포츠",
+      "article_count": 2,
+      "source_article": "와 지금 나온 저 브라질선수",
+      "source_url": "https://mlbpark.donga.com/mp/b.php?id=202612060120496071&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source_name": "MLB파크 불펜",
+      "related_names": [
+        "선수명",
+        "바로가",
+        "업데이",
+        "지금",
+        "나온"
+      ],
+      "template": "스포츠 기록",
+      "score": 5.8,
+      "dup_check": {
+        "is_duplicate": false,
+        "status": "통과",
+        "matched_title": "",
+        "matched_views": 0,
+        "reason": ""
+      },
+      "table": {
+        "headers": [
+          "선수",
+          "소속팀",
+          "기록 내용",
+          "기록 가치"
+        ]
+      },
+      "channel": "초구딱"
     }
   ],
   "keyword_freq": [
     [
-      "결혼",
-      4
-    ],
-    [
-      "만원",
-      4
-    ],
-    [
       "달라진",
+      3
+    ],
+    [
+      "결혼",
       3
     ],
     [
@@ -2121,23 +1951,15 @@
       3
     ],
     [
-      "김우빈",
-      3
-    ],
-    [
       "기프트",
       3
     ],
     [
-      "이번엔",
+      "김우빈",
       3
     ],
     [
-      "살해",
-      3
-    ],
-    [
-      "뉴욕",
+      "아들",
       3
     ],
     [
@@ -2145,11 +1967,15 @@
       2
     ],
     [
-      "쐈다",
+      "고작",
       2
     ],
     [
-      "류효영",
+      "올랐다",
+      2
+    ],
+    [
+      "한국서",
       2
     ],
     [
@@ -2157,11 +1983,15 @@
       2
     ],
     [
-      "뜻밖의",
+      "류효영",
       2
     ],
     [
-      "얼굴",
+      "나왔다",
+      2
+    ],
+    [
+      "뜻밖의",
       2
     ],
     [
@@ -2169,7 +1999,11 @@
       2
     ],
     [
-      "출신",
+      "얼굴",
+      2
+    ],
+    [
+      "알고",
       2
     ],
     [
@@ -2181,21 +2015,17 @@
       2
     ],
     [
-      "산타",
+      "반대",
       2
     ]
   ],
   "name_freq": [
     [
-      "결혼",
-      4
-    ],
-    [
-      "만원",
-      4
-    ],
-    [
       "달라진",
+      4
+    ],
+    [
+      "결혼",
       3
     ],
     [
@@ -2203,35 +2033,15 @@
       3
     ],
     [
-      "김우빈",
-      3
-    ],
-    [
       "기프트",
       3
     ],
     [
-      "예비신",
+      "김우빈",
       3
     ],
     [
-      "이번엔",
-      3
-    ],
-    [
-      "살해",
-      3
-    ],
-    [
-      "음주운",
-      3
-    ],
-    [
-      "지하철",
-      3
-    ],
-    [
-      "뉴욕",
+      "아들",
       3
     ],
     [
@@ -2239,15 +2049,39 @@
       2
     ],
     [
-      "쐈다",
+      "고작",
+      2
+    ],
+    [
+      "올랐다",
+      2
+    ],
+    [
+      "한국서",
       2
     ],
     [
       "류효영",
       2
+    ],
+    [
+      "이태성",
+      2
+    ],
+    [
+      "신랑수",
+      2
+    ],
+    [
+      "나왔다",
+      2
+    ],
+    [
+      "뜻밖의",
+      2
     ]
   ],
-  "total_topics_generated": 15,
-  "valid_topics": 15,
+  "total_topics_generated": 13,
+  "valid_topics": 13,
   "excluded_duplicates": 0
 }
