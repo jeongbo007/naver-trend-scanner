@@ -1,5 +1,5 @@
 {
-  "scan_time": "2026-12-06 02:00:44",
+  "scan_time": "2026-12-06 08:33:50",
   "scanner_version": "v4.0",
   "source_stats": {
     "엔터 많이 본 뉴스": 30,
@@ -9,307 +9,27 @@
     "[폴백] 스포츠 랭킹": 30,
     "DC 연예인 갤러리": 0,
     "DC 국내야구 갤러리": 0,
-    "MLB파크 불펜": 30
+    "MLB파크 불펜": 0
   },
-  "total_articles": 90,
-  "articles": [
-    {
-      "title": "삼성, 하만 넘는 '역대 최대 M&A' 임박…美 냉각기업 모덱서스 인수 막바지",
-      "url": "https://n.news.naver.com/article/030/0003493549?ntype=RANKING",
-      "source": "[폴백] 스포츠 랭킹",
-      "category": "스포츠",
-      "views": 0,
-      "rank": 19,
-      "channel": "초구딱"
-    },
-    {
-      "title": "정치 말머리 위반 처리 및 향후 진행 예정 사항 (23.06.19 시행)",
-      "url": "https://mlbpark.donga.com/mp/b.php?p=1&b=notice&id=202306190000001281",
-      "source": "MLB파크 불펜",
-      "category": "야구",
-      "views": 0,
-      "rank": 1,
-      "channel": "초구딱"
-    },
-    {
-      "title": "[필독] 뉴스저작물 인용 관련 유의사항 및 가이드 안내",
-      "url": "https://mlbpark.donga.com/mp/b.php?p=1&b=notice&id=202508070000001926",
-      "source": "MLB파크 불펜",
-      "category": "야구",
-      "views": 0,
-      "rank": 2,
-      "channel": "초구딱"
-    },
-    {
-      "title": "🛠️[업데이트] 해외 접속 장애 조치 관련 안내_260814🛠️",
-      "url": "https://mlbpark.donga.com/mp/b.php?b=notice&id=202608130000002151",
-      "source": "MLB파크 불펜",
-      "category": "야구",
-      "views": 0,
-      "rank": 3,
-      "channel": "초구딱"
-    },
-    {
-      "title": "[공지] 이미지 업로드 시 불법촬영물등 비교·식별 조치 적용 안내",
-      "url": "https://mlbpark.donga.com/mp/b.php?b=notice&id=202609040000002163",
-      "source": "MLB파크 불펜",
-      "category": "야구",
-      "views": 0,
-      "rank": 4,
-      "channel": "초구딱"
-    },
-    {
-      "title": "⚾2027 KBO FA 선수명단 확인 바로가기 (12/3 업데이트)⚾",
-      "url": "https://mlbpark.donga.com/mp/b.php?p=1&b=notice&id=202611260000002205",
-      "source": "MLB파크 불펜",
-      "category": "야구",
-      "views": 0,
-      "rank": 5,
-      "channel": "초구딱"
-    },
-    {
-      "title": "웨이드도 마엠시절 르브론 앨리웁 콤비 보니 잘했네요",
-      "url": "https://mlbpark.donga.com/mp/b.php?id=202612060120498765&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
-      "source": "MLB파크 불펜",
-      "category": "야구",
-      "views": 0,
-      "rank": 6,
-      "channel": "초구딱"
-    },
-    {
-      "title": "메가커피 가맹정 순수입이 얼마  정도 될까요?",
-      "url": "https://mlbpark.donga.com/mp/b.php?id=202612060120498762&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
-      "source": "MLB파크 불펜",
-      "category": "야구",
-      "views": 0,
-      "rank": 7,
-      "channel": "초구딱"
-    },
-    {
-      "title": "일 안 하는 여자 직원들 도대체 어떻게 해야 될까요?",
-      "url": "https://mlbpark.donga.com/mp/b.php?id=202612060120498744&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
-      "source": "MLB파크 불펜",
-      "category": "야구",
-      "views": 41,
-      "rank": 8,
-      "channel": "초구딱"
-    },
-    {
-      "title": "AI가 막 무슨 암호풀고..그런거보다 이런거나 좀 풀어보지",
-      "url": "https://mlbpark.donga.com/mp/b.php?id=202612060120498735&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
-      "source": "MLB파크 불펜",
-      "category": "야구",
-      "views": 37,
-      "rank": 9,
-      "channel": "초구딱"
-    },
-    {
-      "title": "신비한 건축사전 채널은 유익한거 같음",
-      "url": "https://mlbpark.donga.com/mp/b.php?id=202612060120498729&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
-      "source": "MLB파크 불펜",
-      "category": "야구",
-      "views": 50,
-      "rank": 10,
-      "channel": "초구딱"
-    },
-    {
-      "title": "30대 중 ‘미혼’이 처음으로 절반 넘었다",
-      "url": "https://mlbpark.donga.com/mp/b.php?id=202612060120498705&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
-      "source": "MLB파크 불펜",
-      "category": "야구",
-      "views": 67,
-      "rank": 11,
-      "channel": "초구딱"
-    },
-    {
-      "title": "요즘은 시장 붕어빵할배도 돈미새네요 ㄷㄷ",
-      "url": "https://mlbpark.donga.com/mp/b.php?id=202612060120498702&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
-      "source": "MLB파크 불펜",
-      "category": "야구",
-      "views": 227,
-      "rank": 12,
-      "channel": "초구딱"
-    },
-    {
-      "title": "블레이드 러너 2049는 원작 블레이드 러너 안 보고 봐도 문제없나요?",
-      "url": "https://mlbpark.donga.com/mp/b.php?id=202612060120498696&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
-      "source": "MLB파크 불펜",
-      "category": "야구",
-      "views": 38,
-      "rank": 13,
-      "channel": "초구딱"
-    },
-    {
-      "title": "현 아이스하키는 미국이 1탑이네요",
-      "url": "https://mlbpark.donga.com/mp/b.php?id=202612060120498681&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
-      "source": "MLB파크 불펜",
-      "category": "야구",
-      "views": 39,
-      "rank": 14,
-      "channel": "초구딱"
-    },
-    {
-      "title": "이적했다고 억울하게 욕 먹은 선수",
-      "url": "https://mlbpark.donga.com/mp/b.php?id=202612060120498669&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
-      "source": "MLB파크 불펜",
-      "category": "야구",
-      "views": 127,
-      "rank": 15,
-      "channel": "초구딱"
-    },
-    {
-      "title": "MATCH DAY  한국도로공사 VS GS칼텍스",
-      "url": "https://mlbpark.donga.com/mp/b.php?id=202612060120498660&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
-      "source": "MLB파크 불펜",
-      "category": "야구",
-      "views": 28,
-      "rank": 16,
-      "channel": "초구딱"
-    },
-    {
-      "title": "AI 고도 발달로 치매, 지적장애, 정신질환자들이 정상화 될까요?",
-      "url": "https://mlbpark.donga.com/mp/b.php?id=202612060120498651&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
-      "source": "MLB파크 불펜",
-      "category": "야구",
-      "views": 54,
-      "rank": 17,
-      "channel": "초구딱"
-    },
-    {
-      "title": "인천지역이 나중에 어떻게될지 궁금한것이",
-      "url": "https://mlbpark.donga.com/mp/b.php?id=202612060120498648&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
-      "source": "MLB파크 불펜",
-      "category": "야구",
-      "views": 50,
-      "rank": 18,
-      "channel": "초구딱"
-    },
-    {
-      "title": "금요일날 꼬라 박았다고 주말에 또 2명 기어나왔네요",
-      "url": "https://mlbpark.donga.com/mp/b.php?id=202612060120498645&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
-      "source": "MLB파크 불펜",
-      "category": "야구",
-      "views": 143,
-      "rank": 19,
-      "channel": "초구딱"
-    },
-    {
-      "title": "Ai시대면 고추농사가 답입니다",
-      "url": "https://mlbpark.donga.com/mp/b.php?id=202612060120498630&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
-      "source": "MLB파크 불펜",
-      "category": "야구",
-      "views": 168,
-      "rank": 20,
-      "channel": "초구딱"
-    },
-    {
-      "title": "[가전][49,900원]독거미 AULA F87Pro V2 8K 저소음 솜사탕축 기계식 게이밍키보드",
-      "url": "https://mlbpark.donga.com/mp/b.php?id=202612060120497256&b=bullpen&m=view&select=spf&query=%ED%95%AB%EB%94%9C",
-      "source": "MLB파크 불펜",
-      "category": "야구",
-      "views": 298,
-      "rank": 21,
-      "channel": "초구딱"
-    },
-    {
-      "title": "코인 사토시 및 암호해독 관련 정리",
-      "url": "https://mlbpark.donga.com/mp/b.php?id=202612060120498624&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
-      "source": "MLB파크 불펜",
-      "category": "야구",
-      "views": 147,
-      "rank": 22,
-      "channel": "초구딱"
-    },
-    {
-      "title": "폴드시리즈 좋나요?",
-      "url": "https://mlbpark.donga.com/mp/b.php?id=202612060120498621&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
-      "source": "MLB파크 불펜",
-      "category": "야구",
-      "views": 38,
-      "rank": 23,
-      "channel": "초구딱"
-    },
-    {
-      "title": "원태인 인세 좀 들어오나요",
-      "url": "https://mlbpark.donga.com/mp/b.php?id=202612060120498618&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
-      "source": "MLB파크 불펜",
-      "category": "야구",
-      "views": 93,
-      "rank": 24,
-      "channel": "초구딱"
-    },
-    {
-      "title": "주유소에 그동안 모아둔 폐식용유 팔러 가는 중입니다...",
-      "url": "https://mlbpark.donga.com/mp/b.php?id=202612060120498615&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
-      "source": "MLB파크 불펜",
-      "category": "야구",
-      "views": 208,
-      "rank": 25,
-      "channel": "초구딱"
-    },
-    {
-      "title": "김장훈은 아무리 기부가 좋다고 해도",
-      "url": "https://mlbpark.donga.com/mp/b.php?id=202612060120498597&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
-      "source": "MLB파크 불펜",
-      "category": "야구",
-      "views": 145,
-      "rank": 26,
-      "channel": "초구딱"
-    },
-    {
-      "title": "라면은 진짜 최고의 발명품 같지 않나요",
-      "url": "https://mlbpark.donga.com/mp/b.php?id=202612060120498570&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
-      "source": "MLB파크 불펜",
-      "category": "야구",
-      "views": 203,
-      "rank": 27,
-      "channel": "초구딱"
-    },
-    {
-      "title": "원태인은 그냥 눈치보여서 못나가겠다 아닌가요?",
-      "url": "https://mlbpark.donga.com/mp/b.php?id=202612060120498567&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
-      "source": "MLB파크 불펜",
-      "category": "야구",
-      "views": 294,
-      "rank": 28,
-      "channel": "초구딱"
-    },
-    {
-      "title": "마라톤 및 지역축제 누구를 위한건지 모르나요?",
-      "url": "https://mlbpark.donga.com/mp/b.php?id=202612060120498561&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
-      "source": "MLB파크 불펜",
-      "category": "야구",
-      "views": 61,
-      "rank": 29,
-      "channel": "초구딱"
-    },
-    {
-      "title": "일어나서 확인하는 베팅",
-      "url": "https://mlbpark.donga.com/mp/b.php?id=202612060120498555&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
-      "source": "MLB파크 불펜",
-      "category": "야구",
-      "views": 93,
-      "rank": 30,
-      "channel": "초구딱"
-    }
-  ],
+  "total_articles": 60,
+  "articles": [],
   "channels": {
     "정보주는하마": {
-      "article_count": 59,
+      "article_count": 60,
       "topics": [
         {
-          "title": "\"숨은 부자였다고?\" 연예인 자산 서열 TOP10",
+          "title": "\"부자, 자산이 이 정도였다고?\" 연예인 숨은 자산 서열 TOP10",
           "angle_type": "자산·몸값",
           "article_count": 4,
-          "source_article": "“너무 처참하다” “차라리 한국서 떠나라” 날벼락 맞은 디즈니+…결국 회당 출연료 5억 쐈다",
+          "source_article": "“너무 처참하다” “차라리 한국서 떠나라” 궁지에 몰리더니…결국 회당 출연료 5억 원 쏜 ‘디즈니+’",
           "source_url": "https://m.entertain.naver.com/article/112/0003815321",
           "source_name": "엔터 많이 본 뉴스",
           "related_names": [
+            "부자",
             "너무",
             "처참하",
             "차라리",
-            "한국서",
-            "떠나라"
+            "한국서"
           ],
           "template": "자산 서열",
           "score": 7.1,
@@ -334,7 +54,7 @@
           "title": "\"너무 자산이 얼마?\" 너무급 자산가 스타 TOP10",
           "angle_type": "👤 너무",
           "article_count": 3,
-          "source_article": "“너무 처참하다” “차라리 한국서 떠나라” 날벼락 맞은 디즈니+…결국 회당 출연료 5억 쐈다",
+          "source_article": "“너무 처참하다” “차라리 한국서 떠나라” 궁지에 몰리더니…결국 회당 출연료 5억 원 쏜 ‘디즈니+’",
           "source_url": "https://m.entertain.naver.com/article/112/0003815321",
           "source_name": "엔터 많이 본 뉴스",
           "related_names": [
@@ -360,145 +80,21 @@
           "channel": "정보주는하마"
         },
         {
-          "title": "\"죽을 고비 넘기고 돌아왔다\" 투병 이겨낸 스타 TOP10",
-          "angle_type": "투병·건강",
-          "article_count": 7,
-          "source_article": "'미스터 션샤인' 이호재 별세…급격한 컨디션 난조→전날까지 무대 지켰다",
-          "source_url": "https://m.entertain.naver.com/article/109/0005649909",
-          "source_name": "엔터 많이 본 뉴스",
-          "related_names": [
-            "별세",
-            "이호재",
-            "전날까",
-            "무대",
-            "연극계"
-          ],
-          "template": "투병 극복",
-          "score": 6.5,
-          "dup_check": {
-            "is_duplicate": false,
-            "status": "통과",
-            "matched_title": "",
-            "matched_views": 0,
-            "reason": ""
-          },
-          "table": {
-            "headers": [
-              "이름",
-              "투병 질환",
-              "공백기",
-              "복귀 작품"
-            ]
-          },
-          "channel": "정보주는하마"
-        },
-        {
-          "title": "\"이호재\" 관련 화제 스타 TOP10",
-          "angle_type": "👤 이호재",
-          "article_count": 7,
-          "source_article": "'미스터 션샤인' 이호재 별세…급격한 컨디션 난조→전날까지 무대 지켰다",
-          "source_url": "https://m.entertain.naver.com/article/109/0005649909",
-          "source_name": "엔터 많이 본 뉴스",
-          "related_names": [
-            "이호재"
-          ],
-          "template": "인맥",
-          "score": 6.5,
-          "dup_check": {
-            "is_duplicate": false,
-            "status": "통과",
-            "matched_title": "",
-            "matched_views": 0,
-            "reason": ""
-          },
-          "table": {
-            "headers": [
-              "이름",
-              "분류",
-              "이슈 내용",
-              "현재 상황"
-            ]
-          },
-          "channel": "정보주는하마"
-        },
-        {
-          "title": "\"별세\" 관련 화제 스타 TOP10",
-          "angle_type": "👤 별세",
-          "article_count": 5,
-          "source_article": "'미스터 션샤인' 이호재 별세…급격한 컨디션 난조→전날까지 무대 지켰다",
-          "source_url": "https://m.entertain.naver.com/article/109/0005649909",
-          "source_name": "엔터 많이 본 뉴스",
-          "related_names": [
-            "별세"
-          ],
-          "template": "인맥",
-          "score": 6.5,
-          "dup_check": {
-            "is_duplicate": false,
-            "status": "통과",
-            "matched_title": "",
-            "matched_views": 0,
-            "reason": ""
-          },
-          "table": {
-            "headers": [
-              "이름",
-              "분류",
-              "이슈 내용",
-              "현재 상황"
-            ]
-          },
-          "channel": "정보주는하마"
-        },
-        {
-          "title": "\"결혼 결혼 상대가 누구?\" 화제의 결혼 발표 스타 TOP10",
-          "angle_type": "결혼·이혼",
-          "article_count": 4,
-          "source_article": "이정현, 12월 27일 결혼… 청첩장 속 선남선녀",
-          "source_url": "https://m.entertain.naver.com/article/117/0004130891",
-          "source_name": "엔터 많이 본 뉴스",
-          "related_names": [
-            "결혼",
-            "이정현",
-            "청첩장",
-            "선남선",
-            "주진모"
-          ],
-          "template": "결혼 화제",
-          "score": 6.3,
-          "dup_check": {
-            "is_duplicate": false,
-            "status": "통과",
-            "matched_title": "",
-            "matched_views": 0,
-            "reason": ""
-          },
-          "table": {
-            "headers": [
-              "이름",
-              "배우자",
-              "결혼 시점",
-              "화제 포인트"
-            ]
-          },
-          "channel": "정보주는하마"
-        },
-        {
-          "title": "\"아들이랑 형제였다고?\" 놀라운 연예계 가족 TOP10",
+          "title": "\"이 둘이 가족이라고?\" 놀라운 연예계 혈연 TOP10",
           "angle_type": "가족·혈연",
-          "article_count": 4,
-          "source_article": "김남일♥김보민, 191cm 훈남 아들 공개..\"父 유명세 유튜브 보고 실감\"",
-          "source_url": "https://m.entertain.naver.com/article/108/0003492560",
+          "article_count": 3,
+          "source_article": "김용건, 늦둥이 아들 얻고 하정우 형제에게 들은 말 “축복이라고 생각하세요”",
+          "source_url": "https://m.entertain.naver.com/article/410/0001149317",
           "source_name": "엔터 많이 본 뉴스",
           "related_names": [
+            "김용건",
+            "늦둥이",
             "아들",
-            "김남일",
-            "김보민",
-            "훈남",
-            "유명세"
+            "얻고",
+            "하정우"
           ],
           "template": "동갑내기",
-          "score": 6.3,
+          "score": 7.0,
           "dup_check": {
             "is_duplicate": false,
             "status": "통과",
@@ -517,21 +113,21 @@
           "channel": "정보주는하마"
         },
         {
-          "title": "\"근황, 지금 뭐 하고 있을까?\" 근황 궁금한 스타 TOP10",
-          "angle_type": "복귀·근황",
-          "article_count": 3,
-          "source_article": "배정남 맞아?…알아보기 힘든 ‘살벌한’ 비주얼 근황",
-          "source_url": "https://m.entertain.naver.com/article/468/0001285659",
+          "title": "\"결혼 결혼 상대가 누구?\" 화제의 결혼 발표 스타 TOP10",
+          "angle_type": "결혼·이혼",
+          "article_count": 8,
+          "source_article": "이정현, 12월 27일 결혼… 청첩장 속 선남선녀",
+          "source_url": "https://m.entertain.naver.com/article/117/0004130891",
           "source_name": "엔터 많이 본 뉴스",
           "related_names": [
-            "근황",
-            "배정남",
-            "맞아",
-            "알아보",
-            "힘든"
+            "결혼",
+            "지일주",
+            "도끼",
+            "이정현",
+            "청첩장"
           ],
-          "template": "장기 공백 복귀",
-          "score": 6.3,
+          "template": "결혼 화제",
+          "score": 6.8,
           "dup_check": {
             "is_duplicate": false,
             "status": "통과",
@@ -542,51 +138,22 @@
           "table": {
             "headers": [
               "이름",
-              "공백 기간",
-              "공백 사유",
-              "복귀 작품"
+              "배우자",
+              "결혼 시점",
+              "화제 포인트"
             ]
           },
           "channel": "정보주는하마"
         },
         {
-          "title": "\"얼굴, 지금 어디서 뭐 하나?\" 얼굴 근황 총정리",
-          "angle_type": "👤 얼굴",
+          "title": "\"이어 결혼설?\" 이어 연애사 총정리",
+          "angle_type": "👤 이어",
           "article_count": 3,
-          "source_article": "'48세' 이지아, 얼굴 달라졌다는 말 쏙 들어가겠네…몰라보게 예뻐진 근황",
-          "source_url": "https://m.entertain.naver.com/article/109/0005649853",
+          "source_article": "故이호재 이어 '오라리오' 김훈도 별세했다…같은날 저문 연예계 두 별",
+          "source_url": "https://m.entertain.naver.com/article/312/0000787726",
           "source_name": "엔터 많이 본 뉴스",
           "related_names": [
-            "얼굴"
-          ],
-          "template": "장기 공백 복귀",
-          "score": 6.3,
-          "dup_check": {
-            "is_duplicate": false,
-            "status": "통과",
-            "matched_title": "",
-            "matched_views": 0,
-            "reason": ""
-          },
-          "table": {
-            "headers": [
-              "이름",
-              "공백 기간",
-              "공백 사유",
-              "복귀 작품"
-            ]
-          },
-          "channel": "정보주는하마"
-        },
-        {
-          "title": "\"니다 결혼설?\" 니다 연애사 총정리",
-          "angle_type": "👤 니다",
-          "article_count": 3,
-          "source_article": "\"다음 주에 저 결혼합니다\"…'장나라 언니' 차민지, 깜짝 결혼 발표",
-          "source_url": "https://m.entertain.naver.com/article/076/0004472682",
-          "source_name": "엔터 많이 본 뉴스",
-          "related_names": [
-            "니다"
+            "이어"
           ],
           "template": "결혼 화제",
           "score": 6.3,
@@ -608,515 +175,21 @@
           "channel": "정보주는하마"
         },
         {
-          "title": "\"전날까\" 관련 화제 스타 TOP10",
-          "angle_type": "👤 전날까",
-          "article_count": 4,
-          "source_article": "'미스터 션샤인' 이호재 별세…급격한 컨디션 난조→전날까지 무대 지켰다",
-          "source_url": "https://m.entertain.naver.com/article/109/0005649909",
-          "source_name": "엔터 많이 본 뉴스",
-          "related_names": [
-            "전날까"
-          ],
-          "template": "인맥",
-          "score": 6.0,
-          "dup_check": {
-            "is_duplicate": false,
-            "status": "통과",
-            "matched_title": "",
-            "matched_views": 0,
-            "reason": ""
-          },
-          "table": {
-            "headers": [
-              "이름",
-              "분류",
-              "이슈 내용",
-              "현재 상황"
-            ]
-          },
-          "channel": "정보주는하마"
-        },
-        {
-          "title": "\"미스터\" 관련 화제 스타 TOP10",
-          "angle_type": "👤 미스터",
-          "article_count": 3,
-          "source_article": "'미스터 션샤인' 이호재 별세…급격한 컨디션 난조→전날까지 무대 지켰다",
-          "source_url": "https://m.entertain.naver.com/article/109/0005649909",
-          "source_name": "엔터 많이 본 뉴스",
-          "related_names": [
-            "미스터"
-          ],
-          "template": "인맥",
-          "score": 6.0,
-          "dup_check": {
-            "is_duplicate": false,
-            "status": "통과",
-            "matched_title": "",
-            "matched_views": 0,
-            "reason": ""
-          },
-          "table": {
-            "headers": [
-              "이름",
-              "분류",
-              "이슈 내용",
-              "현재 상황"
-            ]
-          },
-          "channel": "정보주는하마"
-        },
-        {
-          "title": "\"무대\" 관련 화제 스타 TOP10",
-          "angle_type": "👤 무대",
-          "article_count": 3,
-          "source_article": "'미스터 션샤인' 이호재 별세…급격한 컨디션 난조→전날까지 무대 지켰다",
-          "source_url": "https://m.entertain.naver.com/article/109/0005649909",
-          "source_name": "엔터 많이 본 뉴스",
-          "related_names": [
-            "무대"
-          ],
-          "template": "인맥",
-          "score": 6.0,
-          "dup_check": {
-            "is_duplicate": false,
-            "status": "통과",
-            "matched_title": "",
-            "matched_views": 0,
-            "reason": ""
-          },
-          "table": {
-            "headers": [
-              "이름",
-              "분류",
-              "이슈 내용",
-              "현재 상황"
-            ]
-          },
-          "channel": "정보주는하마"
-        },
-        {
-          "title": "\"션샤인\" 관련 화제 스타 TOP10",
-          "angle_type": "👤 션샤인",
-          "article_count": 3,
-          "source_article": "'미스터 션샤인' 이호재 별세…급격한 컨디션 난조→전날까지 무대 지켰다",
-          "source_url": "https://m.entertain.naver.com/article/109/0005649909",
-          "source_name": "엔터 많이 본 뉴스",
-          "related_names": [
-            "션샤인"
-          ],
-          "template": "인맥",
-          "score": 6.0,
-          "dup_check": {
-            "is_duplicate": false,
-            "status": "통과",
-            "matched_title": "",
-            "matched_views": 0,
-            "reason": ""
-          },
-          "table": {
-            "headers": [
-              "이름",
-              "분류",
-              "이슈 내용",
-              "현재 상황"
-            ]
-          },
-          "channel": "정보주는하마"
-        },
-        {
-          "title": "\"연극계\" 관련 화제 스타 TOP10",
-          "angle_type": "👤 연극계",
-          "article_count": 3,
-          "source_article": "'미스터 션샤인' 이호재 별세.. 사망 사흘 전까지 무대 오른 연극계 거목",
-          "source_url": "https://m.entertain.naver.com/article/213/0001410777",
-          "source_name": "엔터 많이 본 뉴스",
-          "related_names": [
-            "연극계"
-          ],
-          "template": "인맥",
-          "score": 6.0,
-          "dup_check": {
-            "is_duplicate": false,
-            "status": "통과",
-            "matched_title": "",
-            "matched_views": 0,
-            "reason": ""
-          },
-          "table": {
-            "headers": [
-              "이름",
-              "분류",
-              "이슈 내용",
-              "현재 상황"
-            ]
-          },
-          "channel": "정보주는하마"
-        },
-        {
-          "title": "\"거목\" 관련 화제 스타 TOP10",
-          "angle_type": "👤 거목",
-          "article_count": 3,
-          "source_article": "'미스터 션샤인' 이호재 별세.. 사망 사흘 전까지 무대 오른 연극계 거목",
-          "source_url": "https://m.entertain.naver.com/article/213/0001410777",
-          "source_name": "엔터 많이 본 뉴스",
-          "related_names": [
-            "거목"
-          ],
-          "template": "인맥",
-          "score": 6.0,
-          "dup_check": {
-            "is_duplicate": false,
-            "status": "통과",
-            "matched_title": "",
-            "matched_views": 0,
-            "reason": ""
-          },
-          "table": {
-            "headers": [
-              "이름",
-              "분류",
-              "이슈 내용",
-              "현재 상황"
-            ]
-          },
-          "channel": "정보주는하마"
-        },
-        {
-          "title": "\"김남일\" 관련 화제 스타 TOP10",
-          "angle_type": "👤 김남일",
-          "article_count": 3,
-          "source_article": "김남일♥김보민, 191cm 훈남 아들 공개..\"父 유명세 유튜브 보고 실감\"",
-          "source_url": "https://m.entertain.naver.com/article/108/0003492560",
-          "source_name": "엔터 많이 본 뉴스",
-          "related_names": [
-            "김남일"
-          ],
-          "template": "인맥",
-          "score": 6.0,
-          "dup_check": {
-            "is_duplicate": false,
-            "status": "통과",
-            "matched_title": "",
-            "matched_views": 0,
-            "reason": ""
-          },
-          "table": {
-            "headers": [
-              "이름",
-              "분류",
-              "이슈 내용",
-              "현재 상황"
-            ]
-          },
-          "channel": "정보주는하마"
-        },
-        {
-          "title": "\"김보민\" 관련 화제 스타 TOP10",
-          "angle_type": "👤 김보민",
-          "article_count": 3,
-          "source_article": "김남일♥김보민, 191cm 훈남 아들 공개..\"父 유명세 유튜브 보고 실감\"",
-          "source_url": "https://m.entertain.naver.com/article/108/0003492560",
-          "source_name": "엔터 많이 본 뉴스",
-          "related_names": [
-            "김보민"
-          ],
-          "template": "인맥",
-          "score": 6.0,
-          "dup_check": {
-            "is_duplicate": false,
-            "status": "통과",
-            "matched_title": "",
-            "matched_views": 0,
-            "reason": ""
-          },
-          "table": {
-            "headers": [
-              "이름",
-              "분류",
-              "이슈 내용",
-              "현재 상황"
-            ]
-          },
-          "channel": "정보주는하마"
-        }
-      ],
-      "keyword_freq": [
-        [
-          "이호재",
-          7
-        ],
-        [
-          "별세",
-          5
-        ],
-        [
-          "전날까지",
-          4
-        ],
-        [
-          "너무",
-          3
-        ],
-        [
-          "무대",
-          3
-        ],
-        [
-          "션샤인",
-          3
-        ],
-        [
-          "미스터",
-          3
-        ],
-        [
-          "연극계",
-          3
-        ],
-        [
-          "거목",
-          3
-        ],
-        [
-          "김남일",
-          3
-        ],
-        [
-          "김보민",
-          3
-        ],
-        [
-          "얼굴",
-          3
-        ],
-        [
-          "마운자로",
-          2
-        ],
-        [
-          "달라진",
-          2
-        ],
-        [
-          "결혼",
-          2
-        ],
-        [
-          "근황",
-          2
-        ],
-        [
-          "사망",
-          2
-        ],
-        [
-          "아들",
-          2
-        ],
-        [
-          "스킨십",
-          2
-        ],
-        [
-          "이런",
-          2
-        ]
-      ],
-      "name_freq": [
-        [
-          "이호재",
-          7
-        ],
-        [
-          "별세",
-          5
-        ],
-        [
-          "전날까",
-          4
-        ],
-        [
-          "너무",
-          3
-        ],
-        [
-          "미스터",
-          3
-        ],
-        [
-          "무대",
-          3
-        ],
-        [
-          "션샤인",
-          3
-        ],
-        [
-          "연극계",
-          3
-        ],
-        [
-          "거목",
-          3
-        ],
-        [
-          "김남일",
-          3
-        ],
-        [
-          "김보민",
-          3
-        ],
-        [
-          "얼굴",
-          3
-        ],
-        [
-          "니다",
-          3
-        ],
-        [
-          "마운자",
-          2
-        ],
-        [
-          "달라진",
-          2
-        ]
-      ],
-      "angle_scores": [
-        [
-          "자산·몸값",
-          4
-        ],
-        [
-          "결혼·이혼",
-          4
-        ],
-        [
-          "복귀·근황",
-          3
-        ],
-        [
-          "투병·건강",
-          7
-        ],
-        [
-          "가족·혈연",
-          4
-        ]
-      ]
-    },
-    "초구딱": {
-      "article_count": 31,
-      "topics": [
-        {
-          "title": "\"될까요\" 관련 화제 스타 TOP10",
-          "angle_type": "👤 될까요",
-          "article_count": 3,
-          "source_article": "메가커피 가맹정 순수입이 얼마  정도 될까요?",
-          "source_url": "https://mlbpark.donga.com/mp/b.php?id=202612060120498762&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
-          "source_name": "MLB파크 불펜",
-          "related_names": [
-            "될까요"
-          ],
-          "template": "인맥",
-          "score": 6.5,
-          "dup_check": {
-            "is_duplicate": false,
-            "status": "통과",
-            "matched_title": "",
-            "matched_views": 0,
-            "reason": ""
-          },
-          "table": {
-            "headers": [
-              "이름",
-              "분류",
-              "이슈 내용",
-              "현재 상황"
-            ]
-          },
-          "channel": "초구딱"
-        },
-        {
-          "title": "\"안내\" 관련 화제 스타 TOP10",
-          "angle_type": "👤 안내",
-          "article_count": 3,
-          "source_article": "[필독] 뉴스저작물 인용 관련 유의사항 및 가이드 안내",
-          "source_url": "https://mlbpark.donga.com/mp/b.php?p=1&b=notice&id=202508070000001926",
-          "source_name": "MLB파크 불펜",
-          "related_names": [
-            "안내"
-          ],
-          "template": "인맥",
-          "score": 6.0,
-          "dup_check": {
-            "is_duplicate": false,
-            "status": "통과",
-            "matched_title": "",
-            "matched_views": 0,
-            "reason": ""
-          },
-          "table": {
-            "headers": [
-              "이름",
-              "분류",
-              "이슈 내용",
-              "현재 상황"
-            ]
-          },
-          "channel": "초구딱"
-        },
-        {
-          "title": "\"이 기록은 못 깬다\" 역대급 스포츠 기록 TOP10",
-          "angle_type": "스포츠",
-          "article_count": 2,
-          "source_article": "이적했다고 억울하게 욕 먹은 선수",
-          "source_url": "https://mlbpark.donga.com/mp/b.php?id=202612060120498669&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
-          "source_name": "MLB파크 불펜",
-          "related_names": [
-            "선수명",
-            "바로가",
-            "업데이",
-            "이적했",
-            "다고"
-          ],
-          "template": "스포츠 기록",
-          "score": 5.8,
-          "dup_check": {
-            "is_duplicate": false,
-            "status": "통과",
-            "matched_title": "",
-            "matched_views": 0,
-            "reason": ""
-          },
-          "table": {
-            "headers": [
-              "선수",
-              "소속팀",
-              "기록 내용",
-              "기록 가치"
-            ]
-          },
-          "channel": "초구딱"
-        },
-        {
           "title": "\"죽을 고비 넘기고 돌아왔다\" 투병 이겨낸 스타 TOP10",
           "angle_type": "투병·건강",
-          "article_count": 2,
-          "source_article": "코인 사토시 및 암호해독 관련 정리",
-          "source_url": "https://mlbpark.donga.com/mp/b.php?id=202612060120498624&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
-          "source_name": "MLB파크 불펜",
+          "article_count": 4,
+          "source_article": "故이호재 이어 '오라리오' 김훈도 별세했다…같은날 저문 연예계 두 별",
+          "source_url": "https://m.entertain.naver.com/article/312/0000787726",
+          "source_name": "엔터 많이 본 뉴스",
           "related_names": [
-            "무슨",
-            "암호풀",
-            "그런거",
-            "이런거",
-            "풀어보"
+            "이호재",
+            "사망",
+            "별세",
+            "전까지",
+            "무대"
           ],
           "template": "투병 극복",
-          "score": 5.5,
+          "score": 6.0,
           "dup_check": {
             "is_duplicate": false,
             "status": "통과",
@@ -1132,273 +205,311 @@
               "복귀 작품"
             ]
           },
-          "channel": "초구딱"
+          "channel": "정보주는하마"
+        },
+        {
+          "title": "\"청와대\" 관련 화제 스타 TOP10",
+          "angle_type": "👤 청와대",
+          "article_count": 4,
+          "source_article": "이 대통령 부부, 청와대 관저 입주…문 전 대통령 퇴임 후 1,672일만",
+          "source_url": "https://n.news.naver.com/article/056/0012307701?ntype=RANKING",
+          "source_name": "[폴백] 스포츠 랭킹",
+          "related_names": [
+            "청와대"
+          ],
+          "template": "인맥",
+          "score": 6.0,
+          "dup_check": {
+            "is_duplicate": false,
+            "status": "통과",
+            "matched_title": "",
+            "matched_views": 0,
+            "reason": ""
+          },
+          "table": {
+            "headers": [
+              "이름",
+              "분류",
+              "이슈 내용",
+              "현재 상황"
+            ]
+          },
+          "channel": "정보주는하마"
+        },
+        {
+          "title": "\"관저\" 관련 화제 스타 TOP10",
+          "angle_type": "👤 관저",
+          "article_count": 4,
+          "source_article": "이 대통령 부부, 청와대 관저 입주…문 전 대통령 퇴임 후 1,672일만",
+          "source_url": "https://n.news.naver.com/article/056/0012307701?ntype=RANKING",
+          "source_name": "[폴백] 스포츠 랭킹",
+          "related_names": [
+            "관저"
+          ],
+          "template": "인맥",
+          "score": 6.0,
+          "dup_check": {
+            "is_duplicate": false,
+            "status": "통과",
+            "matched_title": "",
+            "matched_views": 0,
+            "reason": ""
+          },
+          "table": {
+            "headers": [
+              "이름",
+              "분류",
+              "이슈 내용",
+              "현재 상황"
+            ]
+          },
+          "channel": "정보주는하마"
+        },
+        {
+          "title": "\"이호재\" 관련 화제 스타 TOP10",
+          "angle_type": "👤 이호재",
+          "article_count": 3,
+          "source_article": "故이호재 이어 '오라리오' 김훈도 별세했다…같은날 저문 연예계 두 별",
+          "source_url": "https://m.entertain.naver.com/article/312/0000787726",
+          "source_name": "엔터 많이 본 뉴스",
+          "related_names": [
+            "이호재"
+          ],
+          "template": "인맥",
+          "score": 6.0,
+          "dup_check": {
+            "is_duplicate": false,
+            "status": "통과",
+            "matched_title": "",
+            "matched_views": 0,
+            "reason": ""
+          },
+          "table": {
+            "headers": [
+              "이름",
+              "분류",
+              "이슈 내용",
+              "현재 상황"
+            ]
+          },
+          "channel": "정보주는하마"
+        },
+        {
+          "title": "\"부부\" 관련 화제 스타 TOP10",
+          "angle_type": "👤 부부",
+          "article_count": 3,
+          "source_article": "이 대통령 부부, 청와대 관저 입주…문 전 대통령 퇴임 후 1,672일만",
+          "source_url": "https://n.news.naver.com/article/056/0012307701?ntype=RANKING",
+          "source_name": "[폴백] 스포츠 랭킹",
+          "related_names": [
+            "부부"
+          ],
+          "template": "인맥",
+          "score": 6.0,
+          "dup_check": {
+            "is_duplicate": false,
+            "status": "재활용 가능",
+            "matched_title": "양준혁 19살 연하 결혼 \"재산 노렸다?\" 나이 파괴 로맨스 스타 부부 모음 #연예인 #연예계소식",
+            "matched_views": 98666,
+            "reason": "검증됨 98,666회 · 272일 경과"
+          },
+          "table": {
+            "headers": [
+              "이름",
+              "분류",
+              "이슈 내용",
+              "현재 상황"
+            ]
+          },
+          "channel": "정보주는하마"
         }
       ],
       "keyword_freq": [
         [
-          "안내",
+          "결혼",
+          6
+        ],
+        [
+          "관저",
+          4
+        ],
+        [
+          "너무",
           3
         ],
         [
-          "될까요",
+          "이어",
           3
         ],
         [
-          "조치",
+          "이호재",
+          3
+        ],
+        [
+          "부부",
+          3
+        ],
+        [
+          "이하이",
           2
         ],
         [
-          "업데이트",
+          "도끼",
           2
         ],
         [
-          "하만",
-          1
+          "수영복",
+          2
         ],
         [
-          "모덱서스",
-          1
+          "데이트",
+          2
         ],
         [
-          "냉각기업",
-          1
+          "한숨",
+          2
         ],
         [
-          "임박",
-          1
+          "남편",
+          2
         ],
         [
-          "막바지",
-          1
+          "영자",
+          2
         ],
         [
-          "인수",
-          1
+          "비보",
+          2
         ],
         [
-          "넘는",
-          1
+          "전남편",
+          2
         ],
         [
-          "시행",
-          1
+          "연예계",
+          2
         ],
         [
-          "처리",
-          1
+          "맞아",
+          2
         ],
         [
-          "향후",
-          1
+          "지일주",
+          2
         ],
         [
-          "말머리",
-          1
+          "사망",
+          2
         ],
         [
-          "사항",
-          1
-        ],
-        [
-          "위반",
-          1
-        ],
-        [
-          "유의사항",
-          1
-        ],
-        [
-          "인용",
-          1
-        ],
-        [
-          "필독",
-          1
+          "별세",
+          2
         ]
       ],
       "name_freq": [
         [
-          "안내",
+          "결혼",
+          6
+        ],
+        [
+          "청와대",
+          4
+        ],
+        [
+          "관저",
+          4
+        ],
+        [
+          "너무",
           3
         ],
         [
-          "될까요",
+          "이어",
           3
         ],
         [
-          "조치",
+          "이호재",
+          3
+        ],
+        [
+          "부부",
+          3
+        ],
+        [
+          "이하이",
           2
         ],
         [
-          "업데이",
+          "도끼",
           2
         ],
         [
-          "어떻게",
+          "수영복",
           2
         ],
         [
-          "나요",
+          "데이트",
           2
         ],
         [
-          "원태인",
+          "하와이",
+          2
+        ],
+        [
+          "한숨",
+          2
+        ],
+        [
+          "남편",
+          2
+        ],
+        [
+          "이서진",
           2
         ]
       ],
       "angle_scores": [
         [
-          "투병·건강",
-          2
+          "자산·몸값",
+          4
         ],
         [
-          "스포츠",
-          2
+          "결혼·이혼",
+          8
+        ],
+        [
+          "투병·건강",
+          4
+        ],
+        [
+          "가족·혈연",
+          3
         ]
       ]
+    },
+    "초구딱": {
+      "article_count": 0,
+      "topics": [],
+      "keyword_freq": [],
+      "name_freq": [],
+      "angle_scores": []
     }
   },
-  "topics": [
-    {
-      "title": "\"될까요\" 관련 화제 스타 TOP10",
-      "angle_type": "👤 될까요",
-      "article_count": 3,
-      "source_article": "메가커피 가맹정 순수입이 얼마  정도 될까요?",
-      "source_url": "https://mlbpark.donga.com/mp/b.php?id=202612060120498762&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
-      "source_name": "MLB파크 불펜",
-      "related_names": [
-        "될까요"
-      ],
-      "template": "인맥",
-      "score": 6.5,
-      "dup_check": {
-        "is_duplicate": false,
-        "status": "통과",
-        "matched_title": "",
-        "matched_views": 0,
-        "reason": ""
-      },
-      "table": {
-        "headers": [
-          "이름",
-          "분류",
-          "이슈 내용",
-          "현재 상황"
-        ]
-      },
-      "channel": "초구딱"
-    },
-    {
-      "title": "\"안내\" 관련 화제 스타 TOP10",
-      "angle_type": "👤 안내",
-      "article_count": 3,
-      "source_article": "[필독] 뉴스저작물 인용 관련 유의사항 및 가이드 안내",
-      "source_url": "https://mlbpark.donga.com/mp/b.php?p=1&b=notice&id=202508070000001926",
-      "source_name": "MLB파크 불펜",
-      "related_names": [
-        "안내"
-      ],
-      "template": "인맥",
-      "score": 6.0,
-      "dup_check": {
-        "is_duplicate": false,
-        "status": "통과",
-        "matched_title": "",
-        "matched_views": 0,
-        "reason": ""
-      },
-      "table": {
-        "headers": [
-          "이름",
-          "분류",
-          "이슈 내용",
-          "현재 상황"
-        ]
-      },
-      "channel": "초구딱"
-    },
-    {
-      "title": "\"이 기록은 못 깬다\" 역대급 스포츠 기록 TOP10",
-      "angle_type": "스포츠",
-      "article_count": 2,
-      "source_article": "이적했다고 억울하게 욕 먹은 선수",
-      "source_url": "https://mlbpark.donga.com/mp/b.php?id=202612060120498669&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
-      "source_name": "MLB파크 불펜",
-      "related_names": [
-        "선수명",
-        "바로가",
-        "업데이",
-        "이적했",
-        "다고"
-      ],
-      "template": "스포츠 기록",
-      "score": 5.8,
-      "dup_check": {
-        "is_duplicate": false,
-        "status": "통과",
-        "matched_title": "",
-        "matched_views": 0,
-        "reason": ""
-      },
-      "table": {
-        "headers": [
-          "선수",
-          "소속팀",
-          "기록 내용",
-          "기록 가치"
-        ]
-      },
-      "channel": "초구딱"
-    },
-    {
-      "title": "\"죽을 고비 넘기고 돌아왔다\" 투병 이겨낸 스타 TOP10",
-      "angle_type": "투병·건강",
-      "article_count": 2,
-      "source_article": "코인 사토시 및 암호해독 관련 정리",
-      "source_url": "https://mlbpark.donga.com/mp/b.php?id=202612060120498624&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
-      "source_name": "MLB파크 불펜",
-      "related_names": [
-        "무슨",
-        "암호풀",
-        "그런거",
-        "이런거",
-        "풀어보"
-      ],
-      "template": "투병 극복",
-      "score": 5.5,
-      "dup_check": {
-        "is_duplicate": false,
-        "status": "통과",
-        "matched_title": "",
-        "matched_views": 0,
-        "reason": ""
-      },
-      "table": {
-        "headers": [
-          "이름",
-          "투병 질환",
-          "공백기",
-          "복귀 작품"
-        ]
-      },
-      "channel": "초구딱"
-    }
-  ],
+  "topics": [],
   "all_topics": [
     {
-      "title": "\"숨은 부자였다고?\" 연예인 자산 서열 TOP10",
+      "title": "\"부자, 자산이 이 정도였다고?\" 연예인 숨은 자산 서열 TOP10",
       "angle_type": "자산·몸값",
       "article_count": 4,
-      "source_article": "“너무 처참하다” “차라리 한국서 떠나라” 날벼락 맞은 디즈니+…결국 회당 출연료 5억 쐈다",
+      "source_article": "“너무 처참하다” “차라리 한국서 떠나라” 궁지에 몰리더니…결국 회당 출연료 5억 원 쏜 ‘디즈니+’",
       "source_url": "https://m.entertain.naver.com/article/112/0003815321",
       "source_name": "엔터 많이 본 뉴스",
       "related_names": [
+        "부자",
         "너무",
         "처참하",
         "차라리",
-        "한국서",
-        "떠나라"
+        "한국서"
       ],
       "template": "자산 서열",
       "score": 7.1,
@@ -1423,7 +534,7 @@
       "title": "\"너무 자산이 얼마?\" 너무급 자산가 스타 TOP10",
       "angle_type": "👤 너무",
       "article_count": 3,
-      "source_article": "“너무 처참하다” “차라리 한국서 떠나라” 날벼락 맞은 디즈니+…결국 회당 출연료 5억 쐈다",
+      "source_article": "“너무 처참하다” “차라리 한국서 떠나라” 궁지에 몰리더니…결국 회당 출연료 5억 원 쏜 ‘디즈니+’",
       "source_url": "https://m.entertain.naver.com/article/112/0003815321",
       "source_name": "엔터 많이 본 뉴스",
       "related_names": [
@@ -1449,145 +560,21 @@
       "channel": "정보주는하마"
     },
     {
-      "title": "\"죽을 고비 넘기고 돌아왔다\" 투병 이겨낸 스타 TOP10",
-      "angle_type": "투병·건강",
-      "article_count": 7,
-      "source_article": "'미스터 션샤인' 이호재 별세…급격한 컨디션 난조→전날까지 무대 지켰다",
-      "source_url": "https://m.entertain.naver.com/article/109/0005649909",
-      "source_name": "엔터 많이 본 뉴스",
-      "related_names": [
-        "별세",
-        "이호재",
-        "전날까",
-        "무대",
-        "연극계"
-      ],
-      "template": "투병 극복",
-      "score": 6.5,
-      "dup_check": {
-        "is_duplicate": false,
-        "status": "통과",
-        "matched_title": "",
-        "matched_views": 0,
-        "reason": ""
-      },
-      "table": {
-        "headers": [
-          "이름",
-          "투병 질환",
-          "공백기",
-          "복귀 작품"
-        ]
-      },
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "\"이호재\" 관련 화제 스타 TOP10",
-      "angle_type": "👤 이호재",
-      "article_count": 7,
-      "source_article": "'미스터 션샤인' 이호재 별세…급격한 컨디션 난조→전날까지 무대 지켰다",
-      "source_url": "https://m.entertain.naver.com/article/109/0005649909",
-      "source_name": "엔터 많이 본 뉴스",
-      "related_names": [
-        "이호재"
-      ],
-      "template": "인맥",
-      "score": 6.5,
-      "dup_check": {
-        "is_duplicate": false,
-        "status": "통과",
-        "matched_title": "",
-        "matched_views": 0,
-        "reason": ""
-      },
-      "table": {
-        "headers": [
-          "이름",
-          "분류",
-          "이슈 내용",
-          "현재 상황"
-        ]
-      },
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "\"별세\" 관련 화제 스타 TOP10",
-      "angle_type": "👤 별세",
-      "article_count": 5,
-      "source_article": "'미스터 션샤인' 이호재 별세…급격한 컨디션 난조→전날까지 무대 지켰다",
-      "source_url": "https://m.entertain.naver.com/article/109/0005649909",
-      "source_name": "엔터 많이 본 뉴스",
-      "related_names": [
-        "별세"
-      ],
-      "template": "인맥",
-      "score": 6.5,
-      "dup_check": {
-        "is_duplicate": false,
-        "status": "통과",
-        "matched_title": "",
-        "matched_views": 0,
-        "reason": ""
-      },
-      "table": {
-        "headers": [
-          "이름",
-          "분류",
-          "이슈 내용",
-          "현재 상황"
-        ]
-      },
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "\"결혼 결혼 상대가 누구?\" 화제의 결혼 발표 스타 TOP10",
-      "angle_type": "결혼·이혼",
-      "article_count": 4,
-      "source_article": "이정현, 12월 27일 결혼… 청첩장 속 선남선녀",
-      "source_url": "https://m.entertain.naver.com/article/117/0004130891",
-      "source_name": "엔터 많이 본 뉴스",
-      "related_names": [
-        "결혼",
-        "이정현",
-        "청첩장",
-        "선남선",
-        "주진모"
-      ],
-      "template": "결혼 화제",
-      "score": 6.3,
-      "dup_check": {
-        "is_duplicate": false,
-        "status": "통과",
-        "matched_title": "",
-        "matched_views": 0,
-        "reason": ""
-      },
-      "table": {
-        "headers": [
-          "이름",
-          "배우자",
-          "결혼 시점",
-          "화제 포인트"
-        ]
-      },
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "\"아들이랑 형제였다고?\" 놀라운 연예계 가족 TOP10",
+      "title": "\"이 둘이 가족이라고?\" 놀라운 연예계 혈연 TOP10",
       "angle_type": "가족·혈연",
-      "article_count": 4,
-      "source_article": "김남일♥김보민, 191cm 훈남 아들 공개..\"父 유명세 유튜브 보고 실감\"",
-      "source_url": "https://m.entertain.naver.com/article/108/0003492560",
+      "article_count": 3,
+      "source_article": "김용건, 늦둥이 아들 얻고 하정우 형제에게 들은 말 “축복이라고 생각하세요”",
+      "source_url": "https://m.entertain.naver.com/article/410/0001149317",
       "source_name": "엔터 많이 본 뉴스",
       "related_names": [
+        "김용건",
+        "늦둥이",
         "아들",
-        "김남일",
-        "김보민",
-        "훈남",
-        "유명세"
+        "얻고",
+        "하정우"
       ],
       "template": "동갑내기",
-      "score": 6.3,
+      "score": 7.0,
       "dup_check": {
         "is_duplicate": false,
         "status": "통과",
@@ -1606,21 +593,21 @@
       "channel": "정보주는하마"
     },
     {
-      "title": "\"근황, 지금 뭐 하고 있을까?\" 근황 궁금한 스타 TOP10",
-      "angle_type": "복귀·근황",
-      "article_count": 3,
-      "source_article": "배정남 맞아?…알아보기 힘든 ‘살벌한’ 비주얼 근황",
-      "source_url": "https://m.entertain.naver.com/article/468/0001285659",
+      "title": "\"결혼 결혼 상대가 누구?\" 화제의 결혼 발표 스타 TOP10",
+      "angle_type": "결혼·이혼",
+      "article_count": 8,
+      "source_article": "이정현, 12월 27일 결혼… 청첩장 속 선남선녀",
+      "source_url": "https://m.entertain.naver.com/article/117/0004130891",
       "source_name": "엔터 많이 본 뉴스",
       "related_names": [
-        "근황",
-        "배정남",
-        "맞아",
-        "알아보",
-        "힘든"
+        "결혼",
+        "지일주",
+        "도끼",
+        "이정현",
+        "청첩장"
       ],
-      "template": "장기 공백 복귀",
-      "score": 6.3,
+      "template": "결혼 화제",
+      "score": 6.8,
       "dup_check": {
         "is_duplicate": false,
         "status": "통과",
@@ -1631,51 +618,22 @@
       "table": {
         "headers": [
           "이름",
-          "공백 기간",
-          "공백 사유",
-          "복귀 작품"
+          "배우자",
+          "결혼 시점",
+          "화제 포인트"
         ]
       },
       "channel": "정보주는하마"
     },
     {
-      "title": "\"얼굴, 지금 어디서 뭐 하나?\" 얼굴 근황 총정리",
-      "angle_type": "👤 얼굴",
+      "title": "\"이어 결혼설?\" 이어 연애사 총정리",
+      "angle_type": "👤 이어",
       "article_count": 3,
-      "source_article": "'48세' 이지아, 얼굴 달라졌다는 말 쏙 들어가겠네…몰라보게 예뻐진 근황",
-      "source_url": "https://m.entertain.naver.com/article/109/0005649853",
+      "source_article": "故이호재 이어 '오라리오' 김훈도 별세했다…같은날 저문 연예계 두 별",
+      "source_url": "https://m.entertain.naver.com/article/312/0000787726",
       "source_name": "엔터 많이 본 뉴스",
       "related_names": [
-        "얼굴"
-      ],
-      "template": "장기 공백 복귀",
-      "score": 6.3,
-      "dup_check": {
-        "is_duplicate": false,
-        "status": "통과",
-        "matched_title": "",
-        "matched_views": 0,
-        "reason": ""
-      },
-      "table": {
-        "headers": [
-          "이름",
-          "공백 기간",
-          "공백 사유",
-          "복귀 작품"
-        ]
-      },
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "\"니다 결혼설?\" 니다 연애사 총정리",
-      "angle_type": "👤 니다",
-      "article_count": 3,
-      "source_article": "\"다음 주에 저 결혼합니다\"…'장나라 언니' 차민지, 깜짝 결혼 발표",
-      "source_url": "https://m.entertain.naver.com/article/076/0004472682",
-      "source_name": "엔터 많이 본 뉴스",
-      "related_names": [
-        "니다"
+        "이어"
       ],
       "template": "결혼 화제",
       "score": 6.3,
@@ -1697,344 +655,21 @@
       "channel": "정보주는하마"
     },
     {
-      "title": "\"전날까\" 관련 화제 스타 TOP10",
-      "angle_type": "👤 전날까",
-      "article_count": 4,
-      "source_article": "'미스터 션샤인' 이호재 별세…급격한 컨디션 난조→전날까지 무대 지켰다",
-      "source_url": "https://m.entertain.naver.com/article/109/0005649909",
-      "source_name": "엔터 많이 본 뉴스",
-      "related_names": [
-        "전날까"
-      ],
-      "template": "인맥",
-      "score": 6.0,
-      "dup_check": {
-        "is_duplicate": false,
-        "status": "통과",
-        "matched_title": "",
-        "matched_views": 0,
-        "reason": ""
-      },
-      "table": {
-        "headers": [
-          "이름",
-          "분류",
-          "이슈 내용",
-          "현재 상황"
-        ]
-      },
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "\"미스터\" 관련 화제 스타 TOP10",
-      "angle_type": "👤 미스터",
-      "article_count": 3,
-      "source_article": "'미스터 션샤인' 이호재 별세…급격한 컨디션 난조→전날까지 무대 지켰다",
-      "source_url": "https://m.entertain.naver.com/article/109/0005649909",
-      "source_name": "엔터 많이 본 뉴스",
-      "related_names": [
-        "미스터"
-      ],
-      "template": "인맥",
-      "score": 6.0,
-      "dup_check": {
-        "is_duplicate": false,
-        "status": "통과",
-        "matched_title": "",
-        "matched_views": 0,
-        "reason": ""
-      },
-      "table": {
-        "headers": [
-          "이름",
-          "분류",
-          "이슈 내용",
-          "현재 상황"
-        ]
-      },
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "\"무대\" 관련 화제 스타 TOP10",
-      "angle_type": "👤 무대",
-      "article_count": 3,
-      "source_article": "'미스터 션샤인' 이호재 별세…급격한 컨디션 난조→전날까지 무대 지켰다",
-      "source_url": "https://m.entertain.naver.com/article/109/0005649909",
-      "source_name": "엔터 많이 본 뉴스",
-      "related_names": [
-        "무대"
-      ],
-      "template": "인맥",
-      "score": 6.0,
-      "dup_check": {
-        "is_duplicate": false,
-        "status": "통과",
-        "matched_title": "",
-        "matched_views": 0,
-        "reason": ""
-      },
-      "table": {
-        "headers": [
-          "이름",
-          "분류",
-          "이슈 내용",
-          "현재 상황"
-        ]
-      },
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "\"션샤인\" 관련 화제 스타 TOP10",
-      "angle_type": "👤 션샤인",
-      "article_count": 3,
-      "source_article": "'미스터 션샤인' 이호재 별세…급격한 컨디션 난조→전날까지 무대 지켰다",
-      "source_url": "https://m.entertain.naver.com/article/109/0005649909",
-      "source_name": "엔터 많이 본 뉴스",
-      "related_names": [
-        "션샤인"
-      ],
-      "template": "인맥",
-      "score": 6.0,
-      "dup_check": {
-        "is_duplicate": false,
-        "status": "통과",
-        "matched_title": "",
-        "matched_views": 0,
-        "reason": ""
-      },
-      "table": {
-        "headers": [
-          "이름",
-          "분류",
-          "이슈 내용",
-          "현재 상황"
-        ]
-      },
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "\"연극계\" 관련 화제 스타 TOP10",
-      "angle_type": "👤 연극계",
-      "article_count": 3,
-      "source_article": "'미스터 션샤인' 이호재 별세.. 사망 사흘 전까지 무대 오른 연극계 거목",
-      "source_url": "https://m.entertain.naver.com/article/213/0001410777",
-      "source_name": "엔터 많이 본 뉴스",
-      "related_names": [
-        "연극계"
-      ],
-      "template": "인맥",
-      "score": 6.0,
-      "dup_check": {
-        "is_duplicate": false,
-        "status": "통과",
-        "matched_title": "",
-        "matched_views": 0,
-        "reason": ""
-      },
-      "table": {
-        "headers": [
-          "이름",
-          "분류",
-          "이슈 내용",
-          "현재 상황"
-        ]
-      },
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "\"거목\" 관련 화제 스타 TOP10",
-      "angle_type": "👤 거목",
-      "article_count": 3,
-      "source_article": "'미스터 션샤인' 이호재 별세.. 사망 사흘 전까지 무대 오른 연극계 거목",
-      "source_url": "https://m.entertain.naver.com/article/213/0001410777",
-      "source_name": "엔터 많이 본 뉴스",
-      "related_names": [
-        "거목"
-      ],
-      "template": "인맥",
-      "score": 6.0,
-      "dup_check": {
-        "is_duplicate": false,
-        "status": "통과",
-        "matched_title": "",
-        "matched_views": 0,
-        "reason": ""
-      },
-      "table": {
-        "headers": [
-          "이름",
-          "분류",
-          "이슈 내용",
-          "현재 상황"
-        ]
-      },
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "\"김남일\" 관련 화제 스타 TOP10",
-      "angle_type": "👤 김남일",
-      "article_count": 3,
-      "source_article": "김남일♥김보민, 191cm 훈남 아들 공개..\"父 유명세 유튜브 보고 실감\"",
-      "source_url": "https://m.entertain.naver.com/article/108/0003492560",
-      "source_name": "엔터 많이 본 뉴스",
-      "related_names": [
-        "김남일"
-      ],
-      "template": "인맥",
-      "score": 6.0,
-      "dup_check": {
-        "is_duplicate": false,
-        "status": "통과",
-        "matched_title": "",
-        "matched_views": 0,
-        "reason": ""
-      },
-      "table": {
-        "headers": [
-          "이름",
-          "분류",
-          "이슈 내용",
-          "현재 상황"
-        ]
-      },
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "\"김보민\" 관련 화제 스타 TOP10",
-      "angle_type": "👤 김보민",
-      "article_count": 3,
-      "source_article": "김남일♥김보민, 191cm 훈남 아들 공개..\"父 유명세 유튜브 보고 실감\"",
-      "source_url": "https://m.entertain.naver.com/article/108/0003492560",
-      "source_name": "엔터 많이 본 뉴스",
-      "related_names": [
-        "김보민"
-      ],
-      "template": "인맥",
-      "score": 6.0,
-      "dup_check": {
-        "is_duplicate": false,
-        "status": "통과",
-        "matched_title": "",
-        "matched_views": 0,
-        "reason": ""
-      },
-      "table": {
-        "headers": [
-          "이름",
-          "분류",
-          "이슈 내용",
-          "현재 상황"
-        ]
-      },
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "\"될까요\" 관련 화제 스타 TOP10",
-      "angle_type": "👤 될까요",
-      "article_count": 3,
-      "source_article": "메가커피 가맹정 순수입이 얼마  정도 될까요?",
-      "source_url": "https://mlbpark.donga.com/mp/b.php?id=202612060120498762&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
-      "source_name": "MLB파크 불펜",
-      "related_names": [
-        "될까요"
-      ],
-      "template": "인맥",
-      "score": 6.5,
-      "dup_check": {
-        "is_duplicate": false,
-        "status": "통과",
-        "matched_title": "",
-        "matched_views": 0,
-        "reason": ""
-      },
-      "table": {
-        "headers": [
-          "이름",
-          "분류",
-          "이슈 내용",
-          "현재 상황"
-        ]
-      },
-      "channel": "초구딱"
-    },
-    {
-      "title": "\"안내\" 관련 화제 스타 TOP10",
-      "angle_type": "👤 안내",
-      "article_count": 3,
-      "source_article": "[필독] 뉴스저작물 인용 관련 유의사항 및 가이드 안내",
-      "source_url": "https://mlbpark.donga.com/mp/b.php?p=1&b=notice&id=202508070000001926",
-      "source_name": "MLB파크 불펜",
-      "related_names": [
-        "안내"
-      ],
-      "template": "인맥",
-      "score": 6.0,
-      "dup_check": {
-        "is_duplicate": false,
-        "status": "통과",
-        "matched_title": "",
-        "matched_views": 0,
-        "reason": ""
-      },
-      "table": {
-        "headers": [
-          "이름",
-          "분류",
-          "이슈 내용",
-          "현재 상황"
-        ]
-      },
-      "channel": "초구딱"
-    },
-    {
-      "title": "\"이 기록은 못 깬다\" 역대급 스포츠 기록 TOP10",
-      "angle_type": "스포츠",
-      "article_count": 2,
-      "source_article": "이적했다고 억울하게 욕 먹은 선수",
-      "source_url": "https://mlbpark.donga.com/mp/b.php?id=202612060120498669&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
-      "source_name": "MLB파크 불펜",
-      "related_names": [
-        "선수명",
-        "바로가",
-        "업데이",
-        "이적했",
-        "다고"
-      ],
-      "template": "스포츠 기록",
-      "score": 5.8,
-      "dup_check": {
-        "is_duplicate": false,
-        "status": "통과",
-        "matched_title": "",
-        "matched_views": 0,
-        "reason": ""
-      },
-      "table": {
-        "headers": [
-          "선수",
-          "소속팀",
-          "기록 내용",
-          "기록 가치"
-        ]
-      },
-      "channel": "초구딱"
-    },
-    {
       "title": "\"죽을 고비 넘기고 돌아왔다\" 투병 이겨낸 스타 TOP10",
       "angle_type": "투병·건강",
-      "article_count": 2,
-      "source_article": "코인 사토시 및 암호해독 관련 정리",
-      "source_url": "https://mlbpark.donga.com/mp/b.php?id=202612060120498624&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
-      "source_name": "MLB파크 불펜",
+      "article_count": 4,
+      "source_article": "故이호재 이어 '오라리오' 김훈도 별세했다…같은날 저문 연예계 두 별",
+      "source_url": "https://m.entertain.naver.com/article/312/0000787726",
+      "source_name": "엔터 많이 본 뉴스",
       "related_names": [
-        "무슨",
-        "암호풀",
-        "그런거",
-        "이런거",
-        "풀어보"
+        "이호재",
+        "사망",
+        "별세",
+        "전까지",
+        "무대"
       ],
       "template": "투병 극복",
-      "score": 5.5,
+      "score": 6.0,
       "dup_check": {
         "is_duplicate": false,
         "status": "통과",
@@ -2050,20 +685,132 @@
           "복귀 작품"
         ]
       },
-      "channel": "초구딱"
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "\"청와대\" 관련 화제 스타 TOP10",
+      "angle_type": "👤 청와대",
+      "article_count": 4,
+      "source_article": "이 대통령 부부, 청와대 관저 입주…문 전 대통령 퇴임 후 1,672일만",
+      "source_url": "https://n.news.naver.com/article/056/0012307701?ntype=RANKING",
+      "source_name": "[폴백] 스포츠 랭킹",
+      "related_names": [
+        "청와대"
+      ],
+      "template": "인맥",
+      "score": 6.0,
+      "dup_check": {
+        "is_duplicate": false,
+        "status": "통과",
+        "matched_title": "",
+        "matched_views": 0,
+        "reason": ""
+      },
+      "table": {
+        "headers": [
+          "이름",
+          "분류",
+          "이슈 내용",
+          "현재 상황"
+        ]
+      },
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "\"관저\" 관련 화제 스타 TOP10",
+      "angle_type": "👤 관저",
+      "article_count": 4,
+      "source_article": "이 대통령 부부, 청와대 관저 입주…문 전 대통령 퇴임 후 1,672일만",
+      "source_url": "https://n.news.naver.com/article/056/0012307701?ntype=RANKING",
+      "source_name": "[폴백] 스포츠 랭킹",
+      "related_names": [
+        "관저"
+      ],
+      "template": "인맥",
+      "score": 6.0,
+      "dup_check": {
+        "is_duplicate": false,
+        "status": "통과",
+        "matched_title": "",
+        "matched_views": 0,
+        "reason": ""
+      },
+      "table": {
+        "headers": [
+          "이름",
+          "분류",
+          "이슈 내용",
+          "현재 상황"
+        ]
+      },
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "\"이호재\" 관련 화제 스타 TOP10",
+      "angle_type": "👤 이호재",
+      "article_count": 3,
+      "source_article": "故이호재 이어 '오라리오' 김훈도 별세했다…같은날 저문 연예계 두 별",
+      "source_url": "https://m.entertain.naver.com/article/312/0000787726",
+      "source_name": "엔터 많이 본 뉴스",
+      "related_names": [
+        "이호재"
+      ],
+      "template": "인맥",
+      "score": 6.0,
+      "dup_check": {
+        "is_duplicate": false,
+        "status": "통과",
+        "matched_title": "",
+        "matched_views": 0,
+        "reason": ""
+      },
+      "table": {
+        "headers": [
+          "이름",
+          "분류",
+          "이슈 내용",
+          "현재 상황"
+        ]
+      },
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "\"부부\" 관련 화제 스타 TOP10",
+      "angle_type": "👤 부부",
+      "article_count": 3,
+      "source_article": "이 대통령 부부, 청와대 관저 입주…문 전 대통령 퇴임 후 1,672일만",
+      "source_url": "https://n.news.naver.com/article/056/0012307701?ntype=RANKING",
+      "source_name": "[폴백] 스포츠 랭킹",
+      "related_names": [
+        "부부"
+      ],
+      "template": "인맥",
+      "score": 6.0,
+      "dup_check": {
+        "is_duplicate": false,
+        "status": "재활용 가능",
+        "matched_title": "양준혁 19살 연하 결혼 \"재산 노렸다?\" 나이 파괴 로맨스 스타 부부 모음 #연예인 #연예계소식",
+        "matched_views": 98666,
+        "reason": "검증됨 98,666회 · 272일 경과"
+      },
+      "table": {
+        "headers": [
+          "이름",
+          "분류",
+          "이슈 내용",
+          "현재 상황"
+        ]
+      },
+      "channel": "정보주는하마"
     }
   ],
   "keyword_freq": [
     [
-      "이호재",
-      7
+      "결혼",
+      6
     ],
     [
-      "별세",
-      5
-    ],
-    [
-      "전날까지",
+      "관저",
       4
     ],
     [
@@ -2071,51 +818,63 @@
       3
     ],
     [
-      "무대",
+      "이어",
       3
     ],
     [
-      "션샤인",
+      "이호재",
       3
     ],
     [
-      "미스터",
+      "부부",
       3
     ],
     [
-      "연극계",
-      3
-    ],
-    [
-      "거목",
-      3
-    ],
-    [
-      "김남일",
-      3
-    ],
-    [
-      "김보민",
-      3
-    ],
-    [
-      "얼굴",
-      3
-    ],
-    [
-      "마운자로",
+      "이하이",
       2
     ],
     [
-      "달라진",
+      "도끼",
       2
     ],
     [
-      "결혼",
+      "수영복",
       2
     ],
     [
-      "근황",
+      "데이트",
+      2
+    ],
+    [
+      "한숨",
+      2
+    ],
+    [
+      "남편",
+      2
+    ],
+    [
+      "영자",
+      2
+    ],
+    [
+      "비보",
+      2
+    ],
+    [
+      "전남편",
+      2
+    ],
+    [
+      "연예계",
+      2
+    ],
+    [
+      "맞아",
+      2
+    ],
+    [
+      "지일주",
       2
     ],
     [
@@ -2123,29 +882,21 @@
       2
     ],
     [
-      "아들",
-      2
-    ],
-    [
-      "스킨십",
-      2
-    ],
-    [
-      "이런",
+      "별세",
       2
     ]
   ],
   "name_freq": [
     [
-      "이호재",
-      7
+      "결혼",
+      6
     ],
     [
-      "별세",
-      5
+      "청와대",
+      4
     ],
     [
-      "전날까",
+      "관저",
       4
     ],
     [
@@ -2153,51 +904,51 @@
       3
     ],
     [
-      "미스터",
+      "이어",
       3
     ],
     [
-      "무대",
+      "이호재",
       3
     ],
     [
-      "션샤인",
+      "부부",
       3
     ],
     [
-      "연극계",
-      3
-    ],
-    [
-      "거목",
-      3
-    ],
-    [
-      "김남일",
-      3
-    ],
-    [
-      "김보민",
-      3
-    ],
-    [
-      "얼굴",
-      3
-    ],
-    [
-      "니다",
-      3
-    ],
-    [
-      "마운자",
+      "이하이",
       2
     ],
     [
-      "달라진",
+      "도끼",
+      2
+    ],
+    [
+      "수영복",
+      2
+    ],
+    [
+      "데이트",
+      2
+    ],
+    [
+      "하와이",
+      2
+    ],
+    [
+      "한숨",
+      2
+    ],
+    [
+      "남편",
+      2
+    ],
+    [
+      "이서진",
       2
     ]
   ],
-  "total_topics_generated": 22,
-  "valid_topics": 22,
+  "total_topics_generated": 10,
+  "valid_topics": 10,
   "excluded_duplicates": 0
 }
