@@ -1,5 +1,5 @@
 {
-  "scan_time": "2026-12-06 08:33:50",
+  "scan_time": "2026-12-06 14:10:48",
   "scanner_version": "v4.0",
   "source_stats": {
     "엔터 많이 본 뉴스": 30,
@@ -9,30 +9,301 @@
     "[폴백] 스포츠 랭킹": 30,
     "DC 연예인 갤러리": 0,
     "DC 국내야구 갤러리": 0,
-    "MLB파크 불펜": 0
+    "MLB파크 불펜": 30
   },
-  "total_articles": 60,
-  "articles": [],
+  "total_articles": 90,
+  "articles": [
+    {
+      "title": "정치 말머리 위반 처리 및 향후 진행 예정 사항 (23.06.19 시행)",
+      "url": "https://mlbpark.donga.com/mp/b.php?p=1&b=notice&id=202306190000001281",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 0,
+      "rank": 1,
+      "channel": "초구딱"
+    },
+    {
+      "title": "[필독] 뉴스저작물 인용 관련 유의사항 및 가이드 안내",
+      "url": "https://mlbpark.donga.com/mp/b.php?p=1&b=notice&id=202508070000001926",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 0,
+      "rank": 2,
+      "channel": "초구딱"
+    },
+    {
+      "title": "🛠️[업데이트] 해외 접속 장애 조치 관련 안내_260814🛠️",
+      "url": "https://mlbpark.donga.com/mp/b.php?b=notice&id=202608130000002151",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 0,
+      "rank": 3,
+      "channel": "초구딱"
+    },
+    {
+      "title": "[공지] 이미지 업로드 시 불법촬영물등 비교·식별 조치 적용 안내",
+      "url": "https://mlbpark.donga.com/mp/b.php?b=notice&id=202609040000002163",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 0,
+      "rank": 4,
+      "channel": "초구딱"
+    },
+    {
+      "title": "⚾2027 KBO FA 선수명단 확인 바로가기 (12/3 업데이트)⚾",
+      "url": "https://mlbpark.donga.com/mp/b.php?p=1&b=notice&id=202611260000002205",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 0,
+      "rank": 5,
+      "channel": "초구딱"
+    },
+    {
+      "title": "역대 서바이벌 프로 통틀어서 가장 최악의 플레이어 누군가요?",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202612060120511440&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 0,
+      "rank": 6,
+      "channel": "초구딱"
+    },
+    {
+      "title": "PL 맨시티 판결문 공개했는데",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202612060120511428&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 77,
+      "rank": 7,
+      "channel": "초구딱"
+    },
+    {
+      "title": "근데 궁금한게 보안이슈 때문에 비트가 빠지면…",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202612060120511425&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=naver.com",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 37,
+      "rank": 8,
+      "channel": "초구딱"
+    },
+    {
+      "title": "급똥 왔을 때 꿀팁 여섯가지",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202612060120511422&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 89,
+      "rank": 9,
+      "channel": "초구딱"
+    },
+    {
+      "title": "오늘 문무 노잼이었나요?",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202612060120511413&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 23,
+      "rank": 10,
+      "channel": "초구딱"
+    },
+    {
+      "title": "개 키우는 사람보면 드는 생각",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202612060120511410&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 35,
+      "rank": 11,
+      "channel": "초구딱"
+    },
+    {
+      "title": "부정적인 사람도 무서운 존재네요;;",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202612060120511398&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 128,
+      "rank": 12,
+      "channel": "초구딱"
+    },
+    {
+      "title": "가난함은  죄라는말에 공감하세요?",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202612060120511392&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 36,
+      "rank": 13,
+      "channel": "초구딱"
+    },
+    {
+      "title": "신의구슬) 김수현이 예쁘긴 예쁘네요.gif",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202612060120511386&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 278,
+      "rank": 14,
+      "channel": "초구딱"
+    },
+    {
+      "title": "중소기업은 직원들에게 기대치가 없나봐요.",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202612060120511380&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 96,
+      "rank": 15,
+      "channel": "초구딱"
+    },
+    {
+      "title": "월요병 없는 샐러리맨도 있을까요?",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202612060120511377&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 41,
+      "rank": 16,
+      "channel": "초구딱"
+    },
+    {
+      "title": "남자가 일 안하고 여자가 일하는 경우도 싱크인가여?",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202612060120511371&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 41,
+      "rank": 17,
+      "channel": "초구딱"
+    },
+    {
+      "title": "돈없으면 인생은 고통이긴합니다.",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202612060120511362&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 65,
+      "rank": 18,
+      "channel": "초구딱"
+    },
+    {
+      "title": "속보]“AI, 푸앵카레의 마지막 난제도 풀었다”…수학계 뒤흔드는 인공지능",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202612060120511350&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 287,
+      "rank": 19,
+      "channel": "초구딱"
+    },
+    {
+      "title": "여자 키 150대 후반 은근 흔한가요?",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202612060120511347&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 115,
+      "rank": 20,
+      "channel": "초구딱"
+    },
+    {
+      "title": "[식품][11,880원]하림 양푼김치찌개 8입+훌라면 4입+닭칼국수 4입",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202612060120508731&b=bullpen&m=view&select=spf&query=%ED%95%AB%EB%94%9C",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 434,
+      "rank": 21,
+      "channel": "초구딱"
+    },
+    {
+      "title": "고급휘발유 넣으니 뭔가 엔진 사운드가  매끄럽긴 하네요",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202612060120511344&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 95,
+      "rank": 22,
+      "channel": "초구딱"
+    },
+    {
+      "title": "11시반에 MBC에서 엔하이픈 특집 하는데",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202612060120511341&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 47,
+      "rank": 23,
+      "channel": "초구딱"
+    },
+    {
+      "title": "19)고딩 동창 두명, 아빠들이 판검사였는데..",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202612060120511329&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 503,
+      "rank": 24,
+      "channel": "초구딱"
+    },
+    {
+      "title": "이사야 55장8절9절",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202612060120511320&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 30,
+      "rank": 25,
+      "channel": "초구딱"
+    },
+    {
+      "title": "보톨레토 어제와 같은 엔진 이슈로 리타이어",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202612060120511314&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 34,
+      "rank": 26,
+      "channel": "초구딱"
+    },
+    {
+      "title": "문무 끝나고 개그콘서트",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202612060120511281&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 164,
+      "rank": 27,
+      "channel": "초구딱"
+    },
+    {
+      "title": "변비 없는 다이어트 가능한가요?",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202612060120511278&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 90,
+      "rank": 28,
+      "channel": "초구딱"
+    },
+    {
+      "title": "성기무모파입니다",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202612060120511272&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 499,
+      "rank": 29,
+      "channel": "초구딱"
+    },
+    {
+      "title": "모스크바 대학교의 여학생과 졸업생들에 군소집 통지서 발송",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202612060120511269&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 291,
+      "rank": 30,
+      "channel": "초구딱"
+    }
+  ],
   "channels": {
     "정보주는하마": {
       "article_count": 60,
       "topics": [
         {
-          "title": "\"부자, 자산이 이 정도였다고?\" 연예인 숨은 자산 서열 TOP10",
-          "angle_type": "자산·몸값",
-          "article_count": 4,
-          "source_article": "“너무 처참하다” “차라리 한국서 떠나라” 궁지에 몰리더니…결국 회당 출연료 5억 원 쏜 ‘디즈니+’",
-          "source_url": "https://m.entertain.naver.com/article/112/0003815321",
+          "title": "\"올해 대체 무슨 일이\" 팬들 충격 받은 스타 TOP10",
+          "angle_type": "논란·사건",
+          "article_count": 6,
+          "source_article": "“한국이었으면 나락 갔다” 엠마 왓슨, 은퇴 후 공식 석상 등장에 비난 쇄도",
+          "source_url": "https://m.entertain.naver.com/article/468/0001285707",
           "source_name": "엔터 많이 본 뉴스",
           "related_names": [
-            "부자",
-            "너무",
-            "처참하",
-            "차라리",
-            "한국서"
+            "한국이",
+            "었으면",
+            "나락",
+            "엠마",
+            "왓슨"
           ],
-          "template": "자산 서열",
-          "score": 7.1,
+          "template": "논란 집합",
+          "score": 7.3,
           "dup_check": {
             "is_duplicate": false,
             "status": "통과",
@@ -43,38 +314,9 @@
           "table": {
             "headers": [
               "이름",
-              "주요 수입원",
-              "추정 자산",
-              "자산 특이점"
-            ]
-          },
-          "channel": "정보주는하마"
-        },
-        {
-          "title": "\"너무 자산이 얼마?\" 너무급 자산가 스타 TOP10",
-          "angle_type": "👤 너무",
-          "article_count": 3,
-          "source_article": "“너무 처참하다” “차라리 한국서 떠나라” 궁지에 몰리더니…결국 회당 출연료 5억 원 쏜 ‘디즈니+’",
-          "source_url": "https://m.entertain.naver.com/article/112/0003815321",
-          "source_name": "엔터 많이 본 뉴스",
-          "related_names": [
-            "너무"
-          ],
-          "template": "자산 서열",
-          "score": 7.1,
-          "dup_check": {
-            "is_duplicate": false,
-            "status": "통과",
-            "matched_title": "",
-            "matched_views": 0,
-            "reason": ""
-          },
-          "table": {
-            "headers": [
-              "이름",
-              "주요 수입원",
-              "추정 자산",
-              "자산 특이점"
+              "소속·직업",
+              "논란 내용",
+              "현재 상황"
             ]
           },
           "channel": "정보주는하마"
@@ -115,16 +357,16 @@
         {
           "title": "\"결혼 결혼 상대가 누구?\" 화제의 결혼 발표 스타 TOP10",
           "angle_type": "결혼·이혼",
-          "article_count": 8,
+          "article_count": 7,
           "source_article": "이정현, 12월 27일 결혼… 청첩장 속 선남선녀",
           "source_url": "https://m.entertain.naver.com/article/117/0004130891",
           "source_name": "엔터 많이 본 뉴스",
           "related_names": [
             "결혼",
-            "지일주",
-            "도끼",
+            "임신",
             "이정현",
-            "청첩장"
+            "청첩장",
+            "선남선"
           ],
           "template": "결혼 화제",
           "score": 6.8,
@@ -146,14 +388,159 @@
           "channel": "정보주는하마"
         },
         {
-          "title": "\"이어 결혼설?\" 이어 연애사 총정리",
-          "angle_type": "👤 이어",
-          "article_count": 3,
-          "source_article": "故이호재 이어 '오라리오' 김훈도 별세했다…같은날 저문 연예계 두 별",
-          "source_url": "https://m.entertain.naver.com/article/312/0000787726",
+          "title": "\"바타 결혼설?\" 바타 연애사 총정리",
+          "angle_type": "👤 바타",
+          "article_count": 4,
+          "source_article": "지예은·바타, 결혼 앞두고 웨딩 화보 공개 \"생애 가장 따뜻한 12월\"",
+          "source_url": "https://m.entertain.naver.com/article/437/0000524190",
           "source_name": "엔터 많이 본 뉴스",
           "related_names": [
-            "이어"
+            "바타"
+          ],
+          "template": "결혼 화제",
+          "score": 6.3,
+          "dup_check": {
+            "is_duplicate": false,
+            "status": "통과",
+            "matched_title": "",
+            "matched_views": 0,
+            "reason": ""
+          },
+          "table": {
+            "headers": [
+              "이름",
+              "배우자",
+              "결혼 시점",
+              "화제 포인트"
+            ]
+          },
+          "channel": "정보주는하마"
+        },
+        {
+          "title": "\"지예은 결혼설?\" 지예은 연애사 총정리",
+          "angle_type": "👤 지예은",
+          "article_count": 4,
+          "source_article": "지예은·바타, 결혼 앞두고 웨딩 화보 공개 \"생애 가장 따뜻한 12월\"",
+          "source_url": "https://m.entertain.naver.com/article/437/0000524190",
+          "source_name": "엔터 많이 본 뉴스",
+          "related_names": [
+            "지예은"
+          ],
+          "template": "결혼 화제",
+          "score": 6.3,
+          "dup_check": {
+            "is_duplicate": false,
+            "status": "통과",
+            "matched_title": "",
+            "matched_views": 0,
+            "reason": ""
+          },
+          "table": {
+            "headers": [
+              "이름",
+              "배우자",
+              "결혼 시점",
+              "화제 포인트"
+            ]
+          },
+          "channel": "정보주는하마"
+        },
+        {
+          "title": "\"연하 결혼설?\" 연하 연애사 총정리",
+          "angle_type": "👤 연하",
+          "article_count": 3,
+          "source_article": "'결혼' 음문석 예비신부는 7살 연하 모델 김하얀..AAA서 공개 프러포즈",
+          "source_url": "https://m.entertain.naver.com/article/108/0003493046",
+          "source_name": "엔터 많이 본 뉴스",
+          "related_names": [
+            "연하"
+          ],
+          "template": "결혼 화제",
+          "score": 6.3,
+          "dup_check": {
+            "is_duplicate": false,
+            "status": "통과",
+            "matched_title": "",
+            "matched_views": 0,
+            "reason": ""
+          },
+          "table": {
+            "headers": [
+              "이름",
+              "배우자",
+              "결혼 시점",
+              "화제 포인트"
+            ]
+          },
+          "channel": "정보주는하마"
+        },
+        {
+          "title": "\"생애 결혼설?\" 생애 연애사 총정리",
+          "angle_type": "👤 생애",
+          "article_count": 3,
+          "source_article": "지예은·바타, 결혼 앞두고 웨딩 화보 공개 \"생애 가장 따뜻한 12월\"",
+          "source_url": "https://m.entertain.naver.com/article/437/0000524190",
+          "source_name": "엔터 많이 본 뉴스",
+          "related_names": [
+            "생애"
+          ],
+          "template": "결혼 화제",
+          "score": 6.3,
+          "dup_check": {
+            "is_duplicate": false,
+            "status": "통과",
+            "matched_title": "",
+            "matched_views": 0,
+            "reason": ""
+          },
+          "table": {
+            "headers": [
+              "이름",
+              "배우자",
+              "결혼 시점",
+              "화제 포인트"
+            ]
+          },
+          "channel": "정보주는하마"
+        },
+        {
+          "title": "\"따뜻한 결혼설?\" 따뜻한 연애사 총정리",
+          "angle_type": "👤 따뜻한",
+          "article_count": 3,
+          "source_article": "지예은·바타, 결혼 앞두고 웨딩 화보 공개 \"생애 가장 따뜻한 12월\"",
+          "source_url": "https://m.entertain.naver.com/article/437/0000524190",
+          "source_name": "엔터 많이 본 뉴스",
+          "related_names": [
+            "따뜻한"
+          ],
+          "template": "결혼 화제",
+          "score": 6.3,
+          "dup_check": {
+            "is_duplicate": false,
+            "status": "통과",
+            "matched_title": "",
+            "matched_views": 0,
+            "reason": ""
+          },
+          "table": {
+            "headers": [
+              "이름",
+              "배우자",
+              "결혼 시점",
+              "화제 포인트"
+            ]
+          },
+          "channel": "정보주는하마"
+        },
+        {
+          "title": "\"가장 결혼설?\" 가장 연애사 총정리",
+          "angle_type": "👤 가장",
+          "article_count": 3,
+          "source_article": "지예은·바타, 결혼 앞두고 웨딩 화보 공개 \"생애 가장 따뜻한 12월\"",
+          "source_url": "https://m.entertain.naver.com/article/437/0000524190",
+          "source_name": "엔터 많이 본 뉴스",
+          "related_names": [
+            "가장"
           ],
           "template": "결혼 화제",
           "score": 6.3,
@@ -177,16 +564,16 @@
         {
           "title": "\"죽을 고비 넘기고 돌아왔다\" 투병 이겨낸 스타 TOP10",
           "angle_type": "투병·건강",
-          "article_count": 4,
-          "source_article": "故이호재 이어 '오라리오' 김훈도 별세했다…같은날 저문 연예계 두 별",
-          "source_url": "https://m.entertain.naver.com/article/312/0000787726",
+          "article_count": 3,
+          "source_article": "폐온천서 실종→24년 만에 '백골 시신'으로… 日 여고생들 사망 미스터리 ('서프라이즈')",
+          "source_url": "https://m.entertain.naver.com/article/213/0001410798",
           "source_name": "엔터 많이 본 뉴스",
           "related_names": [
+            "미스터",
             "이호재",
-            "사망",
             "별세",
-            "전까지",
-            "무대"
+            "무대",
+            "폐온천"
           ],
           "template": "투병 극복",
           "score": 6.0,
@@ -208,11 +595,98 @@
           "channel": "정보주는하마"
         },
         {
+          "title": "\"직접\" 관련 화제 스타 TOP10",
+          "angle_type": "👤 직접",
+          "article_count": 3,
+          "source_article": "지예은♥바타, 웨딩사진 12장 직접 올렸다…웨딩드레스 '깜짝' 이렇게 닮았다고?",
+          "source_url": "https://m.entertain.naver.com/article/311/0002087537",
+          "source_name": "엔터 많이 본 뉴스",
+          "related_names": [
+            "직접"
+          ],
+          "template": "인맥",
+          "score": 6.0,
+          "dup_check": {
+            "is_duplicate": false,
+            "status": "통과",
+            "matched_title": "",
+            "matched_views": 0,
+            "reason": ""
+          },
+          "table": {
+            "headers": [
+              "이름",
+              "분류",
+              "이슈 내용",
+              "현재 상황"
+            ]
+          },
+          "channel": "정보주는하마"
+        },
+        {
+          "title": "\"이렇게\" 관련 화제 스타 TOP10",
+          "angle_type": "👤 이렇게",
+          "article_count": 3,
+          "source_article": "지예은♥바타, 웨딩사진 12장 직접 올렸다…웨딩드레스 '깜짝' 이렇게 닮았다고?",
+          "source_url": "https://m.entertain.naver.com/article/311/0002087537",
+          "source_name": "엔터 많이 본 뉴스",
+          "related_names": [
+            "이렇게"
+          ],
+          "template": "인맥",
+          "score": 6.0,
+          "dup_check": {
+            "is_duplicate": false,
+            "status": "재활용 가능",
+            "matched_title": "알고 보니 이렇게 닮았다고? 스타 부모-자녀 혈연 클라스 TOP10 #연예인 #연예계소식",
+            "matched_views": 930080,
+            "reason": "검증됨 930,080회 · 291일 경과"
+          },
+          "table": {
+            "headers": [
+              "이름",
+              "분류",
+              "이슈 내용",
+              "현재 상황"
+            ]
+          },
+          "channel": "정보주는하마"
+        },
+        {
+          "title": "\"폐지\" 관련 화제 스타 TOP10",
+          "angle_type": "👤 폐지",
+          "article_count": 3,
+          "source_article": "강금실 “국가보안법 폐지, 안보 지형상 현명한 선택 아냐”",
+          "source_url": "https://n.news.naver.com/article/028/0002835627?ntype=RANKING",
+          "source_name": "[폴백] 스포츠 랭킹",
+          "related_names": [
+            "폐지"
+          ],
+          "template": "인맥",
+          "score": 6.0,
+          "dup_check": {
+            "is_duplicate": false,
+            "status": "통과",
+            "matched_title": "",
+            "matched_views": 0,
+            "reason": ""
+          },
+          "table": {
+            "headers": [
+              "이름",
+              "분류",
+              "이슈 내용",
+              "현재 상황"
+            ]
+          },
+          "channel": "정보주는하마"
+        },
+        {
           "title": "\"청와대\" 관련 화제 스타 TOP10",
           "angle_type": "👤 청와대",
-          "article_count": 4,
-          "source_article": "이 대통령 부부, 청와대 관저 입주…문 전 대통령 퇴임 후 1,672일만",
-          "source_url": "https://n.news.naver.com/article/056/0012307701?ntype=RANKING",
+          "article_count": 3,
+          "source_article": "이 대통령 \"청와대 이사로 '직주일치'...온 힘 다해 일할 것\"",
+          "source_url": "https://n.news.naver.com/article/052/0002442815?ntype=RANKING",
           "source_name": "[폴백] 스포츠 랭킹",
           "related_names": [
             "청와대"
@@ -237,46 +711,21 @@
           "channel": "정보주는하마"
         },
         {
-          "title": "\"관저\" 관련 화제 스타 TOP10",
-          "angle_type": "👤 관저",
-          "article_count": 4,
-          "source_article": "이 대통령 부부, 청와대 관저 입주…문 전 대통령 퇴임 후 1,672일만",
-          "source_url": "https://n.news.naver.com/article/056/0012307701?ntype=RANKING",
-          "source_name": "[폴백] 스포츠 랭킹",
-          "related_names": [
-            "관저"
-          ],
-          "template": "인맥",
-          "score": 6.0,
-          "dup_check": {
-            "is_duplicate": false,
-            "status": "통과",
-            "matched_title": "",
-            "matched_views": 0,
-            "reason": ""
-          },
-          "table": {
-            "headers": [
-              "이름",
-              "분류",
-              "이슈 내용",
-              "현재 상황"
-            ]
-          },
-          "channel": "정보주는하마"
-        },
-        {
-          "title": "\"이호재\" 관련 화제 스타 TOP10",
-          "angle_type": "👤 이호재",
-          "article_count": 3,
-          "source_article": "故이호재 이어 '오라리오' 김훈도 별세했다…같은날 저문 연예계 두 별",
-          "source_url": "https://m.entertain.naver.com/article/312/0000787726",
+          "title": "\"그때 그 사람, 지금은?\" 근황 궁금한 스타 TOP10",
+          "angle_type": "복귀·근황",
+          "article_count": 2,
+          "source_article": "배정남 맞아?…알아보기 힘든 ‘살벌한’ 비주얼 근황",
+          "source_url": "https://m.entertain.naver.com/article/468/0001285659",
           "source_name": "엔터 많이 본 뉴스",
           "related_names": [
-            "이호재"
+            "배정남",
+            "맞아",
+            "알아보",
+            "힘든",
+            "살벌한"
           ],
-          "template": "인맥",
-          "score": 6.0,
+          "template": "장기 공백 복귀",
+          "score": 5.8,
           "dup_check": {
             "is_duplicate": false,
             "status": "통과",
@@ -287,38 +736,42 @@
           "table": {
             "headers": [
               "이름",
-              "분류",
-              "이슈 내용",
-              "현재 상황"
+              "공백 기간",
+              "공백 사유",
+              "복귀 작품"
             ]
           },
           "channel": "정보주는하마"
         },
         {
-          "title": "\"부부\" 관련 화제 스타 TOP10",
-          "angle_type": "👤 부부",
-          "article_count": 3,
-          "source_article": "이 대통령 부부, 청와대 관저 입주…문 전 대통령 퇴임 후 1,672일만",
-          "source_url": "https://n.news.naver.com/article/056/0012307701?ntype=RANKING",
-          "source_name": "[폴백] 스포츠 랭킹",
+          "title": "\"이 기록은 못 깬다\" 역대급 스포츠 기록 TOP10",
+          "angle_type": "스포츠",
+          "article_count": 2,
+          "source_article": "폐온천서 실종→24년 만에 '백골 시신'으로… 日 여고생들 사망 미스터리 ('서프라이즈')",
+          "source_url": "https://m.entertain.naver.com/article/213/0001410798",
+          "source_name": "엔터 많이 본 뉴스",
           "related_names": [
-            "부부"
+            "폐온천",
+            "실종",
+            "백골",
+            "시신",
+            "여고생"
           ],
-          "template": "인맥",
-          "score": 6.0,
+          "template": "스포츠 기록",
+          "score": 5.8,
           "dup_check": {
             "is_duplicate": false,
-            "status": "재활용 가능",
-            "matched_title": "양준혁 19살 연하 결혼 \"재산 노렸다?\" 나이 파괴 로맨스 스타 부부 모음 #연예인 #연예계소식",
-            "matched_views": 98666,
-            "reason": "검증됨 98,666회 · 272일 경과"
+            "status": "통과",
+            "matched_title": "",
+            "matched_views": 0,
+            "reason": ""
           },
           "table": {
             "headers": [
-              "이름",
-              "분류",
-              "이슈 내용",
-              "현재 상황"
+              "선수",
+              "소속팀",
+              "기록 내용",
+              "기록 가치"
             ]
           },
           "channel": "정보주는하마"
@@ -330,63 +783,47 @@
           6
         ],
         [
-          "관저",
+          "바타",
           4
         ],
         [
-          "너무",
+          "지예은",
+          4
+        ],
+        [
+          "연하",
           3
         ],
         [
-          "이어",
+          "생애",
           3
         ],
         [
-          "이호재",
+          "따뜻한",
           3
         ],
         [
-          "부부",
+          "가장",
           3
         ],
         [
-          "이하이",
-          2
+          "이렇게",
+          3
         ],
         [
-          "도끼",
-          2
+          "직접",
+          3
         ],
         [
-          "수영복",
-          2
+          "폐지",
+          3
         ],
         [
-          "데이트",
-          2
+          "청와대",
+          3
         ],
         [
-          "한숨",
-          2
-        ],
-        [
-          "남편",
-          2
-        ],
-        [
-          "영자",
-          2
-        ],
-        [
-          "비보",
-          2
-        ],
-        [
-          "전남편",
-          2
-        ],
-        [
-          "연예계",
+          "지켰다",
           2
         ],
         [
@@ -394,15 +831,31 @@
           2
         ],
         [
-          "지일주",
+          "비주얼",
           2
         ],
         [
-          "사망",
+          "프러포즈",
           2
         ],
         [
-          "별세",
+          "음문석",
+          2
+        ],
+        [
+          "공식",
+          2
+        ],
+        [
+          "화보",
+          2
+        ],
+        [
+          "웨딩",
+          2
+        ],
+        [
+          "앞두고",
           2
         ]
       ],
@@ -412,74 +865,82 @@
           6
         ],
         [
+          "바타",
+          4
+        ],
+        [
+          "지예은",
+          4
+        ],
+        [
+          "연하",
+          3
+        ],
+        [
+          "생애",
+          3
+        ],
+        [
+          "따뜻한",
+          3
+        ],
+        [
+          "가장",
+          3
+        ],
+        [
+          "직접",
+          3
+        ],
+        [
+          "이렇게",
+          3
+        ],
+        [
+          "폐지",
+          3
+        ],
+        [
           "청와대",
-          4
-        ],
-        [
-          "관저",
-          4
-        ],
-        [
-          "너무",
           3
         ],
         [
-          "이어",
-          3
-        ],
-        [
-          "이호재",
-          3
-        ],
-        [
-          "부부",
-          3
-        ],
-        [
-          "이하이",
+          "지켰다",
           2
         ],
         [
-          "도끼",
+          "맞아",
           2
         ],
         [
-          "수영복",
+          "비주얼",
           2
         ],
         [
-          "데이트",
-          2
-        ],
-        [
-          "하와이",
-          2
-        ],
-        [
-          "한숨",
-          2
-        ],
-        [
-          "남편",
-          2
-        ],
-        [
-          "이서진",
+          "프러포",
           2
         ]
       ],
       "angle_scores": [
         [
-          "자산·몸값",
-          4
+          "논란·사건",
+          6
         ],
         [
           "결혼·이혼",
-          8
+          7
+        ],
+        [
+          "복귀·근황",
+          2
         ],
         [
           "투병·건강",
-          4
+          3
+        ],
+        [
+          "스포츠",
+          2
         ],
         [
           "가족·혈연",
@@ -488,31 +949,158 @@
       ]
     },
     "초구딱": {
-      "article_count": 0,
-      "topics": [],
-      "keyword_freq": [],
-      "name_freq": [],
+      "article_count": 30,
+      "topics": [
+        {
+          "title": "\"안내\" 관련 화제 스타 TOP10",
+          "angle_type": "👤 안내",
+          "article_count": 3,
+          "source_article": "[필독] 뉴스저작물 인용 관련 유의사항 및 가이드 안내",
+          "source_url": "https://mlbpark.donga.com/mp/b.php?p=1&b=notice&id=202508070000001926",
+          "source_name": "MLB파크 불펜",
+          "related_names": [
+            "안내"
+          ],
+          "template": "인맥",
+          "score": 6.0,
+          "dup_check": {
+            "is_duplicate": false,
+            "status": "통과",
+            "matched_title": "",
+            "matched_views": 0,
+            "reason": ""
+          },
+          "table": {
+            "headers": [
+              "이름",
+              "분류",
+              "이슈 내용",
+              "현재 상황"
+            ]
+          },
+          "channel": "초구딱"
+        }
+      ],
+      "keyword_freq": [
+        [
+          "안내",
+          3
+        ],
+        [
+          "조치",
+          2
+        ],
+        [
+          "업데이트",
+          2
+        ],
+        [
+          "문무",
+          2
+        ],
+        [
+          "엔진",
+          2
+        ],
+        [
+          "처리",
+          1
+        ],
+        [
+          "시행",
+          1
+        ],
+        [
+          "말머리",
+          1
+        ],
+        [
+          "위반",
+          1
+        ],
+        [
+          "향후",
+          1
+        ],
+        [
+          "사항",
+          1
+        ],
+        [
+          "유의사항",
+          1
+        ],
+        [
+          "뉴스저작물",
+          1
+        ],
+        [
+          "필독",
+          1
+        ],
+        [
+          "가이드",
+          1
+        ],
+        [
+          "인용",
+          1
+        ],
+        [
+          "해외",
+          1
+        ],
+        [
+          "접속",
+          1
+        ],
+        [
+          "장애",
+          1
+        ],
+        [
+          "업로드",
+          1
+        ]
+      ],
+      "name_freq": [
+        [
+          "안내",
+          3
+        ],
+        [
+          "조치",
+          2
+        ],
+        [
+          "업데이",
+          2
+        ],
+        [
+          "문무",
+          2
+        ],
+        [
+          "엔진",
+          2
+        ]
+      ],
       "angle_scores": []
     }
   },
-  "topics": [],
-  "all_topics": [
+  "topics": [
     {
-      "title": "\"부자, 자산이 이 정도였다고?\" 연예인 숨은 자산 서열 TOP10",
-      "angle_type": "자산·몸값",
-      "article_count": 4,
-      "source_article": "“너무 처참하다” “차라리 한국서 떠나라” 궁지에 몰리더니…결국 회당 출연료 5억 원 쏜 ‘디즈니+’",
-      "source_url": "https://m.entertain.naver.com/article/112/0003815321",
-      "source_name": "엔터 많이 본 뉴스",
+      "title": "\"안내\" 관련 화제 스타 TOP10",
+      "angle_type": "👤 안내",
+      "article_count": 3,
+      "source_article": "[필독] 뉴스저작물 인용 관련 유의사항 및 가이드 안내",
+      "source_url": "https://mlbpark.donga.com/mp/b.php?p=1&b=notice&id=202508070000001926",
+      "source_name": "MLB파크 불펜",
       "related_names": [
-        "부자",
-        "너무",
-        "처참하",
-        "차라리",
-        "한국서"
+        "안내"
       ],
-      "template": "자산 서열",
-      "score": 7.1,
+      "template": "인맥",
+      "score": 6.0,
       "dup_check": {
         "is_duplicate": false,
         "status": "통과",
@@ -523,25 +1111,31 @@
       "table": {
         "headers": [
           "이름",
-          "주요 수입원",
-          "추정 자산",
-          "자산 특이점"
+          "분류",
+          "이슈 내용",
+          "현재 상황"
         ]
       },
-      "channel": "정보주는하마"
-    },
+      "channel": "초구딱"
+    }
+  ],
+  "all_topics": [
     {
-      "title": "\"너무 자산이 얼마?\" 너무급 자산가 스타 TOP10",
-      "angle_type": "👤 너무",
-      "article_count": 3,
-      "source_article": "“너무 처참하다” “차라리 한국서 떠나라” 궁지에 몰리더니…결국 회당 출연료 5억 원 쏜 ‘디즈니+’",
-      "source_url": "https://m.entertain.naver.com/article/112/0003815321",
+      "title": "\"올해 대체 무슨 일이\" 팬들 충격 받은 스타 TOP10",
+      "angle_type": "논란·사건",
+      "article_count": 6,
+      "source_article": "“한국이었으면 나락 갔다” 엠마 왓슨, 은퇴 후 공식 석상 등장에 비난 쇄도",
+      "source_url": "https://m.entertain.naver.com/article/468/0001285707",
       "source_name": "엔터 많이 본 뉴스",
       "related_names": [
-        "너무"
+        "한국이",
+        "었으면",
+        "나락",
+        "엠마",
+        "왓슨"
       ],
-      "template": "자산 서열",
-      "score": 7.1,
+      "template": "논란 집합",
+      "score": 7.3,
       "dup_check": {
         "is_duplicate": false,
         "status": "통과",
@@ -552,9 +1146,9 @@
       "table": {
         "headers": [
           "이름",
-          "주요 수입원",
-          "추정 자산",
-          "자산 특이점"
+          "소속·직업",
+          "논란 내용",
+          "현재 상황"
         ]
       },
       "channel": "정보주는하마"
@@ -595,16 +1189,16 @@
     {
       "title": "\"결혼 결혼 상대가 누구?\" 화제의 결혼 발표 스타 TOP10",
       "angle_type": "결혼·이혼",
-      "article_count": 8,
+      "article_count": 7,
       "source_article": "이정현, 12월 27일 결혼… 청첩장 속 선남선녀",
       "source_url": "https://m.entertain.naver.com/article/117/0004130891",
       "source_name": "엔터 많이 본 뉴스",
       "related_names": [
         "결혼",
-        "지일주",
-        "도끼",
+        "임신",
         "이정현",
-        "청첩장"
+        "청첩장",
+        "선남선"
       ],
       "template": "결혼 화제",
       "score": 6.8,
@@ -626,14 +1220,159 @@
       "channel": "정보주는하마"
     },
     {
-      "title": "\"이어 결혼설?\" 이어 연애사 총정리",
-      "angle_type": "👤 이어",
-      "article_count": 3,
-      "source_article": "故이호재 이어 '오라리오' 김훈도 별세했다…같은날 저문 연예계 두 별",
-      "source_url": "https://m.entertain.naver.com/article/312/0000787726",
+      "title": "\"바타 결혼설?\" 바타 연애사 총정리",
+      "angle_type": "👤 바타",
+      "article_count": 4,
+      "source_article": "지예은·바타, 결혼 앞두고 웨딩 화보 공개 \"생애 가장 따뜻한 12월\"",
+      "source_url": "https://m.entertain.naver.com/article/437/0000524190",
       "source_name": "엔터 많이 본 뉴스",
       "related_names": [
-        "이어"
+        "바타"
+      ],
+      "template": "결혼 화제",
+      "score": 6.3,
+      "dup_check": {
+        "is_duplicate": false,
+        "status": "통과",
+        "matched_title": "",
+        "matched_views": 0,
+        "reason": ""
+      },
+      "table": {
+        "headers": [
+          "이름",
+          "배우자",
+          "결혼 시점",
+          "화제 포인트"
+        ]
+      },
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "\"지예은 결혼설?\" 지예은 연애사 총정리",
+      "angle_type": "👤 지예은",
+      "article_count": 4,
+      "source_article": "지예은·바타, 결혼 앞두고 웨딩 화보 공개 \"생애 가장 따뜻한 12월\"",
+      "source_url": "https://m.entertain.naver.com/article/437/0000524190",
+      "source_name": "엔터 많이 본 뉴스",
+      "related_names": [
+        "지예은"
+      ],
+      "template": "결혼 화제",
+      "score": 6.3,
+      "dup_check": {
+        "is_duplicate": false,
+        "status": "통과",
+        "matched_title": "",
+        "matched_views": 0,
+        "reason": ""
+      },
+      "table": {
+        "headers": [
+          "이름",
+          "배우자",
+          "결혼 시점",
+          "화제 포인트"
+        ]
+      },
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "\"연하 결혼설?\" 연하 연애사 총정리",
+      "angle_type": "👤 연하",
+      "article_count": 3,
+      "source_article": "'결혼' 음문석 예비신부는 7살 연하 모델 김하얀..AAA서 공개 프러포즈",
+      "source_url": "https://m.entertain.naver.com/article/108/0003493046",
+      "source_name": "엔터 많이 본 뉴스",
+      "related_names": [
+        "연하"
+      ],
+      "template": "결혼 화제",
+      "score": 6.3,
+      "dup_check": {
+        "is_duplicate": false,
+        "status": "통과",
+        "matched_title": "",
+        "matched_views": 0,
+        "reason": ""
+      },
+      "table": {
+        "headers": [
+          "이름",
+          "배우자",
+          "결혼 시점",
+          "화제 포인트"
+        ]
+      },
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "\"생애 결혼설?\" 생애 연애사 총정리",
+      "angle_type": "👤 생애",
+      "article_count": 3,
+      "source_article": "지예은·바타, 결혼 앞두고 웨딩 화보 공개 \"생애 가장 따뜻한 12월\"",
+      "source_url": "https://m.entertain.naver.com/article/437/0000524190",
+      "source_name": "엔터 많이 본 뉴스",
+      "related_names": [
+        "생애"
+      ],
+      "template": "결혼 화제",
+      "score": 6.3,
+      "dup_check": {
+        "is_duplicate": false,
+        "status": "통과",
+        "matched_title": "",
+        "matched_views": 0,
+        "reason": ""
+      },
+      "table": {
+        "headers": [
+          "이름",
+          "배우자",
+          "결혼 시점",
+          "화제 포인트"
+        ]
+      },
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "\"따뜻한 결혼설?\" 따뜻한 연애사 총정리",
+      "angle_type": "👤 따뜻한",
+      "article_count": 3,
+      "source_article": "지예은·바타, 결혼 앞두고 웨딩 화보 공개 \"생애 가장 따뜻한 12월\"",
+      "source_url": "https://m.entertain.naver.com/article/437/0000524190",
+      "source_name": "엔터 많이 본 뉴스",
+      "related_names": [
+        "따뜻한"
+      ],
+      "template": "결혼 화제",
+      "score": 6.3,
+      "dup_check": {
+        "is_duplicate": false,
+        "status": "통과",
+        "matched_title": "",
+        "matched_views": 0,
+        "reason": ""
+      },
+      "table": {
+        "headers": [
+          "이름",
+          "배우자",
+          "결혼 시점",
+          "화제 포인트"
+        ]
+      },
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "\"가장 결혼설?\" 가장 연애사 총정리",
+      "angle_type": "👤 가장",
+      "article_count": 3,
+      "source_article": "지예은·바타, 결혼 앞두고 웨딩 화보 공개 \"생애 가장 따뜻한 12월\"",
+      "source_url": "https://m.entertain.naver.com/article/437/0000524190",
+      "source_name": "엔터 많이 본 뉴스",
+      "related_names": [
+        "가장"
       ],
       "template": "결혼 화제",
       "score": 6.3,
@@ -657,16 +1396,16 @@
     {
       "title": "\"죽을 고비 넘기고 돌아왔다\" 투병 이겨낸 스타 TOP10",
       "angle_type": "투병·건강",
-      "article_count": 4,
-      "source_article": "故이호재 이어 '오라리오' 김훈도 별세했다…같은날 저문 연예계 두 별",
-      "source_url": "https://m.entertain.naver.com/article/312/0000787726",
+      "article_count": 3,
+      "source_article": "폐온천서 실종→24년 만에 '백골 시신'으로… 日 여고생들 사망 미스터리 ('서프라이즈')",
+      "source_url": "https://m.entertain.naver.com/article/213/0001410798",
       "source_name": "엔터 많이 본 뉴스",
       "related_names": [
+        "미스터",
         "이호재",
-        "사망",
         "별세",
-        "전까지",
-        "무대"
+        "무대",
+        "폐온천"
       ],
       "template": "투병 극복",
       "score": 6.0,
@@ -688,11 +1427,98 @@
       "channel": "정보주는하마"
     },
     {
+      "title": "\"직접\" 관련 화제 스타 TOP10",
+      "angle_type": "👤 직접",
+      "article_count": 3,
+      "source_article": "지예은♥바타, 웨딩사진 12장 직접 올렸다…웨딩드레스 '깜짝' 이렇게 닮았다고?",
+      "source_url": "https://m.entertain.naver.com/article/311/0002087537",
+      "source_name": "엔터 많이 본 뉴스",
+      "related_names": [
+        "직접"
+      ],
+      "template": "인맥",
+      "score": 6.0,
+      "dup_check": {
+        "is_duplicate": false,
+        "status": "통과",
+        "matched_title": "",
+        "matched_views": 0,
+        "reason": ""
+      },
+      "table": {
+        "headers": [
+          "이름",
+          "분류",
+          "이슈 내용",
+          "현재 상황"
+        ]
+      },
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "\"이렇게\" 관련 화제 스타 TOP10",
+      "angle_type": "👤 이렇게",
+      "article_count": 3,
+      "source_article": "지예은♥바타, 웨딩사진 12장 직접 올렸다…웨딩드레스 '깜짝' 이렇게 닮았다고?",
+      "source_url": "https://m.entertain.naver.com/article/311/0002087537",
+      "source_name": "엔터 많이 본 뉴스",
+      "related_names": [
+        "이렇게"
+      ],
+      "template": "인맥",
+      "score": 6.0,
+      "dup_check": {
+        "is_duplicate": false,
+        "status": "재활용 가능",
+        "matched_title": "알고 보니 이렇게 닮았다고? 스타 부모-자녀 혈연 클라스 TOP10 #연예인 #연예계소식",
+        "matched_views": 930080,
+        "reason": "검증됨 930,080회 · 291일 경과"
+      },
+      "table": {
+        "headers": [
+          "이름",
+          "분류",
+          "이슈 내용",
+          "현재 상황"
+        ]
+      },
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "\"폐지\" 관련 화제 스타 TOP10",
+      "angle_type": "👤 폐지",
+      "article_count": 3,
+      "source_article": "강금실 “국가보안법 폐지, 안보 지형상 현명한 선택 아냐”",
+      "source_url": "https://n.news.naver.com/article/028/0002835627?ntype=RANKING",
+      "source_name": "[폴백] 스포츠 랭킹",
+      "related_names": [
+        "폐지"
+      ],
+      "template": "인맥",
+      "score": 6.0,
+      "dup_check": {
+        "is_duplicate": false,
+        "status": "통과",
+        "matched_title": "",
+        "matched_views": 0,
+        "reason": ""
+      },
+      "table": {
+        "headers": [
+          "이름",
+          "분류",
+          "이슈 내용",
+          "현재 상황"
+        ]
+      },
+      "channel": "정보주는하마"
+    },
+    {
       "title": "\"청와대\" 관련 화제 스타 TOP10",
       "angle_type": "👤 청와대",
-      "article_count": 4,
-      "source_article": "이 대통령 부부, 청와대 관저 입주…문 전 대통령 퇴임 후 1,672일만",
-      "source_url": "https://n.news.naver.com/article/056/0012307701?ntype=RANKING",
+      "article_count": 3,
+      "source_article": "이 대통령 \"청와대 이사로 '직주일치'...온 힘 다해 일할 것\"",
+      "source_url": "https://n.news.naver.com/article/052/0002442815?ntype=RANKING",
       "source_name": "[폴백] 스포츠 랭킹",
       "related_names": [
         "청와대"
@@ -717,43 +1543,80 @@
       "channel": "정보주는하마"
     },
     {
-      "title": "\"관저\" 관련 화제 스타 TOP10",
-      "angle_type": "👤 관저",
-      "article_count": 4,
-      "source_article": "이 대통령 부부, 청와대 관저 입주…문 전 대통령 퇴임 후 1,672일만",
-      "source_url": "https://n.news.naver.com/article/056/0012307701?ntype=RANKING",
-      "source_name": "[폴백] 스포츠 랭킹",
-      "related_names": [
-        "관저"
-      ],
-      "template": "인맥",
-      "score": 6.0,
-      "dup_check": {
-        "is_duplicate": false,
-        "status": "통과",
-        "matched_title": "",
-        "matched_views": 0,
-        "reason": ""
-      },
-      "table": {
-        "headers": [
-          "이름",
-          "분류",
-          "이슈 내용",
-          "현재 상황"
-        ]
-      },
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "\"이호재\" 관련 화제 스타 TOP10",
-      "angle_type": "👤 이호재",
-      "article_count": 3,
-      "source_article": "故이호재 이어 '오라리오' 김훈도 별세했다…같은날 저문 연예계 두 별",
-      "source_url": "https://m.entertain.naver.com/article/312/0000787726",
+      "title": "\"그때 그 사람, 지금은?\" 근황 궁금한 스타 TOP10",
+      "angle_type": "복귀·근황",
+      "article_count": 2,
+      "source_article": "배정남 맞아?…알아보기 힘든 ‘살벌한’ 비주얼 근황",
+      "source_url": "https://m.entertain.naver.com/article/468/0001285659",
       "source_name": "엔터 많이 본 뉴스",
       "related_names": [
-        "이호재"
+        "배정남",
+        "맞아",
+        "알아보",
+        "힘든",
+        "살벌한"
+      ],
+      "template": "장기 공백 복귀",
+      "score": 5.8,
+      "dup_check": {
+        "is_duplicate": false,
+        "status": "통과",
+        "matched_title": "",
+        "matched_views": 0,
+        "reason": ""
+      },
+      "table": {
+        "headers": [
+          "이름",
+          "공백 기간",
+          "공백 사유",
+          "복귀 작품"
+        ]
+      },
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "\"이 기록은 못 깬다\" 역대급 스포츠 기록 TOP10",
+      "angle_type": "스포츠",
+      "article_count": 2,
+      "source_article": "폐온천서 실종→24년 만에 '백골 시신'으로… 日 여고생들 사망 미스터리 ('서프라이즈')",
+      "source_url": "https://m.entertain.naver.com/article/213/0001410798",
+      "source_name": "엔터 많이 본 뉴스",
+      "related_names": [
+        "폐온천",
+        "실종",
+        "백골",
+        "시신",
+        "여고생"
+      ],
+      "template": "스포츠 기록",
+      "score": 5.8,
+      "dup_check": {
+        "is_duplicate": false,
+        "status": "통과",
+        "matched_title": "",
+        "matched_views": 0,
+        "reason": ""
+      },
+      "table": {
+        "headers": [
+          "선수",
+          "소속팀",
+          "기록 내용",
+          "기록 가치"
+        ]
+      },
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "\"안내\" 관련 화제 스타 TOP10",
+      "angle_type": "👤 안내",
+      "article_count": 3,
+      "source_article": "[필독] 뉴스저작물 인용 관련 유의사항 및 가이드 안내",
+      "source_url": "https://mlbpark.donga.com/mp/b.php?p=1&b=notice&id=202508070000001926",
+      "source_name": "MLB파크 불펜",
+      "related_names": [
+        "안내"
       ],
       "template": "인맥",
       "score": 6.0,
@@ -772,36 +1635,7 @@
           "현재 상황"
         ]
       },
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "\"부부\" 관련 화제 스타 TOP10",
-      "angle_type": "👤 부부",
-      "article_count": 3,
-      "source_article": "이 대통령 부부, 청와대 관저 입주…문 전 대통령 퇴임 후 1,672일만",
-      "source_url": "https://n.news.naver.com/article/056/0012307701?ntype=RANKING",
-      "source_name": "[폴백] 스포츠 랭킹",
-      "related_names": [
-        "부부"
-      ],
-      "template": "인맥",
-      "score": 6.0,
-      "dup_check": {
-        "is_duplicate": false,
-        "status": "재활용 가능",
-        "matched_title": "양준혁 19살 연하 결혼 \"재산 노렸다?\" 나이 파괴 로맨스 스타 부부 모음 #연예인 #연예계소식",
-        "matched_views": 98666,
-        "reason": "검증됨 98,666회 · 272일 경과"
-      },
-      "table": {
-        "headers": [
-          "이름",
-          "분류",
-          "이슈 내용",
-          "현재 상황"
-        ]
-      },
-      "channel": "정보주는하마"
+      "channel": "초구딱"
     }
   ],
   "keyword_freq": [
@@ -810,63 +1644,47 @@
       6
     ],
     [
-      "관저",
+      "바타",
       4
     ],
     [
-      "너무",
+      "지예은",
+      4
+    ],
+    [
+      "연하",
       3
     ],
     [
-      "이어",
+      "생애",
       3
     ],
     [
-      "이호재",
+      "따뜻한",
       3
     ],
     [
-      "부부",
+      "가장",
       3
     ],
     [
-      "이하이",
-      2
+      "이렇게",
+      3
     ],
     [
-      "도끼",
-      2
+      "직접",
+      3
     ],
     [
-      "수영복",
-      2
+      "폐지",
+      3
     ],
     [
-      "데이트",
-      2
+      "청와대",
+      3
     ],
     [
-      "한숨",
-      2
-    ],
-    [
-      "남편",
-      2
-    ],
-    [
-      "영자",
-      2
-    ],
-    [
-      "비보",
-      2
-    ],
-    [
-      "전남편",
-      2
-    ],
-    [
-      "연예계",
+      "지켰다",
       2
     ],
     [
@@ -874,15 +1692,31 @@
       2
     ],
     [
-      "지일주",
+      "비주얼",
       2
     ],
     [
-      "사망",
+      "프러포즈",
       2
     ],
     [
-      "별세",
+      "음문석",
+      2
+    ],
+    [
+      "공식",
+      2
+    ],
+    [
+      "화보",
+      2
+    ],
+    [
+      "웨딩",
+      2
+    ],
+    [
+      "앞두고",
       2
     ]
   ],
@@ -892,63 +1726,63 @@
       6
     ],
     [
+      "바타",
+      4
+    ],
+    [
+      "지예은",
+      4
+    ],
+    [
+      "연하",
+      3
+    ],
+    [
+      "생애",
+      3
+    ],
+    [
+      "따뜻한",
+      3
+    ],
+    [
+      "가장",
+      3
+    ],
+    [
+      "직접",
+      3
+    ],
+    [
+      "이렇게",
+      3
+    ],
+    [
+      "폐지",
+      3
+    ],
+    [
       "청와대",
-      4
-    ],
-    [
-      "관저",
-      4
-    ],
-    [
-      "너무",
       3
     ],
     [
-      "이어",
-      3
-    ],
-    [
-      "이호재",
-      3
-    ],
-    [
-      "부부",
-      3
-    ],
-    [
-      "이하이",
+      "지켰다",
       2
     ],
     [
-      "도끼",
+      "맞아",
       2
     ],
     [
-      "수영복",
+      "비주얼",
       2
     ],
     [
-      "데이트",
-      2
-    ],
-    [
-      "하와이",
-      2
-    ],
-    [
-      "한숨",
-      2
-    ],
-    [
-      "남편",
-      2
-    ],
-    [
-      "이서진",
+      "프러포",
       2
     ]
   ],
-  "total_topics_generated": 10,
-  "valid_topics": 10,
+  "total_topics_generated": 17,
+  "valid_topics": 17,
   "excluded_duplicates": 0
 }
