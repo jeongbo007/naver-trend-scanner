@@ -1,5 +1,5 @@
 {
-  "scan_time": "2026-12-06 17:30:48",
+  "scan_time": "2026-12-06 20:59:12",
   "scanner_version": "v4.0",
   "source_stats": {
     "엔터 많이 본 뉴스": 30,
@@ -9,9 +9,9 @@
     "[폴백] 스포츠 랭킹": 30,
     "DC 연예인 갤러리": 0,
     "DC 국내야구 갤러리": 0,
-    "MLB파크 불펜": 30
+    "MLB파크 불펜": 0
   },
-  "total_articles": 90,
+  "total_articles": 60,
   "articles": [
     {
       "title": "이서진과 떠난 한지민, ♥공개 연애 중이라고 선 제대로 지켰다…팬들은 \"아쉬워요\"",
@@ -284,57 +284,12 @@
       "channel": "정보주는하마"
     },
     {
-      "title": "무인 전동차 4호선서 방화 시도… 부산도시철도 또 ‘보안 구멍’",
-      "url": "https://n.news.naver.com/article/082/0001410582?ntype=RANKING",
-      "source": "[폴백] 스포츠 랭킹",
-      "category": "스포츠",
-      "views": 0,
-      "rank": 1,
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "산업 활황에도 안팔리는 아파트…‘조선 도시’ 거제 다시 ‘미분양 늪’",
-      "url": "https://n.news.naver.com/article/082/0001410549?ntype=RANKING",
-      "source": "[폴백] 스포츠 랭킹",
-      "category": "스포츠",
-      "views": 0,
-      "rank": 2,
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "입 연 김건학 \"흉기 꺼냈는데 피해자는 없고, 숨진 직원이 쳐다봐서…\"",
-      "url": "https://n.news.naver.com/article/082/0001410508?ntype=RANKING",
-      "source": "[폴백] 스포츠 랭킹",
-      "category": "스포츠",
-      "views": 0,
-      "rank": 3,
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "겨울비에 경남 12월 일강수량 극값 경신…7~8일에도 최대 60mm 더 온다",
-      "url": "https://n.news.naver.com/article/082/0001410510?ntype=RANKING",
-      "source": "[폴백] 스포츠 랭킹",
-      "category": "스포츠",
-      "views": 0,
-      "rank": 4,
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "삼성전자, 美 데이터센터 냉각업체 모덱서스와 인수 협상",
-      "url": "https://n.news.naver.com/article/082/0001410515?ntype=RANKING",
-      "source": "[폴백] 스포츠 랭킹",
-      "category": "스포츠",
-      "views": 0,
-      "rank": 5,
-      "channel": "정보주는하마"
-    },
-    {
       "title": "한준호, 이번엔 석사 논문 논란…“거짓말과 뻥튀기로 점철”·“낙인찍기 멈춰야”",
       "url": "https://n.news.naver.com/article/056/0012307735?ntype=RANKING",
       "source": "[폴백] 스포츠 랭킹",
       "category": "스포츠",
       "views": 0,
-      "rank": 6,
+      "rank": 1,
       "channel": "정보주는하마"
     },
     {
@@ -343,7 +298,7 @@
       "source": "[폴백] 스포츠 랭킹",
       "category": "스포츠",
       "views": 0,
-      "rank": 7,
+      "rank": 2,
       "channel": "정보주는하마"
     },
     {
@@ -352,7 +307,7 @@
       "source": "[폴백] 스포츠 랭킹",
       "category": "스포츠",
       "views": 0,
-      "rank": 8,
+      "rank": 3,
       "channel": "정보주는하마"
     },
     {
@@ -361,7 +316,7 @@
       "source": "[폴백] 스포츠 랭킹",
       "category": "스포츠",
       "views": 0,
-      "rank": 9,
+      "rank": 4,
       "channel": "정보주는하마"
     },
     {
@@ -370,12 +325,57 @@
       "source": "[폴백] 스포츠 랭킹",
       "category": "스포츠",
       "views": 0,
+      "rank": 5,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "워런 버핏 ‘스러플’ 관계였다…공식 석상엔 아내, 집에선 아내 친구",
+      "url": "https://n.news.naver.com/article/028/0002835603?ntype=RANKING",
+      "source": "[폴백] 스포츠 랭킹",
+      "category": "스포츠",
+      "views": 0,
+      "rank": 6,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "‘미스터 션샤인’ 원로배우 이호재 별세…전날까지 무대 투혼",
+      "url": "https://n.news.naver.com/article/028/0002835553?ntype=RANKING",
+      "source": "[폴백] 스포츠 랭킹",
+      "category": "스포츠",
+      "views": 0,
+      "rank": 7,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "한준호 학력 누락 논란, ‘흙수저 서사’ 과장 의혹으로 확산",
+      "url": "https://n.news.naver.com/article/028/0002835636?ntype=RANKING",
+      "source": "[폴백] 스포츠 랭킹",
+      "category": "스포츠",
+      "views": 0,
+      "rank": 8,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "호르무즈서 추락한 미 F-16…‘아군 오인 사격’에 피격 추정",
+      "url": "https://n.news.naver.com/article/028/0002835628?ntype=RANKING",
+      "source": "[폴백] 스포츠 랭킹",
+      "category": "스포츠",
+      "views": 0,
+      "rank": 9,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "강금실 “국가보안법 폐지, 안보 지형상 현명한 선택 아냐”",
+      "url": "https://n.news.naver.com/article/028/0002835627?ntype=RANKING",
+      "source": "[폴백] 스포츠 랭킹",
+      "category": "스포츠",
+      "views": 0,
       "rank": 10,
       "channel": "정보주는하마"
     },
     {
-      "title": "“다시 마스크 써야 하나”…‘강한 전염성’ 코로나 새 변이, 두 달 새 검출 비중 10배 육박",
-      "url": "https://n.news.naver.com/article/011/0004689878?ntype=RANKING",
+      "title": "100년 자동차 기업들 줄초상‥한국 제조업 덮친 SDV 충격",
+      "url": "https://n.news.naver.com/article/214/0001540292?ntype=RANKING",
       "source": "[폴백] 스포츠 랭킹",
       "category": "스포츠",
       "views": 0,
@@ -383,8 +383,8 @@
       "channel": "정보주는하마"
     },
     {
-      "title": "“세탁기에 넣었으면 당장 빼라”…섬유유연제 ‘이렇게’ 사용하면 안된다는데",
-      "url": "https://n.news.naver.com/article/011/0004689952?ntype=RANKING",
+      "title": "'거품 목욕탕' 하천에서 물고기 떼죽음‥오염원 찾았다",
+      "url": "https://n.news.naver.com/article/214/0001540308?ntype=RANKING",
       "source": "[폴백] 스포츠 랭킹",
       "category": "스포츠",
       "views": 0,
@@ -392,8 +392,8 @@
       "channel": "정보주는하마"
     },
     {
-      "title": "“윗집 아랫집 애 이름이 우리 애랑 같다”…80년대생 이름으로 눈 돌린 부모들",
-      "url": "https://n.news.naver.com/article/011/0004689942?ntype=RANKING",
+      "title": "쓰레기 수거하던 39살 노동자 참변‥청소차 사이에 끼여",
+      "url": "https://n.news.naver.com/article/214/0001540304?ntype=RANKING",
       "source": "[폴백] 스포츠 랭킹",
       "category": "스포츠",
       "views": 0,
@@ -401,8 +401,8 @@
       "channel": "정보주는하마"
     },
     {
-      "title": "“주 6일, 12시간 근무에 월급 200만 원인데...“각오하고 지원하라” 구인글 논란",
-      "url": "https://n.news.naver.com/article/011/0004689959?ntype=RANKING",
+      "title": "靑 만찬 하루 앞두고 '반기'든 정청래‥\"무능·무책임\"",
+      "url": "https://n.news.naver.com/article/214/0001540309?ntype=RANKING",
       "source": "[폴백] 스포츠 랭킹",
       "category": "스포츠",
       "views": 0,
@@ -410,8 +410,8 @@
       "channel": "정보주는하마"
     },
     {
-      "title": "술도 담배도 아닌데 “신분증 보여주세요”…16세 미만에 ‘이 음료’ 판매 막는다는 美",
-      "url": "https://n.news.naver.com/article/011/0004689775?ntype=RANKING",
+      "title": "李 부부 청와대 관저로‥'용산 대통령 시대' 막 내렸다",
+      "url": "https://n.news.naver.com/article/214/0001540305?ntype=RANKING",
       "source": "[폴백] 스포츠 랭킹",
       "category": "스포츠",
       "views": 0,
@@ -419,8 +419,8 @@
       "channel": "정보주는하마"
     },
     {
-      "title": "\"여보 나 뭐 해야 돼?\"…'제 2인생' 도전장 낸 60대들",
-      "url": "https://n.news.naver.com/article/055/0001408499?ntype=RANKING",
+      "title": "불륜녀 남편이 자기 남편 때리자 불륜녀 폭행한 40대女",
+      "url": "https://n.news.naver.com/article/277/0005852516?ntype=RANKING",
       "source": "[폴백] 스포츠 랭킹",
       "category": "스포츠",
       "views": 0,
@@ -428,8 +428,8 @@
       "channel": "정보주는하마"
     },
     {
-      "title": "동묘에 외국인도 '와글'…'구제 패딩' 10개씩 사간다?",
-      "url": "https://n.news.naver.com/article/055/0001408497?ntype=RANKING",
+      "title": "\"일본 여행 취소했어요\" 요새 부쩍 자주 보이더니…2주에 343만원 벌었다는 비결",
+      "url": "https://n.news.naver.com/article/277/0005852570?ntype=RANKING",
       "source": "[폴백] 스포츠 랭킹",
       "category": "스포츠",
       "views": 0,
@@ -437,8 +437,8 @@
       "channel": "정보주는하마"
     },
     {
-      "title": "\"아기 주먹처럼 큰 게 쾅쾅\"…12월 일강수량 '신기록'",
-      "url": "https://n.news.naver.com/article/055/0001408488?ntype=RANKING",
+      "title": "\"'무조건 믿어라' 선교 불편해\" 120만명 '우르르' 이탈…교회 언니·오빠 사라진다",
+      "url": "https://n.news.naver.com/article/277/0005852563?ntype=RANKING",
       "source": "[폴백] 스포츠 랭킹",
       "category": "스포츠",
       "views": 0,
@@ -446,8 +446,8 @@
       "channel": "정보주는하마"
     },
     {
-      "title": "여행서 다투다…귀국길 기내에서 머그잔으로 '퍽'",
-      "url": "https://n.news.naver.com/article/055/0001408458?ntype=RANKING",
+      "title": "\"다신 안간다더니 반전\" 대박…오픈런 난리더니 스타벅스 되살린 '이것'",
+      "url": "https://n.news.naver.com/article/277/0005852537?ntype=RANKING",
       "source": "[폴백] 스포츠 랭킹",
       "category": "스포츠",
       "views": 0,
@@ -455,8 +455,8 @@
       "channel": "정보주는하마"
     },
     {
-      "title": "\"무책임·무능·무기력 민주당\"…\"자기가 대표인가\"",
-      "url": "https://n.news.naver.com/article/055/0001408491?ntype=RANKING",
+      "title": "청문회서 포착된 젠슨 황의 '검은 손톱' 혹시 무좀?…'조갑흑색증' 뭐길래",
+      "url": "https://n.news.naver.com/article/277/0005852566?ntype=RANKING",
       "source": "[폴백] 스포츠 랭킹",
       "category": "스포츠",
       "views": 0,
@@ -509,8 +509,8 @@
       "channel": "정보주는하마"
     },
     {
-      "title": "장나라 “간 때문에 반년 병원 다녀”…술 안 마셔도 간 나빠지는 이유",
-      "url": "https://n.news.naver.com/article/020/0003767662?ntype=RANKING",
+      "title": "운동복만 입던 10대들 돌변…'옷가게' 줄 서자 돈 쌓이는 회사",
+      "url": "https://n.news.naver.com/article/008/0005451208?ntype=RANKING",
       "source": "[폴백] 스포츠 랭킹",
       "category": "스포츠",
       "views": 0,
@@ -518,8 +518,8 @@
       "channel": "정보주는하마"
     },
     {
-      "title": "“서학개미 밤새울 필요 없네”…美증시, 내일부터 23시간 열린다",
-      "url": "https://n.news.naver.com/article/020/0003767707?ntype=RANKING",
+      "title": "\"머리카락에 카메라, 수학 빼고 1등급\" 내신냥이 인증글에...학교 측 \"허위\"",
+      "url": "https://n.news.naver.com/article/008/0005451365?ntype=RANKING",
       "source": "[폴백] 스포츠 랭킹",
       "category": "스포츠",
       "views": 0,
@@ -527,8 +527,8 @@
       "channel": "정보주는하마"
     },
     {
-      "title": "퇴근길 10대들에 맞아 숨진 중국계 요리사…뉴욕시민 추모 행진",
-      "url": "https://n.news.naver.com/article/020/0003767663?ntype=RANKING",
+      "title": "\"하루 새 수용자 2명 숨졌다\"...서울동부구치소서 무슨 일",
+      "url": "https://n.news.naver.com/article/008/0005451359?ntype=RANKING",
       "source": "[폴백] 스포츠 랭킹",
       "category": "스포츠",
       "views": 0,
@@ -536,8 +536,8 @@
       "channel": "정보주는하마"
     },
     {
-      "title": "제주 덮친 ‘야구공 우박’…“차 유리창 깨져 갇혀” “반려견도 위험했다”",
-      "url": "https://n.news.naver.com/article/020/0003767700?ntype=RANKING",
+      "title": "李대통령 \"일할 시간 더 확보, 기쁘다\"...한남동→靑 관저 입주 소감",
+      "url": "https://n.news.naver.com/article/008/0005451348?ntype=RANKING",
       "source": "[폴백] 스포츠 랭킹",
       "category": "스포츠",
       "views": 0,
@@ -545,8 +545,8 @@
       "channel": "정보주는하마"
     },
     {
-      "title": "“귀청 찢어지는 줄” 굉음 후 정전-때아닌 겨울 낙뢰도…전국 물폭탄 피해",
-      "url": "https://n.news.naver.com/article/020/0003767720?ntype=RANKING",
+      "title": "강금실 국정원장 후보자 \"국가보안법 폐지, 현명한 선택 아냐\"",
+      "url": "https://n.news.naver.com/article/008/0005451361?ntype=RANKING",
       "source": "[폴백] 스포츠 랭킹",
       "category": "스포츠",
       "views": 0,
@@ -559,21 +559,17 @@
       "article_count": 60,
       "topics": [
         {
-          "title": "\"올해 대체 무슨 일이\" 팬들 충격 받은 스타 TOP10",
-          "angle_type": "논란·사건",
-          "article_count": 5,
-          "source_article": "“한국이었으면 나락 갔다” 엠마 왓슨, 은퇴 후 공식 석상 등장에 비난 쇄도",
-          "source_url": "https://m.entertain.naver.com/article/468/0001285707",
+          "title": "\"하루 자산이 얼마?\" 하루급 자산가 스타 TOP10",
+          "angle_type": "👤 하루",
+          "article_count": 3,
+          "source_article": "전재산 쏟았는데…조영남·서은혜, '1억 투자' 카페 발길 '뚝'→하루 만 해명",
+          "source_url": "https://m.entertain.naver.com/article/213/0001410802",
           "source_name": "엔터 많이 본 뉴스",
           "related_names": [
-            "한국이",
-            "었으면",
-            "나락",
-            "엠마",
-            "왓슨"
+            "하루"
           ],
-          "template": "논란 집합",
-          "score": 7.3,
+          "template": "자산 서열",
+          "score": 7.5,
           "dup_check": {
             "is_duplicate": false,
             "status": "통과",
@@ -584,42 +580,9 @@
           "table": {
             "headers": [
               "이름",
-              "소속·직업",
-              "논란 내용",
-              "현재 상황"
-            ]
-          },
-          "channel": "정보주는하마"
-        },
-        {
-          "title": "\"의사이랑 형제였다고?\" 놀라운 연예계 가족 TOP10",
-          "angle_type": "가족·혈연",
-          "article_count": 5,
-          "source_article": "‘의사♥’ 박은영, 아들 임신 발표 “내년 4월 출산” 쌍둥이 언니 결혼 이어 겹경사(냉부)",
-          "source_url": "https://m.entertain.naver.com/article/609/0001194971",
-          "source_name": "엔터 많이 본 뉴스",
-          "related_names": [
-            "의사",
-            "박은영",
-            "아들",
-            "임신",
-            "내년"
-          ],
-          "template": "동갑내기",
-          "score": 7.1,
-          "dup_check": {
-            "is_duplicate": false,
-            "status": "통과",
-            "matched_title": "",
-            "matched_views": 0,
-            "reason": ""
-          },
-          "table": {
-            "headers": [
-              "이름",
-              "나이",
-              "대표작",
-              "현재 활동"
+              "주요 수입원",
+              "추정 자산",
+              "자산 특이점"
             ]
           },
           "channel": "정보주는하마"
@@ -653,6 +616,72 @@
               "배우자",
               "결혼 시점",
               "화제 포인트"
+            ]
+          },
+          "channel": "정보주는하마"
+        },
+        {
+          "title": "\"한준호까지 이럴 줄은...\" 올해 팬들 분노 터진 스타 TOP10",
+          "angle_type": "논란·사건",
+          "article_count": 5,
+          "source_article": "“한국이었으면 나락 갔다” 엠마 왓슨, 은퇴 후 공식 석상 등장에 비난 쇄도",
+          "source_url": "https://m.entertain.naver.com/article/468/0001285707",
+          "source_name": "엔터 많이 본 뉴스",
+          "related_names": [
+            "한준호",
+            "한국이",
+            "었으면",
+            "나락",
+            "엠마"
+          ],
+          "template": "논란 집합",
+          "score": 6.8,
+          "dup_check": {
+            "is_duplicate": false,
+            "status": "통과",
+            "matched_title": "",
+            "matched_views": 0,
+            "reason": ""
+          },
+          "table": {
+            "headers": [
+              "이름",
+              "소속·직업",
+              "논란 내용",
+              "현재 상황"
+            ]
+          },
+          "channel": "정보주는하마"
+        },
+        {
+          "title": "\"의사이랑 형제였다고?\" 놀라운 연예계 가족 TOP10",
+          "angle_type": "가족·혈연",
+          "article_count": 4,
+          "source_article": "‘의사♥’ 박은영, 아들 임신 발표 “내년 4월 출산” 쌍둥이 언니 결혼 이어 겹경사(냉부)",
+          "source_url": "https://m.entertain.naver.com/article/609/0001194971",
+          "source_name": "엔터 많이 본 뉴스",
+          "related_names": [
+            "의사",
+            "박은영",
+            "아들",
+            "임신",
+            "내년"
+          ],
+          "template": "동갑내기",
+          "score": 6.6,
+          "dup_check": {
+            "is_duplicate": false,
+            "status": "통과",
+            "matched_title": "",
+            "matched_views": 0,
+            "reason": ""
+          },
+          "table": {
+            "headers": [
+              "이름",
+              "나이",
+              "대표작",
+              "현재 활동"
             ]
           },
           "channel": "정보주는하마"
@@ -803,43 +832,14 @@
           "channel": "정보주는하마"
         },
         {
-          "title": "\"가장 결혼설?\" 가장 연애사 총정리",
-          "angle_type": "👤 가장",
+          "title": "\"언니 결혼설?\" 언니 연애사 총정리",
+          "angle_type": "👤 언니",
           "article_count": 3,
-          "source_article": "지예은·바타, 결혼 앞두고 웨딩 화보 공개 \"생애 가장 따뜻한 12월\"",
-          "source_url": "https://m.entertain.naver.com/article/437/0000524190",
+          "source_article": "‘의사♥’ 박은영, 아들 임신 발표 “내년 4월 출산” 쌍둥이 언니 결혼 이어 겹경사(냉부)",
+          "source_url": "https://m.entertain.naver.com/article/609/0001194971",
           "source_name": "엔터 많이 본 뉴스",
           "related_names": [
-            "가장"
-          ],
-          "template": "결혼 화제",
-          "score": 6.3,
-          "dup_check": {
-            "is_duplicate": false,
-            "status": "통과",
-            "matched_title": "",
-            "matched_views": 0,
-            "reason": ""
-          },
-          "table": {
-            "headers": [
-              "이름",
-              "배우자",
-              "결혼 시점",
-              "화제 포인트"
-            ]
-          },
-          "channel": "정보주는하마"
-        },
-        {
-          "title": "\"따뜻한 결혼설?\" 따뜻한 연애사 총정리",
-          "angle_type": "👤 따뜻한",
-          "article_count": 3,
-          "source_article": "지예은·바타, 결혼 앞두고 웨딩 화보 공개 \"생애 가장 따뜻한 12월\"",
-          "source_url": "https://m.entertain.naver.com/article/437/0000524190",
-          "source_name": "엔터 많이 본 뉴스",
-          "related_names": [
-            "따뜻한"
+            "언니"
           ],
           "template": "결혼 화제",
           "score": 6.3,
@@ -890,6 +890,97 @@
           "channel": "정보주는하마"
         },
         {
+          "title": "\"따뜻한 결혼설?\" 따뜻한 연애사 총정리",
+          "angle_type": "👤 따뜻한",
+          "article_count": 3,
+          "source_article": "지예은·바타, 결혼 앞두고 웨딩 화보 공개 \"생애 가장 따뜻한 12월\"",
+          "source_url": "https://m.entertain.naver.com/article/437/0000524190",
+          "source_name": "엔터 많이 본 뉴스",
+          "related_names": [
+            "따뜻한"
+          ],
+          "template": "결혼 화제",
+          "score": 6.3,
+          "dup_check": {
+            "is_duplicate": false,
+            "status": "통과",
+            "matched_title": "",
+            "matched_views": 0,
+            "reason": ""
+          },
+          "table": {
+            "headers": [
+              "이름",
+              "배우자",
+              "결혼 시점",
+              "화제 포인트"
+            ]
+          },
+          "channel": "정보주는하마"
+        },
+        {
+          "title": "\"가장 결혼설?\" 가장 연애사 총정리",
+          "angle_type": "👤 가장",
+          "article_count": 3,
+          "source_article": "지예은·바타, 결혼 앞두고 웨딩 화보 공개 \"생애 가장 따뜻한 12월\"",
+          "source_url": "https://m.entertain.naver.com/article/437/0000524190",
+          "source_name": "엔터 많이 본 뉴스",
+          "related_names": [
+            "가장"
+          ],
+          "template": "결혼 화제",
+          "score": 6.3,
+          "dup_check": {
+            "is_duplicate": false,
+            "status": "통과",
+            "matched_title": "",
+            "matched_views": 0,
+            "reason": ""
+          },
+          "table": {
+            "headers": [
+              "이름",
+              "배우자",
+              "결혼 시점",
+              "화제 포인트"
+            ]
+          },
+          "channel": "정보주는하마"
+        },
+        {
+          "title": "\"죽을 고비 넘기고 돌아왔다\" 투병 이겨낸 스타 TOP10",
+          "angle_type": "투병·건강",
+          "article_count": 3,
+          "source_article": "폐온천서 실종→24년 만에 '백골 시신'으로… 日 여고생들 사망 미스터리 ('서프라이즈')",
+          "source_url": "https://m.entertain.naver.com/article/213/0001410798",
+          "source_name": "엔터 많이 본 뉴스",
+          "related_names": [
+            "미스터",
+            "이호재",
+            "별세",
+            "무대",
+            "폐온천"
+          ],
+          "template": "투병 극복",
+          "score": 6.0,
+          "dup_check": {
+            "is_duplicate": false,
+            "status": "통과",
+            "matched_title": "",
+            "matched_views": 0,
+            "reason": ""
+          },
+          "table": {
+            "headers": [
+              "이름",
+              "투병 질환",
+              "공백기",
+              "복귀 작품"
+            ]
+          },
+          "channel": "정보주는하마"
+        },
+        {
           "title": "\"직접\" 관련 화제 스타 TOP10",
           "angle_type": "👤 직접",
           "article_count": 3,
@@ -907,35 +998,6 @@
             "matched_title": "",
             "matched_views": 0,
             "reason": ""
-          },
-          "table": {
-            "headers": [
-              "이름",
-              "분류",
-              "이슈 내용",
-              "현재 상황"
-            ]
-          },
-          "channel": "정보주는하마"
-        },
-        {
-          "title": "\"이렇게\" 관련 화제 스타 TOP10",
-          "angle_type": "👤 이렇게",
-          "article_count": 3,
-          "source_article": "지예은♥바타, 웨딩사진 12장 직접 올렸다…웨딩드레스 '깜짝' 이렇게 닮았다고?",
-          "source_url": "https://m.entertain.naver.com/article/311/0002087537",
-          "source_name": "엔터 많이 본 뉴스",
-          "related_names": [
-            "이렇게"
-          ],
-          "template": "인맥",
-          "score": 6.0,
-          "dup_check": {
-            "is_duplicate": false,
-            "status": "재활용 가능",
-            "matched_title": "알고 보니 이렇게 닮았다고? 스타 부모-자녀 혈연 클라스 TOP10 #연예인 #연예계소식",
-            "matched_views": 930080,
-            "reason": "검증됨 930,080회 · 291일 경과"
           },
           "table": {
             "headers": [
@@ -979,72 +1041,6 @@
             ]
           },
           "channel": "정보주는하마"
-        },
-        {
-          "title": "\"이 기록은 못 깬다\" 역대급 스포츠 기록 TOP10",
-          "angle_type": "스포츠",
-          "article_count": 2,
-          "source_article": "폐온천서 실종→24년 만에 '백골 시신'으로… 日 여고생들 사망 미스터리 ('서프라이즈')",
-          "source_url": "https://m.entertain.naver.com/article/213/0001410798",
-          "source_name": "엔터 많이 본 뉴스",
-          "related_names": [
-            "폐온천",
-            "실종",
-            "백골",
-            "시신",
-            "여고생"
-          ],
-          "template": "스포츠 기록",
-          "score": 5.8,
-          "dup_check": {
-            "is_duplicate": false,
-            "status": "통과",
-            "matched_title": "",
-            "matched_views": 0,
-            "reason": ""
-          },
-          "table": {
-            "headers": [
-              "선수",
-              "소속팀",
-              "기록 내용",
-              "기록 가치"
-            ]
-          },
-          "channel": "정보주는하마"
-        },
-        {
-          "title": "\"죽을 고비 넘기고 돌아왔다\" 투병 이겨낸 스타 TOP10",
-          "angle_type": "투병·건강",
-          "article_count": 2,
-          "source_article": "폐온천서 실종→24년 만에 '백골 시신'으로… 日 여고생들 사망 미스터리 ('서프라이즈')",
-          "source_url": "https://m.entertain.naver.com/article/213/0001410798",
-          "source_name": "엔터 많이 본 뉴스",
-          "related_names": [
-            "폐온천",
-            "실종",
-            "백골",
-            "시신",
-            "여고생"
-          ],
-          "template": "투병 극복",
-          "score": 5.5,
-          "dup_check": {
-            "is_duplicate": false,
-            "status": "통과",
-            "matched_title": "",
-            "matched_views": 0,
-            "reason": ""
-          },
-          "table": {
-            "headers": [
-              "이름",
-              "투병 질환",
-              "공백기",
-              "복귀 작품"
-            ]
-          },
-          "channel": "정보주는하마"
         }
       ],
       "keyword_freq": [
@@ -1057,15 +1053,19 @@
           4
         ],
         [
-          "지예은",
-          4
-        ],
-        [
           "바타",
           4
         ],
         [
+          "지예은",
+          4
+        ],
+        [
           "박은영",
+          3
+        ],
+        [
+          "언니",
           3
         ],
         [
@@ -1077,7 +1077,7 @@
           3
         ],
         [
-          "이렇게",
+          "생애",
           3
         ],
         [
@@ -1085,11 +1085,11 @@
           3
         ],
         [
-          "생애",
+          "따뜻한",
           3
         ],
         [
-          "따뜻한",
+          "하루",
           3
         ],
         [
@@ -1097,11 +1097,7 @@
           2
         ],
         [
-          "의사",
-          2
-        ],
-        [
-          "언니",
+          "냉부",
           2
         ],
         [
@@ -1109,7 +1105,7 @@
           2
         ],
         [
-          "냉부",
+          "의사",
           2
         ],
         [
@@ -1117,7 +1113,7 @@
           2
         ],
         [
-          "맞아",
+          "이렇게",
           2
         ],
         [
@@ -1125,7 +1121,7 @@
           2
         ],
         [
-          "연하",
+          "프러포즈",
           2
         ]
       ],
@@ -1155,19 +1151,11 @@
           3
         ],
         [
+          "언니",
+          3
+        ],
+        [
           "직접",
-          3
-        ],
-        [
-          "이렇게",
-          3
-        ],
-        [
-          "가장",
-          3
-        ],
-        [
-          "따뜻한",
           3
         ],
         [
@@ -1175,19 +1163,27 @@
           3
         ],
         [
+          "따뜻한",
+          3
+        ],
+        [
+          "가장",
+          3
+        ],
+        [
+          "하루",
+          3
+        ],
+        [
           "지켰다",
           2
         ],
         [
+          "냉부",
+          2
+        ],
+        [
           "의사",
-          2
-        ],
-        [
-          "언니",
-          2
-        ],
-        [
-          "아들",
           2
         ]
       ],
@@ -1206,217 +1202,35 @@
         ],
         [
           "투병·건강",
-          2
-        ],
-        [
-          "스포츠",
-          2
+          3
         ],
         [
           "가족·혈연",
-          5
+          4
         ]
       ]
     },
     "초구딱": {
-      "article_count": 30,
-      "topics": [
-        {
-          "title": "\"토트넘, 역대급 기록?\" 스포츠 레전드 기록 TOP10",
-          "angle_type": "스포츠",
-          "article_count": 3,
-          "source_article": "[토트넘] 쿠두스 선제골.gif",
-          "source_url": "https://mlbpark.donga.com/mp/b.php?id=202612070120513003&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
-          "source_name": "MLB파크 불펜",
-          "related_names": [
-            "토트넘",
-            "선수명",
-            "바로가",
-            "업데이",
-            "쿠두스"
-          ],
-          "template": "스포츠 기록",
-          "score": 6.3,
-          "dup_check": {
-            "is_duplicate": false,
-            "status": "통과",
-            "matched_title": "",
-            "matched_views": 0,
-            "reason": ""
-          },
-          "table": {
-            "headers": [
-              "선수",
-              "소속팀",
-              "기록 내용",
-              "기록 가치"
-            ]
-          },
-          "channel": "초구딱"
-        },
-        {
-          "title": "\"안내\" 관련 화제 스타 TOP10",
-          "angle_type": "👤 안내",
-          "article_count": 3,
-          "source_article": "[필독] 뉴스저작물 인용 관련 유의사항 및 가이드 안내",
-          "source_url": "https://mlbpark.donga.com/mp/b.php?p=1&b=notice&id=202508070000001926",
-          "source_name": "MLB파크 불펜",
-          "related_names": [
-            "안내"
-          ],
-          "template": "인맥",
-          "score": 6.0,
-          "dup_check": {
-            "is_duplicate": false,
-            "status": "통과",
-            "matched_title": "",
-            "matched_views": 0,
-            "reason": ""
-          },
-          "table": {
-            "headers": [
-              "이름",
-              "분류",
-              "이슈 내용",
-              "현재 상황"
-            ]
-          },
-          "channel": "초구딱"
-        }
-      ],
-      "keyword_freq": [
-        [
-          "안내",
-          3
-        ],
-        [
-          "업데이트",
-          2
-        ],
-        [
-          "조치",
-          2
-        ],
-        [
-          "토트넘",
-          2
-        ],
-        [
-          "지금",
-          2
-        ],
-        [
-          "말머리",
-          1
-        ],
-        [
-          "위반",
-          1
-        ],
-        [
-          "사항",
-          1
-        ],
-        [
-          "처리",
-          1
-        ],
-        [
-          "향후",
-          1
-        ],
-        [
-          "시행",
-          1
-        ],
-        [
-          "가이드",
-          1
-        ],
-        [
-          "유의사항",
-          1
-        ],
-        [
-          "뉴스저작물",
-          1
-        ],
-        [
-          "필독",
-          1
-        ],
-        [
-          "인용",
-          1
-        ],
-        [
-          "장애",
-          1
-        ],
-        [
-          "해외",
-          1
-        ],
-        [
-          "접속",
-          1
-        ],
-        [
-          "불법촬영물등",
-          1
-        ]
-      ],
-      "name_freq": [
-        [
-          "토트넘",
-          4
-        ],
-        [
-          "안내",
-          3
-        ],
-        [
-          "업데이",
-          2
-        ],
-        [
-          "조치",
-          2
-        ],
-        [
-          "있다고",
-          2
-        ],
-        [
-          "지금",
-          2
-        ]
-      ],
-      "angle_scores": [
-        [
-          "스포츠",
-          3
-        ]
-      ]
+      "article_count": 0,
+      "topics": [],
+      "keyword_freq": [],
+      "name_freq": [],
+      "angle_scores": []
     }
   },
   "topics": [
     {
-      "title": "\"올해 대체 무슨 일이\" 팬들 충격 받은 스타 TOP10",
-      "angle_type": "논란·사건",
-      "article_count": 5,
-      "source_article": "“한국이었으면 나락 갔다” 엠마 왓슨, 은퇴 후 공식 석상 등장에 비난 쇄도",
-      "source_url": "https://m.entertain.naver.com/article/468/0001285707",
+      "title": "\"하루 자산이 얼마?\" 하루급 자산가 스타 TOP10",
+      "angle_type": "👤 하루",
+      "article_count": 3,
+      "source_article": "전재산 쏟았는데…조영남·서은혜, '1억 투자' 카페 발길 '뚝'→하루 만 해명",
+      "source_url": "https://m.entertain.naver.com/article/213/0001410802",
       "source_name": "엔터 많이 본 뉴스",
       "related_names": [
-        "한국이",
-        "었으면",
-        "나락",
-        "엠마",
-        "왓슨"
+        "하루"
       ],
-      "template": "논란 집합",
-      "score": 7.3,
+      "template": "자산 서열",
+      "score": 7.5,
       "dup_check": {
         "is_duplicate": false,
         "status": "통과",
@@ -1427,42 +1241,9 @@
       "table": {
         "headers": [
           "이름",
-          "소속·직업",
-          "논란 내용",
-          "현재 상황"
-        ]
-      },
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "\"의사이랑 형제였다고?\" 놀라운 연예계 가족 TOP10",
-      "angle_type": "가족·혈연",
-      "article_count": 5,
-      "source_article": "‘의사♥’ 박은영, 아들 임신 발표 “내년 4월 출산” 쌍둥이 언니 결혼 이어 겹경사(냉부)",
-      "source_url": "https://m.entertain.naver.com/article/609/0001194971",
-      "source_name": "엔터 많이 본 뉴스",
-      "related_names": [
-        "의사",
-        "박은영",
-        "아들",
-        "임신",
-        "내년"
-      ],
-      "template": "동갑내기",
-      "score": 7.1,
-      "dup_check": {
-        "is_duplicate": false,
-        "status": "통과",
-        "matched_title": "",
-        "matched_views": 0,
-        "reason": ""
-      },
-      "table": {
-        "headers": [
-          "이름",
-          "나이",
-          "대표작",
-          "현재 활동"
+          "주요 수입원",
+          "추정 자산",
+          "자산 특이점"
         ]
       },
       "channel": "정보주는하마"
@@ -1496,6 +1277,72 @@
           "배우자",
           "결혼 시점",
           "화제 포인트"
+        ]
+      },
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "\"한준호까지 이럴 줄은...\" 올해 팬들 분노 터진 스타 TOP10",
+      "angle_type": "논란·사건",
+      "article_count": 5,
+      "source_article": "“한국이었으면 나락 갔다” 엠마 왓슨, 은퇴 후 공식 석상 등장에 비난 쇄도",
+      "source_url": "https://m.entertain.naver.com/article/468/0001285707",
+      "source_name": "엔터 많이 본 뉴스",
+      "related_names": [
+        "한준호",
+        "한국이",
+        "었으면",
+        "나락",
+        "엠마"
+      ],
+      "template": "논란 집합",
+      "score": 6.8,
+      "dup_check": {
+        "is_duplicate": false,
+        "status": "통과",
+        "matched_title": "",
+        "matched_views": 0,
+        "reason": ""
+      },
+      "table": {
+        "headers": [
+          "이름",
+          "소속·직업",
+          "논란 내용",
+          "현재 상황"
+        ]
+      },
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "\"의사이랑 형제였다고?\" 놀라운 연예계 가족 TOP10",
+      "angle_type": "가족·혈연",
+      "article_count": 4,
+      "source_article": "‘의사♥’ 박은영, 아들 임신 발표 “내년 4월 출산” 쌍둥이 언니 결혼 이어 겹경사(냉부)",
+      "source_url": "https://m.entertain.naver.com/article/609/0001194971",
+      "source_name": "엔터 많이 본 뉴스",
+      "related_names": [
+        "의사",
+        "박은영",
+        "아들",
+        "임신",
+        "내년"
+      ],
+      "template": "동갑내기",
+      "score": 6.6,
+      "dup_check": {
+        "is_duplicate": false,
+        "status": "통과",
+        "matched_title": "",
+        "matched_views": 0,
+        "reason": ""
+      },
+      "table": {
+        "headers": [
+          "이름",
+          "나이",
+          "대표작",
+          "현재 활동"
         ]
       },
       "channel": "정보주는하마"
@@ -1646,43 +1493,14 @@
       "channel": "정보주는하마"
     },
     {
-      "title": "\"가장 결혼설?\" 가장 연애사 총정리",
-      "angle_type": "👤 가장",
+      "title": "\"언니 결혼설?\" 언니 연애사 총정리",
+      "angle_type": "👤 언니",
       "article_count": 3,
-      "source_article": "지예은·바타, 결혼 앞두고 웨딩 화보 공개 \"생애 가장 따뜻한 12월\"",
-      "source_url": "https://m.entertain.naver.com/article/437/0000524190",
+      "source_article": "‘의사♥’ 박은영, 아들 임신 발표 “내년 4월 출산” 쌍둥이 언니 결혼 이어 겹경사(냉부)",
+      "source_url": "https://m.entertain.naver.com/article/609/0001194971",
       "source_name": "엔터 많이 본 뉴스",
       "related_names": [
-        "가장"
-      ],
-      "template": "결혼 화제",
-      "score": 6.3,
-      "dup_check": {
-        "is_duplicate": false,
-        "status": "통과",
-        "matched_title": "",
-        "matched_views": 0,
-        "reason": ""
-      },
-      "table": {
-        "headers": [
-          "이름",
-          "배우자",
-          "결혼 시점",
-          "화제 포인트"
-        ]
-      },
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "\"따뜻한 결혼설?\" 따뜻한 연애사 총정리",
-      "angle_type": "👤 따뜻한",
-      "article_count": 3,
-      "source_article": "지예은·바타, 결혼 앞두고 웨딩 화보 공개 \"생애 가장 따뜻한 12월\"",
-      "source_url": "https://m.entertain.naver.com/article/437/0000524190",
-      "source_name": "엔터 많이 본 뉴스",
-      "related_names": [
-        "따뜻한"
+        "언니"
       ],
       "template": "결혼 화제",
       "score": 6.3,
@@ -1733,6 +1551,97 @@
       "channel": "정보주는하마"
     },
     {
+      "title": "\"따뜻한 결혼설?\" 따뜻한 연애사 총정리",
+      "angle_type": "👤 따뜻한",
+      "article_count": 3,
+      "source_article": "지예은·바타, 결혼 앞두고 웨딩 화보 공개 \"생애 가장 따뜻한 12월\"",
+      "source_url": "https://m.entertain.naver.com/article/437/0000524190",
+      "source_name": "엔터 많이 본 뉴스",
+      "related_names": [
+        "따뜻한"
+      ],
+      "template": "결혼 화제",
+      "score": 6.3,
+      "dup_check": {
+        "is_duplicate": false,
+        "status": "통과",
+        "matched_title": "",
+        "matched_views": 0,
+        "reason": ""
+      },
+      "table": {
+        "headers": [
+          "이름",
+          "배우자",
+          "결혼 시점",
+          "화제 포인트"
+        ]
+      },
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "\"가장 결혼설?\" 가장 연애사 총정리",
+      "angle_type": "👤 가장",
+      "article_count": 3,
+      "source_article": "지예은·바타, 결혼 앞두고 웨딩 화보 공개 \"생애 가장 따뜻한 12월\"",
+      "source_url": "https://m.entertain.naver.com/article/437/0000524190",
+      "source_name": "엔터 많이 본 뉴스",
+      "related_names": [
+        "가장"
+      ],
+      "template": "결혼 화제",
+      "score": 6.3,
+      "dup_check": {
+        "is_duplicate": false,
+        "status": "통과",
+        "matched_title": "",
+        "matched_views": 0,
+        "reason": ""
+      },
+      "table": {
+        "headers": [
+          "이름",
+          "배우자",
+          "결혼 시점",
+          "화제 포인트"
+        ]
+      },
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "\"죽을 고비 넘기고 돌아왔다\" 투병 이겨낸 스타 TOP10",
+      "angle_type": "투병·건강",
+      "article_count": 3,
+      "source_article": "폐온천서 실종→24년 만에 '백골 시신'으로… 日 여고생들 사망 미스터리 ('서프라이즈')",
+      "source_url": "https://m.entertain.naver.com/article/213/0001410798",
+      "source_name": "엔터 많이 본 뉴스",
+      "related_names": [
+        "미스터",
+        "이호재",
+        "별세",
+        "무대",
+        "폐온천"
+      ],
+      "template": "투병 극복",
+      "score": 6.0,
+      "dup_check": {
+        "is_duplicate": false,
+        "status": "통과",
+        "matched_title": "",
+        "matched_views": 0,
+        "reason": ""
+      },
+      "table": {
+        "headers": [
+          "이름",
+          "투병 질환",
+          "공백기",
+          "복귀 작품"
+        ]
+      },
+      "channel": "정보주는하마"
+    },
+    {
       "title": "\"직접\" 관련 화제 스타 TOP10",
       "angle_type": "👤 직접",
       "article_count": 3,
@@ -1750,35 +1659,6 @@
         "matched_title": "",
         "matched_views": 0,
         "reason": ""
-      },
-      "table": {
-        "headers": [
-          "이름",
-          "분류",
-          "이슈 내용",
-          "현재 상황"
-        ]
-      },
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "\"이렇게\" 관련 화제 스타 TOP10",
-      "angle_type": "👤 이렇게",
-      "article_count": 3,
-      "source_article": "지예은♥바타, 웨딩사진 12장 직접 올렸다…웨딩드레스 '깜짝' 이렇게 닮았다고?",
-      "source_url": "https://m.entertain.naver.com/article/311/0002087537",
-      "source_name": "엔터 많이 본 뉴스",
-      "related_names": [
-        "이렇게"
-      ],
-      "template": "인맥",
-      "score": 6.0,
-      "dup_check": {
-        "is_duplicate": false,
-        "status": "재활용 가능",
-        "matched_title": "알고 보니 이렇게 닮았다고? 스타 부모-자녀 혈연 클라스 TOP10 #연예인 #연예계소식",
-        "matched_views": 930080,
-        "reason": "검증됨 930,080회 · 291일 경과"
       },
       "table": {
         "headers": [
@@ -1818,72 +1698,6 @@
           "이름",
           "공백 기간",
           "공백 사유",
-          "복귀 작품"
-        ]
-      },
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "\"이 기록은 못 깬다\" 역대급 스포츠 기록 TOP10",
-      "angle_type": "스포츠",
-      "article_count": 2,
-      "source_article": "폐온천서 실종→24년 만에 '백골 시신'으로… 日 여고생들 사망 미스터리 ('서프라이즈')",
-      "source_url": "https://m.entertain.naver.com/article/213/0001410798",
-      "source_name": "엔터 많이 본 뉴스",
-      "related_names": [
-        "폐온천",
-        "실종",
-        "백골",
-        "시신",
-        "여고생"
-      ],
-      "template": "스포츠 기록",
-      "score": 5.8,
-      "dup_check": {
-        "is_duplicate": false,
-        "status": "통과",
-        "matched_title": "",
-        "matched_views": 0,
-        "reason": ""
-      },
-      "table": {
-        "headers": [
-          "선수",
-          "소속팀",
-          "기록 내용",
-          "기록 가치"
-        ]
-      },
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "\"죽을 고비 넘기고 돌아왔다\" 투병 이겨낸 스타 TOP10",
-      "angle_type": "투병·건강",
-      "article_count": 2,
-      "source_article": "폐온천서 실종→24년 만에 '백골 시신'으로… 日 여고생들 사망 미스터리 ('서프라이즈')",
-      "source_url": "https://m.entertain.naver.com/article/213/0001410798",
-      "source_name": "엔터 많이 본 뉴스",
-      "related_names": [
-        "폐온천",
-        "실종",
-        "백골",
-        "시신",
-        "여고생"
-      ],
-      "template": "투병 극복",
-      "score": 5.5,
-      "dup_check": {
-        "is_duplicate": false,
-        "status": "통과",
-        "matched_title": "",
-        "matched_views": 0,
-        "reason": ""
-      },
-      "table": {
-        "headers": [
-          "이름",
-          "투병 질환",
-          "공백기",
           "복귀 작품"
         ]
       },
@@ -1892,21 +1706,17 @@
   ],
   "all_topics": [
     {
-      "title": "\"올해 대체 무슨 일이\" 팬들 충격 받은 스타 TOP10",
-      "angle_type": "논란·사건",
-      "article_count": 5,
-      "source_article": "“한국이었으면 나락 갔다” 엠마 왓슨, 은퇴 후 공식 석상 등장에 비난 쇄도",
-      "source_url": "https://m.entertain.naver.com/article/468/0001285707",
+      "title": "\"하루 자산이 얼마?\" 하루급 자산가 스타 TOP10",
+      "angle_type": "👤 하루",
+      "article_count": 3,
+      "source_article": "전재산 쏟았는데…조영남·서은혜, '1억 투자' 카페 발길 '뚝'→하루 만 해명",
+      "source_url": "https://m.entertain.naver.com/article/213/0001410802",
       "source_name": "엔터 많이 본 뉴스",
       "related_names": [
-        "한국이",
-        "었으면",
-        "나락",
-        "엠마",
-        "왓슨"
+        "하루"
       ],
-      "template": "논란 집합",
-      "score": 7.3,
+      "template": "자산 서열",
+      "score": 7.5,
       "dup_check": {
         "is_duplicate": false,
         "status": "통과",
@@ -1917,42 +1727,9 @@
       "table": {
         "headers": [
           "이름",
-          "소속·직업",
-          "논란 내용",
-          "현재 상황"
-        ]
-      },
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "\"의사이랑 형제였다고?\" 놀라운 연예계 가족 TOP10",
-      "angle_type": "가족·혈연",
-      "article_count": 5,
-      "source_article": "‘의사♥’ 박은영, 아들 임신 발표 “내년 4월 출산” 쌍둥이 언니 결혼 이어 겹경사(냉부)",
-      "source_url": "https://m.entertain.naver.com/article/609/0001194971",
-      "source_name": "엔터 많이 본 뉴스",
-      "related_names": [
-        "의사",
-        "박은영",
-        "아들",
-        "임신",
-        "내년"
-      ],
-      "template": "동갑내기",
-      "score": 7.1,
-      "dup_check": {
-        "is_duplicate": false,
-        "status": "통과",
-        "matched_title": "",
-        "matched_views": 0,
-        "reason": ""
-      },
-      "table": {
-        "headers": [
-          "이름",
-          "나이",
-          "대표작",
-          "현재 활동"
+          "주요 수입원",
+          "추정 자산",
+          "자산 특이점"
         ]
       },
       "channel": "정보주는하마"
@@ -1986,6 +1763,72 @@
           "배우자",
           "결혼 시점",
           "화제 포인트"
+        ]
+      },
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "\"한준호까지 이럴 줄은...\" 올해 팬들 분노 터진 스타 TOP10",
+      "angle_type": "논란·사건",
+      "article_count": 5,
+      "source_article": "“한국이었으면 나락 갔다” 엠마 왓슨, 은퇴 후 공식 석상 등장에 비난 쇄도",
+      "source_url": "https://m.entertain.naver.com/article/468/0001285707",
+      "source_name": "엔터 많이 본 뉴스",
+      "related_names": [
+        "한준호",
+        "한국이",
+        "었으면",
+        "나락",
+        "엠마"
+      ],
+      "template": "논란 집합",
+      "score": 6.8,
+      "dup_check": {
+        "is_duplicate": false,
+        "status": "통과",
+        "matched_title": "",
+        "matched_views": 0,
+        "reason": ""
+      },
+      "table": {
+        "headers": [
+          "이름",
+          "소속·직업",
+          "논란 내용",
+          "현재 상황"
+        ]
+      },
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "\"의사이랑 형제였다고?\" 놀라운 연예계 가족 TOP10",
+      "angle_type": "가족·혈연",
+      "article_count": 4,
+      "source_article": "‘의사♥’ 박은영, 아들 임신 발표 “내년 4월 출산” 쌍둥이 언니 결혼 이어 겹경사(냉부)",
+      "source_url": "https://m.entertain.naver.com/article/609/0001194971",
+      "source_name": "엔터 많이 본 뉴스",
+      "related_names": [
+        "의사",
+        "박은영",
+        "아들",
+        "임신",
+        "내년"
+      ],
+      "template": "동갑내기",
+      "score": 6.6,
+      "dup_check": {
+        "is_duplicate": false,
+        "status": "통과",
+        "matched_title": "",
+        "matched_views": 0,
+        "reason": ""
+      },
+      "table": {
+        "headers": [
+          "이름",
+          "나이",
+          "대표작",
+          "현재 활동"
         ]
       },
       "channel": "정보주는하마"
@@ -2136,43 +1979,14 @@
       "channel": "정보주는하마"
     },
     {
-      "title": "\"가장 결혼설?\" 가장 연애사 총정리",
-      "angle_type": "👤 가장",
+      "title": "\"언니 결혼설?\" 언니 연애사 총정리",
+      "angle_type": "👤 언니",
       "article_count": 3,
-      "source_article": "지예은·바타, 결혼 앞두고 웨딩 화보 공개 \"생애 가장 따뜻한 12월\"",
-      "source_url": "https://m.entertain.naver.com/article/437/0000524190",
+      "source_article": "‘의사♥’ 박은영, 아들 임신 발표 “내년 4월 출산” 쌍둥이 언니 결혼 이어 겹경사(냉부)",
+      "source_url": "https://m.entertain.naver.com/article/609/0001194971",
       "source_name": "엔터 많이 본 뉴스",
       "related_names": [
-        "가장"
-      ],
-      "template": "결혼 화제",
-      "score": 6.3,
-      "dup_check": {
-        "is_duplicate": false,
-        "status": "통과",
-        "matched_title": "",
-        "matched_views": 0,
-        "reason": ""
-      },
-      "table": {
-        "headers": [
-          "이름",
-          "배우자",
-          "결혼 시점",
-          "화제 포인트"
-        ]
-      },
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "\"따뜻한 결혼설?\" 따뜻한 연애사 총정리",
-      "angle_type": "👤 따뜻한",
-      "article_count": 3,
-      "source_article": "지예은·바타, 결혼 앞두고 웨딩 화보 공개 \"생애 가장 따뜻한 12월\"",
-      "source_url": "https://m.entertain.naver.com/article/437/0000524190",
-      "source_name": "엔터 많이 본 뉴스",
-      "related_names": [
-        "따뜻한"
+        "언니"
       ],
       "template": "결혼 화제",
       "score": 6.3,
@@ -2223,6 +2037,97 @@
       "channel": "정보주는하마"
     },
     {
+      "title": "\"따뜻한 결혼설?\" 따뜻한 연애사 총정리",
+      "angle_type": "👤 따뜻한",
+      "article_count": 3,
+      "source_article": "지예은·바타, 결혼 앞두고 웨딩 화보 공개 \"생애 가장 따뜻한 12월\"",
+      "source_url": "https://m.entertain.naver.com/article/437/0000524190",
+      "source_name": "엔터 많이 본 뉴스",
+      "related_names": [
+        "따뜻한"
+      ],
+      "template": "결혼 화제",
+      "score": 6.3,
+      "dup_check": {
+        "is_duplicate": false,
+        "status": "통과",
+        "matched_title": "",
+        "matched_views": 0,
+        "reason": ""
+      },
+      "table": {
+        "headers": [
+          "이름",
+          "배우자",
+          "결혼 시점",
+          "화제 포인트"
+        ]
+      },
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "\"가장 결혼설?\" 가장 연애사 총정리",
+      "angle_type": "👤 가장",
+      "article_count": 3,
+      "source_article": "지예은·바타, 결혼 앞두고 웨딩 화보 공개 \"생애 가장 따뜻한 12월\"",
+      "source_url": "https://m.entertain.naver.com/article/437/0000524190",
+      "source_name": "엔터 많이 본 뉴스",
+      "related_names": [
+        "가장"
+      ],
+      "template": "결혼 화제",
+      "score": 6.3,
+      "dup_check": {
+        "is_duplicate": false,
+        "status": "통과",
+        "matched_title": "",
+        "matched_views": 0,
+        "reason": ""
+      },
+      "table": {
+        "headers": [
+          "이름",
+          "배우자",
+          "결혼 시점",
+          "화제 포인트"
+        ]
+      },
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "\"죽을 고비 넘기고 돌아왔다\" 투병 이겨낸 스타 TOP10",
+      "angle_type": "투병·건강",
+      "article_count": 3,
+      "source_article": "폐온천서 실종→24년 만에 '백골 시신'으로… 日 여고생들 사망 미스터리 ('서프라이즈')",
+      "source_url": "https://m.entertain.naver.com/article/213/0001410798",
+      "source_name": "엔터 많이 본 뉴스",
+      "related_names": [
+        "미스터",
+        "이호재",
+        "별세",
+        "무대",
+        "폐온천"
+      ],
+      "template": "투병 극복",
+      "score": 6.0,
+      "dup_check": {
+        "is_duplicate": false,
+        "status": "통과",
+        "matched_title": "",
+        "matched_views": 0,
+        "reason": ""
+      },
+      "table": {
+        "headers": [
+          "이름",
+          "투병 질환",
+          "공백기",
+          "복귀 작품"
+        ]
+      },
+      "channel": "정보주는하마"
+    },
+    {
       "title": "\"직접\" 관련 화제 스타 TOP10",
       "angle_type": "👤 직접",
       "article_count": 3,
@@ -2240,35 +2145,6 @@
         "matched_title": "",
         "matched_views": 0,
         "reason": ""
-      },
-      "table": {
-        "headers": [
-          "이름",
-          "분류",
-          "이슈 내용",
-          "현재 상황"
-        ]
-      },
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "\"이렇게\" 관련 화제 스타 TOP10",
-      "angle_type": "👤 이렇게",
-      "article_count": 3,
-      "source_article": "지예은♥바타, 웨딩사진 12장 직접 올렸다…웨딩드레스 '깜짝' 이렇게 닮았다고?",
-      "source_url": "https://m.entertain.naver.com/article/311/0002087537",
-      "source_name": "엔터 많이 본 뉴스",
-      "related_names": [
-        "이렇게"
-      ],
-      "template": "인맥",
-      "score": 6.0,
-      "dup_check": {
-        "is_duplicate": false,
-        "status": "재활용 가능",
-        "matched_title": "알고 보니 이렇게 닮았다고? 스타 부모-자녀 혈연 클라스 TOP10 #연예인 #연예계소식",
-        "matched_views": 930080,
-        "reason": "검증됨 930,080회 · 291일 경과"
       },
       "table": {
         "headers": [
@@ -2312,134 +2188,6 @@
         ]
       },
       "channel": "정보주는하마"
-    },
-    {
-      "title": "\"이 기록은 못 깬다\" 역대급 스포츠 기록 TOP10",
-      "angle_type": "스포츠",
-      "article_count": 2,
-      "source_article": "폐온천서 실종→24년 만에 '백골 시신'으로… 日 여고생들 사망 미스터리 ('서프라이즈')",
-      "source_url": "https://m.entertain.naver.com/article/213/0001410798",
-      "source_name": "엔터 많이 본 뉴스",
-      "related_names": [
-        "폐온천",
-        "실종",
-        "백골",
-        "시신",
-        "여고생"
-      ],
-      "template": "스포츠 기록",
-      "score": 5.8,
-      "dup_check": {
-        "is_duplicate": false,
-        "status": "통과",
-        "matched_title": "",
-        "matched_views": 0,
-        "reason": ""
-      },
-      "table": {
-        "headers": [
-          "선수",
-          "소속팀",
-          "기록 내용",
-          "기록 가치"
-        ]
-      },
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "\"죽을 고비 넘기고 돌아왔다\" 투병 이겨낸 스타 TOP10",
-      "angle_type": "투병·건강",
-      "article_count": 2,
-      "source_article": "폐온천서 실종→24년 만에 '백골 시신'으로… 日 여고생들 사망 미스터리 ('서프라이즈')",
-      "source_url": "https://m.entertain.naver.com/article/213/0001410798",
-      "source_name": "엔터 많이 본 뉴스",
-      "related_names": [
-        "폐온천",
-        "실종",
-        "백골",
-        "시신",
-        "여고생"
-      ],
-      "template": "투병 극복",
-      "score": 5.5,
-      "dup_check": {
-        "is_duplicate": false,
-        "status": "통과",
-        "matched_title": "",
-        "matched_views": 0,
-        "reason": ""
-      },
-      "table": {
-        "headers": [
-          "이름",
-          "투병 질환",
-          "공백기",
-          "복귀 작품"
-        ]
-      },
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "\"토트넘, 역대급 기록?\" 스포츠 레전드 기록 TOP10",
-      "angle_type": "스포츠",
-      "article_count": 3,
-      "source_article": "[토트넘] 쿠두스 선제골.gif",
-      "source_url": "https://mlbpark.donga.com/mp/b.php?id=202612070120513003&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
-      "source_name": "MLB파크 불펜",
-      "related_names": [
-        "토트넘",
-        "선수명",
-        "바로가",
-        "업데이",
-        "쿠두스"
-      ],
-      "template": "스포츠 기록",
-      "score": 6.3,
-      "dup_check": {
-        "is_duplicate": false,
-        "status": "통과",
-        "matched_title": "",
-        "matched_views": 0,
-        "reason": ""
-      },
-      "table": {
-        "headers": [
-          "선수",
-          "소속팀",
-          "기록 내용",
-          "기록 가치"
-        ]
-      },
-      "channel": "초구딱"
-    },
-    {
-      "title": "\"안내\" 관련 화제 스타 TOP10",
-      "angle_type": "👤 안내",
-      "article_count": 3,
-      "source_article": "[필독] 뉴스저작물 인용 관련 유의사항 및 가이드 안내",
-      "source_url": "https://mlbpark.donga.com/mp/b.php?p=1&b=notice&id=202508070000001926",
-      "source_name": "MLB파크 불펜",
-      "related_names": [
-        "안내"
-      ],
-      "template": "인맥",
-      "score": 6.0,
-      "dup_check": {
-        "is_duplicate": false,
-        "status": "통과",
-        "matched_title": "",
-        "matched_views": 0,
-        "reason": ""
-      },
-      "table": {
-        "headers": [
-          "이름",
-          "분류",
-          "이슈 내용",
-          "현재 상황"
-        ]
-      },
-      "channel": "초구딱"
     }
   ],
   "keyword_freq": [
@@ -2452,15 +2200,19 @@
       4
     ],
     [
-      "지예은",
-      4
-    ],
-    [
       "바타",
       4
     ],
     [
+      "지예은",
+      4
+    ],
+    [
       "박은영",
+      3
+    ],
+    [
+      "언니",
       3
     ],
     [
@@ -2472,7 +2224,7 @@
       3
     ],
     [
-      "이렇게",
+      "생애",
       3
     ],
     [
@@ -2480,11 +2232,11 @@
       3
     ],
     [
-      "생애",
+      "따뜻한",
       3
     ],
     [
-      "따뜻한",
+      "하루",
       3
     ],
     [
@@ -2492,11 +2244,7 @@
       2
     ],
     [
-      "의사",
-      2
-    ],
-    [
-      "언니",
+      "냉부",
       2
     ],
     [
@@ -2504,7 +2252,7 @@
       2
     ],
     [
-      "냉부",
+      "의사",
       2
     ],
     [
@@ -2512,7 +2260,7 @@
       2
     ],
     [
-      "맞아",
+      "이렇게",
       2
     ],
     [
@@ -2520,7 +2268,7 @@
       2
     ],
     [
-      "연하",
+      "프러포즈",
       2
     ]
   ],
@@ -2550,19 +2298,11 @@
       3
     ],
     [
+      "언니",
+      3
+    ],
+    [
       "직접",
-      3
-    ],
-    [
-      "이렇게",
-      3
-    ],
-    [
-      "가장",
-      3
-    ],
-    [
-      "따뜻한",
       3
     ],
     [
@@ -2570,23 +2310,31 @@
       3
     ],
     [
+      "따뜻한",
+      3
+    ],
+    [
+      "가장",
+      3
+    ],
+    [
+      "하루",
+      3
+    ],
+    [
       "지켰다",
+      2
+    ],
+    [
+      "냉부",
       2
     ],
     [
       "의사",
       2
-    ],
-    [
-      "언니",
-      2
-    ],
-    [
-      "아들",
-      2
     ]
   ],
-  "total_topics_generated": 18,
-  "valid_topics": 18,
+  "total_topics_generated": 16,
+  "valid_topics": 16,
   "excluded_duplicates": 0
 }
