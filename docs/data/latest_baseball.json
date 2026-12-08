@@ -1,5 +1,5 @@
 {
-  "scan_time": "2026-12-08 16:13:40",
+  "scan_time": "2026-12-08 20:58:38",
   "scanner_version": "v4.0",
   "source_stats": {
     "엔터 많이 본 뉴스": 30,
@@ -9,310 +9,63 @@
     "[폴백] 스포츠 랭킹": 30,
     "DC 연예인 갤러리": 0,
     "DC 국내야구 갤러리": 0,
-    "MLB파크 불펜": 30
+    "MLB파크 불펜": 0
   },
-  "total_articles": 90,
-  "articles": [
-    {
-      "title": "LG CNS 해킹 직후 생긴 수상한 파일 'Read me' 협박글",
-      "url": "https://n.news.naver.com/article/018/0006422342?ntype=RANKING",
-      "source": "[폴백] 스포츠 랭킹",
-      "category": "스포츠",
-      "views": 0,
-      "rank": 15,
-      "channel": "초구딱"
-    },
-    {
-      "title": "정치 말머리 위반 처리 및 향후 진행 예정 사항 (23.06.19 시행)",
-      "url": "https://mlbpark.donga.com/mp/b.php?p=1&b=notice&id=202306190000001281",
-      "source": "MLB파크 불펜",
-      "category": "야구",
-      "views": 0,
-      "rank": 1,
-      "channel": "초구딱"
-    },
-    {
-      "title": "[필독] 뉴스저작물 인용 관련 유의사항 및 가이드 안내",
-      "url": "https://mlbpark.donga.com/mp/b.php?p=1&b=notice&id=202508070000001926",
-      "source": "MLB파크 불펜",
-      "category": "야구",
-      "views": 0,
-      "rank": 2,
-      "channel": "초구딱"
-    },
-    {
-      "title": "🛠️[업데이트] 해외 접속 장애 조치 관련 안내_260814🛠️",
-      "url": "https://mlbpark.donga.com/mp/b.php?b=notice&id=202608130000002151",
-      "source": "MLB파크 불펜",
-      "category": "야구",
-      "views": 0,
-      "rank": 3,
-      "channel": "초구딱"
-    },
-    {
-      "title": "[공지] 이미지 업로드 시 불법촬영물등 비교·식별 조치 적용 안내",
-      "url": "https://mlbpark.donga.com/mp/b.php?b=notice&id=202609040000002163",
-      "source": "MLB파크 불펜",
-      "category": "야구",
-      "views": 0,
-      "rank": 4,
-      "channel": "초구딱"
-    },
-    {
-      "title": "⚾2027 KBO FA 선수명단 확인 바로가기 (12/8 업데이트)⚾",
-      "url": "https://mlbpark.donga.com/mp/b.php?p=1&b=notice&id=202611260000002205",
-      "source": "MLB파크 불펜",
-      "category": "야구",
-      "views": 0,
-      "rank": 5,
-      "channel": "초구딱"
-    },
-    {
-      "title": "00년생은 어떤 나이일까요?",
-      "url": "https://mlbpark.donga.com/mp/b.php?id=202612090120551043&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=naver.com",
-      "source": "MLB파크 불펜",
-      "category": "야구",
-      "views": 0,
-      "rank": 6,
-      "channel": "초구딱"
-    },
-    {
-      "title": "2001년 초 KBL 중계 중간광고 모음.youtube",
-      "url": "https://mlbpark.donga.com/mp/b.php?id=202612090120551040&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
-      "source": "MLB파크 불펜",
-      "category": "야구",
-      "views": 12,
-      "rank": 7,
-      "channel": "초구딱"
-    },
-    {
-      "title": "마재윤 본좌라인에 최연성 지분이 큰가요",
-      "url": "https://mlbpark.donga.com/mp/b.php?id=202612090120551037&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
-      "source": "MLB파크 불펜",
-      "category": "야구",
-      "views": 0,
-      "rank": 8,
-      "channel": "초구딱"
-    },
-    {
-      "title": "자기 나라에 아프리카 흑인이 많아지면 국가 경쟁력 상실이죠",
-      "url": "https://mlbpark.donga.com/mp/b.php?id=202612090120551022&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
-      "source": "MLB파크 불펜",
-      "category": "야구",
-      "views": 61,
-      "rank": 9,
-      "channel": "초구딱"
-    },
-    {
-      "title": "개고기 부위중 만년필 아시나요?",
-      "url": "https://mlbpark.donga.com/mp/b.php?id=202612090120551019&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
-      "source": "MLB파크 불펜",
-      "category": "야구",
-      "views": 86,
-      "rank": 10,
-      "channel": "초구딱"
-    },
-    {
-      "title": "불페너들 나이가 50대가 대부분이라 비혼에 민감함.",
-      "url": "https://mlbpark.donga.com/mp/b.php?id=202612090120551013&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
-      "source": "MLB파크 불펜",
-      "category": "야구",
-      "views": 46,
-      "rank": 11,
-      "channel": "초구딱"
-    },
-    {
-      "title": "젠슨황은 왜 바람을 피운갈까요",
-      "url": "https://mlbpark.donga.com/mp/b.php?id=202612090120551010&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
-      "source": "MLB파크 불펜",
-      "category": "야구",
-      "views": 162,
-      "rank": 12,
-      "channel": "초구딱"
-    },
-    {
-      "title": "중식당에 이거 하나있음 편하겠네요 ㄷㄷㄷ",
-      "url": "https://mlbpark.donga.com/mp/b.php?id=202612090120551007&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
-      "source": "MLB파크 불펜",
-      "category": "야구",
-      "views": 335,
-      "rank": 13,
-      "channel": "초구딱"
-    },
-    {
-      "title": "근무강도) 의사 vs 간호사",
-      "url": "https://mlbpark.donga.com/mp/b.php?id=202612090120551004&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
-      "source": "MLB파크 불펜",
-      "category": "야구",
-      "views": 62,
-      "rank": 14,
-      "channel": "초구딱"
-    },
-    {
-      "title": "밖에서 하루종일 일하지 않는 이상 대장급(?)패딩이 필요한가유",
-      "url": "https://mlbpark.donga.com/mp/b.php?id=202612090120550998&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
-      "source": "MLB파크 불펜",
-      "category": "야구",
-      "views": 81,
-      "rank": 15,
-      "channel": "초구딱"
-    },
-    {
-      "title": "f1 레고 이거 어떻게 출시될까요?",
-      "url": "https://mlbpark.donga.com/mp/b.php?id=202612090120550995&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
-      "source": "MLB파크 불펜",
-      "category": "야구",
-      "views": 147,
-      "rank": 16,
-      "channel": "초구딱"
-    },
-    {
-      "title": "김유정 일본 여행간게 논란...?",
-      "url": "https://mlbpark.donga.com/mp/b.php?id=202612090120550992&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
-      "source": "MLB파크 불펜",
-      "category": "야구",
-      "views": 519,
-      "rank": 17,
-      "channel": "초구딱"
-    },
-    {
-      "title": "1000일 넘기면 보통 장기연애인가요?",
-      "url": "https://mlbpark.donga.com/mp/b.php?id=202612090120550986&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
-      "source": "MLB파크 불펜",
-      "category": "야구",
-      "views": 116,
-      "rank": 18,
-      "channel": "초구딱"
-    },
-    {
-      "title": "보신탕이 맛있어서도 먹는 음식인가요?",
-      "url": "https://mlbpark.donga.com/mp/b.php?id=202612090120550980&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
-      "source": "MLB파크 불펜",
-      "category": "야구",
-      "views": 147,
-      "rank": 19,
-      "channel": "초구딱"
-    },
-    {
-      "title": "마재윤이 커리어상으로는 김택용보다 더 낫지않나요",
-      "url": "https://mlbpark.donga.com/mp/b.php?id=202612090120550974&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
-      "source": "MLB파크 불펜",
-      "category": "야구",
-      "views": 114,
-      "rank": 20,
-      "channel": "초구딱"
-    },
-    {
-      "title": "조진웅정도면 현시점 대한민국에서 민심 최악인가요?",
-      "url": "https://mlbpark.donga.com/mp/b.php?id=202612090120550968&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
-      "source": "MLB파크 불펜",
-      "category": "야구",
-      "views": 159,
-      "rank": 21,
-      "channel": "초구딱"
-    },
-    {
-      "title": "세이마이네임 김도희 만20세 생일",
-      "url": "https://mlbpark.donga.com/mp/b.php?id=202612090120550959&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
-      "source": "MLB파크 불펜",
-      "category": "야구",
-      "views": 82,
-      "rank": 22,
-      "channel": "초구딱"
-    },
-    {
-      "title": "아일릿 현재 위치",
-      "url": "https://mlbpark.donga.com/mp/b.php?id=202612090120550956&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
-      "source": "MLB파크 불펜",
-      "category": "야구",
-      "views": 350,
-      "rank": 23,
-      "channel": "초구딱"
-    },
-    {
-      "title": "인공지능이 지배하는 세상을 진심으로 바라는 사람들이 많네요...",
-      "url": "https://mlbpark.donga.com/mp/b.php?id=202612090120550947&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
-      "source": "MLB파크 불펜",
-      "category": "야구",
-      "views": 175,
-      "rank": 24,
-      "channel": "초구딱"
-    },
-    {
-      "title": "이삭토스트 이순채 분은 지점 하나 받아서 나오는게 최고죠",
-      "url": "https://mlbpark.donga.com/mp/b.php?id=202612090120550938&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
-      "source": "MLB파크 불펜",
-      "category": "야구",
-      "views": 158,
-      "rank": 25,
-      "channel": "초구딱"
-    },
-    {
-      "title": "일간 스테이씨 12/9 - 재이 생일",
-      "url": "https://mlbpark.donga.com/mp/b.php?id=202612090120550932&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
-      "source": "MLB파크 불펜",
-      "category": "야구",
-      "views": 53,
-      "rank": 26,
-      "channel": "초구딱"
-    },
-    {
-      "title": "남색 이미지가 박혀버린 역사적인 대왕",
-      "url": "https://mlbpark.donga.com/mp/b.php?id=202612090120550929&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
-      "source": "MLB파크 불펜",
-      "category": "야구",
-      "views": 417,
-      "rank": 27,
-      "channel": "초구딱"
-    },
-    {
-      "title": "반포 아크로리버파크 18억 폭락",
-      "url": "https://mlbpark.donga.com/mp/b.php?id=202612090120550920&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
-      "source": "MLB파크 불펜",
-      "category": "야구",
-      "views": 845,
-      "rank": 28,
-      "channel": "초구딱"
-    },
-    {
-      "title": "[급질]운동화 에어 들어간거 신으면 후회할까요?",
-      "url": "https://mlbpark.donga.com/mp/b.php?id=202612090120550914&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
-      "source": "MLB파크 불펜",
-      "category": "야구",
-      "views": 156,
-      "rank": 29,
-      "channel": "초구딱"
-    },
-    {
-      "title": "트리플에스 지연",
-      "url": "https://mlbpark.donga.com/mp/b.php?id=202612090120550908&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
-      "source": "MLB파크 불펜",
-      "category": "야구",
-      "views": 85,
-      "rank": 30,
-      "channel": "초구딱"
-    }
-  ],
+  "total_articles": 60,
+  "articles": [],
   "channels": {
     "정보주는하마": {
-      "article_count": 59,
+      "article_count": 60,
       "topics": [
         {
-          "title": "\"이 둘이 가족이라고?\" 놀라운 연예계 혈연 TOP10",
+          "title": "\"숨은 부자였다고?\" 연예인 자산 서열 TOP10",
+          "angle_type": "자산·몸값",
+          "article_count": 3,
+          "source_article": "“결국 터질 게 터졌다” 설마 했는데…‘역대 최대’ 매출이라던 NHN, 보안 인력은 ‘반전’",
+          "source_url": "https://n.news.naver.com/article/016/0002734261?ntype=RANKING",
+          "source_name": "[폴백] 스포츠 랭킹",
+          "related_names": [
+            "터질",
+            "터졌다",
+            "설마",
+            "했는데",
+            "매출이"
+          ],
+          "template": "자산 서열",
+          "score": 7.3,
+          "dup_check": {
+            "is_duplicate": false,
+            "status": "통과",
+            "matched_title": "",
+            "matched_views": 0,
+            "reason": ""
+          },
+          "table": {
+            "headers": [
+              "이름",
+              "주요 수입원",
+              "추정 자산",
+              "자산 특이점"
+            ]
+          },
+          "channel": "정보주는하마"
+        },
+        {
+          "title": "\"아들이이랑 형제였다고?\" 놀라운 연예계 가족 TOP10",
           "angle_type": "가족·혈연",
-          "article_count": 7,
+          "article_count": 9,
           "source_article": "쌈디, 42세 맞아? 시술 의심 받은 꿀 피부...\"우유 끊고 에스테틱 관리\"",
           "source_url": "https://m.entertain.naver.com/article/076/0004473380",
           "source_name": "엔터 많이 본 뉴스",
           "related_names": [
+            "아들이",
+            "살렸다",
             "쌈디",
             "맞아",
-            "시술",
-            "의심",
-            "받은"
+            "시술"
           ],
           "template": "동갑내기",
-          "score": 7.1,
+          "score": 6.8,
           "dup_check": {
             "is_duplicate": false,
             "status": "통과",
@@ -326,101 +79,6 @@
               "나이",
               "대표작",
               "현재 활동"
-            ]
-          },
-          "channel": "정보주는하마"
-        },
-        {
-          "title": "\"올해 대체 무슨 일이\" 팬들 충격 받은 스타 TOP10",
-          "angle_type": "논란·사건",
-          "article_count": 3,
-          "source_article": "이혜영, 전남편 이상민 향한 눈물의 고백…\"사과 한마디면 좋은 친구 될 수 있어\" ('남겨서')",
-          "source_url": "https://m.entertain.naver.com/article/312/0000787983",
-          "source_name": "엔터 많이 본 뉴스",
-          "related_names": [
-            "이혜영",
-            "전남편",
-            "이상민",
-            "향한",
-            "눈물의"
-          ],
-          "template": "논란 집합",
-          "score": 6.9,
-          "dup_check": {
-            "is_duplicate": false,
-            "status": "통과",
-            "matched_title": "",
-            "matched_views": 0,
-            "reason": ""
-          },
-          "table": {
-            "headers": [
-              "이름",
-              "소속·직업",
-              "논란 내용",
-              "현재 상황"
-            ]
-          },
-          "channel": "정보주는하마"
-        },
-        {
-          "title": "\"죽을 고비 넘기고 돌아왔다\" 투병 이겨낸 스타 TOP10",
-          "angle_type": "투병·건강",
-          "article_count": 3,
-          "source_article": "“왼쪽 다리 절반 못 써” 충격 근황 최준희, 고관절 괴사 수술 결정",
-          "source_url": "https://m.entertain.naver.com/article/468/0001286288",
-          "source_name": "엔터 많이 본 뉴스",
-          "related_names": [
-            "조창조",
-            "사망",
-            "원로",
-            "왼쪽",
-            "다리"
-          ],
-          "template": "투병 극복",
-          "score": 6.8,
-          "dup_check": {
-            "is_duplicate": false,
-            "status": "통과",
-            "matched_title": "",
-            "matched_views": 0,
-            "reason": ""
-          },
-          "table": {
-            "headers": [
-              "이름",
-              "투병 질환",
-              "공백기",
-              "복귀 작품"
-            ]
-          },
-          "channel": "정보주는하마"
-        },
-        {
-          "title": "\"사과 결혼설?\" 사과 연애사 총정리",
-          "angle_type": "👤 사과",
-          "article_count": 3,
-          "source_article": "이혜영, 전남편 이상민 향한 눈물의 고백…\"사과 한마디면 좋은 친구 될 수 있어\" ('남겨서')",
-          "source_url": "https://m.entertain.naver.com/article/312/0000787983",
-          "source_name": "엔터 많이 본 뉴스",
-          "related_names": [
-            "사과"
-          ],
-          "template": "결혼 화제",
-          "score": 6.7,
-          "dup_check": {
-            "is_duplicate": false,
-            "status": "통과",
-            "matched_title": "",
-            "matched_views": 0,
-            "reason": ""
-          },
-          "table": {
-            "headers": [
-              "이름",
-              "배우자",
-              "결혼 시점",
-              "화제 포인트"
             ]
           },
           "channel": "정보주는하마"
@@ -488,6 +146,39 @@
           "channel": "정보주는하마"
         },
         {
+          "title": "\"죽을 고비 넘기고 돌아왔다\" 투병 이겨낸 스타 TOP10",
+          "angle_type": "투병·건강",
+          "article_count": 2,
+          "source_article": "“왼쪽 다리 절반 못 써” 충격 근황 최준희, 고관절 괴사 수술 결정",
+          "source_url": "https://m.entertain.naver.com/article/468/0001286288",
+          "source_name": "엔터 많이 본 뉴스",
+          "related_names": [
+            "왼쪽",
+            "다리",
+            "절반",
+            "근황",
+            "최준희"
+          ],
+          "template": "투병 극복",
+          "score": 6.3,
+          "dup_check": {
+            "is_duplicate": false,
+            "status": "통과",
+            "matched_title": "",
+            "matched_views": 0,
+            "reason": ""
+          },
+          "table": {
+            "headers": [
+              "이름",
+              "투병 질환",
+              "공백기",
+              "복귀 작품"
+            ]
+          },
+          "channel": "정보주는하마"
+        },
+        {
           "title": "\"그때 그 사람, 지금은?\" 근황 궁금한 스타 TOP10",
           "angle_type": "복귀·근황",
           "article_count": 2,
@@ -521,56 +212,23 @@
           "channel": "정보주는하마"
         },
         {
-          "title": "\"숨은 부자였다고?\" 연예인 자산 서열 TOP10",
-          "angle_type": "자산·몸값",
-          "article_count": 2,
-          "source_article": "美서 날아온 10조짜리 청구서…텍사스 발전소 추가 송금 검토",
-          "source_url": "https://n.news.naver.com/article/020/0003768235?ntype=RANKING",
-          "source_name": "[폴백] 스포츠 랭킹",
-          "related_names": [
-            "날아온",
-            "조짜리",
-            "청구서",
-            "텍사스",
-            "발전소"
-          ],
-          "template": "자산 서열",
-          "score": 6.0,
-          "dup_check": {
-            "is_duplicate": false,
-            "status": "통과",
-            "matched_title": "",
-            "matched_views": 0,
-            "reason": ""
-          },
-          "table": {
-            "headers": [
-              "이름",
-              "주요 수입원",
-              "추정 자산",
-              "자산 특이점"
-            ]
-          },
-          "channel": "정보주는하마"
-        },
-        {
-          "title": "\"한준호\" 관련 화제 스타 TOP10",
-          "angle_type": "👤 한준호",
+          "title": "\"운동\" 관련 화제 스타 TOP10",
+          "angle_type": "👤 운동",
           "article_count": 4,
-          "source_article": "한준호 공식 사과 이후 또 '추가 의혹'...\"경시대회 이력도\"",
-          "source_url": "https://n.news.naver.com/article/052/0002443993?ntype=RANKING",
-          "source_name": "[폴백] 스포츠 랭킹",
+          "source_article": "'48세' 이지아, 확 달라진 얼굴에 성형설까지…\"중안부 짧게 해주는 운동\" 일축",
+          "source_url": "https://m.entertain.naver.com/article/213/0001411025",
+          "source_name": "엔터 많이 본 뉴스",
           "related_names": [
-            "한준호"
+            "운동"
           ],
           "template": "인맥",
           "score": 6.0,
           "dup_check": {
             "is_duplicate": false,
-            "status": "통과",
-            "matched_title": "",
-            "matched_views": 0,
-            "reason": ""
+            "status": "재활용 가능",
+            "matched_title": "피아노 치던 박보검이 수영 선수? 반전 과거 운동 선출 스타 TOP 10 #연예인 #연예계소식",
+            "matched_views": 113690,
+            "reason": "검증됨 113,690회 · 268일 경과"
           },
           "table": {
             "headers": [
@@ -612,23 +270,23 @@
           "channel": "정보주는하마"
         },
         {
-          "title": "\"운동\" 관련 화제 스타 TOP10",
-          "angle_type": "👤 운동",
+          "title": "\"년간\" 관련 화제 스타 TOP10",
+          "angle_type": "👤 년간",
           "article_count": 3,
-          "source_article": "'48세' 이지아, 확 달라진 얼굴에 성형설까지…\"중안부 짧게 해주는 운동\" 일축",
-          "source_url": "https://m.entertain.naver.com/article/213/0001411025",
+          "source_article": "김종민, '11세 연하♥'와 한 번에 자연임신 성공…\"1년간 술 끊고 운동→태몽 3개 꿨다\" ('미우새')",
+          "source_url": "https://m.entertain.naver.com/article/445/0000496940",
           "source_name": "엔터 많이 본 뉴스",
           "related_names": [
-            "운동"
+            "년간"
           ],
           "template": "인맥",
           "score": 6.0,
           "dup_check": {
             "is_duplicate": false,
-            "status": "재활용 가능",
-            "matched_title": "피아노 치던 박보검이 수영 선수? 반전 과거 운동 선출 스타 TOP 10 #연예인 #연예계소식",
-            "matched_views": 113690,
-            "reason": "검증됨 113,690회 · 268일 경과"
+            "status": "통과",
+            "matched_title": "",
+            "matched_views": 0,
+            "reason": ""
           },
           "table": {
             "headers": [
@@ -639,23 +297,118 @@
             ]
           },
           "channel": "정보주는하마"
+        },
+        {
+          "title": "\"강원\" 관련 화제 스타 TOP10",
+          "angle_type": "👤 강원",
+          "article_count": 3,
+          "source_article": "강원 산지 초겨울 이례적 폭설 예고…최대 70cm↑",
+          "source_url": "https://n.news.naver.com/article/056/0012309284?ntype=RANKING",
+          "source_name": "[폴백] 스포츠 랭킹",
+          "related_names": [
+            "강원"
+          ],
+          "template": "인맥",
+          "score": 6.0,
+          "dup_check": {
+            "is_duplicate": false,
+            "status": "통과",
+            "matched_title": "",
+            "matched_views": 0,
+            "reason": ""
+          },
+          "table": {
+            "headers": [
+              "이름",
+              "분류",
+              "이슈 내용",
+              "현재 상황"
+            ]
+          },
+          "channel": "정보주는하마"
+        },
+        {
+          "title": "\"산지\" 관련 화제 스타 TOP10",
+          "angle_type": "👤 산지",
+          "article_count": 3,
+          "source_article": "강원 산지 초겨울 이례적 폭설 예고…최대 70cm↑",
+          "source_url": "https://n.news.naver.com/article/056/0012309284?ntype=RANKING",
+          "source_name": "[폴백] 스포츠 랭킹",
+          "related_names": [
+            "산지"
+          ],
+          "template": "인맥",
+          "score": 6.0,
+          "dup_check": {
+            "is_duplicate": false,
+            "status": "통과",
+            "matched_title": "",
+            "matched_views": 0,
+            "reason": ""
+          },
+          "table": {
+            "headers": [
+              "이름",
+              "분류",
+              "이슈 내용",
+              "현재 상황"
+            ]
+          },
+          "channel": "정보주는하마"
+        },
+        {
+          "title": "\"이 기록은 못 깬다\" 역대급 스포츠 기록 TOP10",
+          "angle_type": "스포츠",
+          "article_count": 2,
+          "source_article": "간미연♥황바울 부부, 안타까운 소식…\"공황장애로 정신과 방문\" ('못간다')",
+          "source_url": "https://m.entertain.naver.com/article/312/0000787956",
+          "source_name": "엔터 많이 본 뉴스",
+          "related_names": [
+            "간미연",
+            "황바울",
+            "부부",
+            "안타까",
+            "소식"
+          ],
+          "template": "스포츠 기록",
+          "score": 5.8,
+          "dup_check": {
+            "is_duplicate": false,
+            "status": "통과",
+            "matched_title": "",
+            "matched_views": 0,
+            "reason": ""
+          },
+          "table": {
+            "headers": [
+              "선수",
+              "소속팀",
+              "기록 내용",
+              "기록 가치"
+            ]
+          },
+          "channel": "정보주는하마"
         }
       ],
       "keyword_freq": [
         [
-          "한준호",
-          4
-        ],
-        [
           "운동",
-          3
+          4
         ],
         [
           "사고",
           3
         ],
         [
-          "사과",
+          "년간",
+          3
+        ],
+        [
+          "강원",
+          3
+        ],
+        [
+          "산지",
           3
         ],
         [
@@ -663,11 +416,15 @@
           2
         ],
         [
+          "받은",
+          2
+        ],
+        [
           "출가",
           2
         ],
         [
-          "뜻밖",
+          "김유정",
           2
         ],
         [
@@ -679,10 +436,6 @@
           2
         ],
         [
-          "김유정",
-          2
-        ],
-        [
           "달라진",
           2
         ],
@@ -691,15 +444,11 @@
           2
         ],
         [
-          "중안부",
-          2
-        ],
-        [
           "짧게",
           2
         ],
         [
-          "뉴진스",
+          "중안부",
           2
         ],
         [
@@ -707,25 +456,25 @@
           2
         ],
         [
+          "뉴진스",
+          2
+        ],
+        [
           "쳤다",
           2
         ],
         [
-          "보만",
+          "머쓱",
           2
         ],
         [
           "스님",
           2
-        ],
-        [
-          "하는",
-          2
         ]
       ],
       "name_freq": [
         [
-          "한준호",
+          "운동",
           4
         ],
         [
@@ -733,15 +482,19 @@
           3
         ],
         [
-          "운동",
-          3
-        ],
-        [
           "사고",
           3
         ],
         [
-          "사과",
+          "년간",
+          3
+        ],
+        [
+          "강원",
+          3
+        ],
+        [
+          "산지",
           3
         ],
         [
@@ -749,11 +502,11 @@
           2
         ],
         [
-          "출가",
+          "받은",
           2
         ],
         [
-          "뜻밖",
+          "출가",
           2
         ],
         [
@@ -773,25 +526,17 @@
           2
         ],
         [
-          "중안부",
-          2
-        ],
-        [
           "짧게",
           2
         ],
         [
-          "뉴진스",
+          "중안부",
           2
         ]
       ],
       "angle_scores": [
         [
           "자산·몸값",
-          2
-        ],
-        [
-          "논란·사건",
           3
         ],
         [
@@ -804,272 +549,77 @@
         ],
         [
           "투병·건강",
-          3
+          2
+        ],
+        [
+          "스포츠",
+          2
         ],
         [
           "가족·혈연",
-          7
+          9
         ]
       ]
     },
     "초구딱": {
-      "article_count": 31,
-      "topics": [
-        {
-          "title": "\"까요\" 관련 화제 스타 TOP10",
-          "angle_type": "👤 까요",
-          "article_count": 4,
-          "source_article": "00년생은 어떤 나이일까요?",
-          "source_url": "https://mlbpark.donga.com/mp/b.php?id=202612090120551043&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=naver.com",
-          "source_name": "MLB파크 불펜",
-          "related_names": [
-            "까요"
-          ],
-          "template": "인맥",
-          "score": 6.0,
-          "dup_check": {
-            "is_duplicate": false,
-            "status": "통과",
-            "matched_title": "",
-            "matched_views": 0,
-            "reason": ""
-          },
-          "table": {
-            "headers": [
-              "이름",
-              "분류",
-              "이슈 내용",
-              "현재 상황"
-            ]
-          },
-          "channel": "초구딱"
-        },
-        {
-          "title": "\"안내\" 관련 화제 스타 TOP10",
-          "angle_type": "👤 안내",
-          "article_count": 3,
-          "source_article": "[필독] 뉴스저작물 인용 관련 유의사항 및 가이드 안내",
-          "source_url": "https://mlbpark.donga.com/mp/b.php?p=1&b=notice&id=202508070000001926",
-          "source_name": "MLB파크 불펜",
-          "related_names": [
-            "안내"
-          ],
-          "template": "인맥",
-          "score": 6.0,
-          "dup_check": {
-            "is_duplicate": false,
-            "status": "통과",
-            "matched_title": "",
-            "matched_views": 0,
-            "reason": ""
-          },
-          "table": {
-            "headers": [
-              "이름",
-              "분류",
-              "이슈 내용",
-              "현재 상황"
-            ]
-          },
-          "channel": "초구딱"
-        }
-      ],
-      "keyword_freq": [
-        [
-          "안내",
-          3
-        ],
-        [
-          "업데이트",
-          2
-        ],
-        [
-          "조치",
-          2
-        ],
-        [
-          "이거",
-          2
-        ],
-        [
-          "생일",
-          2
-        ],
-        [
-          "해킹",
-          1
-        ],
-        [
-          "수상한",
-          1
-        ],
-        [
-          "생긴",
-          1
-        ],
-        [
-          "직후",
-          1
-        ],
-        [
-          "파일",
-          1
-        ],
-        [
-          "협박글",
-          1
-        ],
-        [
-          "위반",
-          1
-        ],
-        [
-          "향후",
-          1
-        ],
-        [
-          "사항",
-          1
-        ],
-        [
-          "시행",
-          1
-        ],
-        [
-          "말머리",
-          1
-        ],
-        [
-          "처리",
-          1
-        ],
-        [
-          "인용",
-          1
-        ],
-        [
-          "가이드",
-          1
-        ],
-        [
-          "필독",
-          1
-        ]
-      ],
-      "name_freq": [
-        [
-          "까요",
-          4
-        ],
-        [
-          "안내",
-          3
-        ],
-        [
-          "업데이",
-          2
-        ],
-        [
-          "조치",
-          2
-        ],
-        [
-          "이미지",
-          2
-        ],
-        [
-          "마재윤",
-          2
-        ],
-        [
-          "이거",
-          2
-        ],
-        [
-          "생일",
-          2
-        ]
-      ],
+      "article_count": 0,
+      "topics": [],
+      "keyword_freq": [],
+      "name_freq": [],
       "angle_scores": []
     }
   },
-  "topics": [
-    {
-      "title": "\"까요\" 관련 화제 스타 TOP10",
-      "angle_type": "👤 까요",
-      "article_count": 4,
-      "source_article": "00년생은 어떤 나이일까요?",
-      "source_url": "https://mlbpark.donga.com/mp/b.php?id=202612090120551043&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=naver.com",
-      "source_name": "MLB파크 불펜",
-      "related_names": [
-        "까요"
-      ],
-      "template": "인맥",
-      "score": 6.0,
-      "dup_check": {
-        "is_duplicate": false,
-        "status": "통과",
-        "matched_title": "",
-        "matched_views": 0,
-        "reason": ""
-      },
-      "table": {
-        "headers": [
-          "이름",
-          "분류",
-          "이슈 내용",
-          "현재 상황"
-        ]
-      },
-      "channel": "초구딱"
-    },
-    {
-      "title": "\"안내\" 관련 화제 스타 TOP10",
-      "angle_type": "👤 안내",
-      "article_count": 3,
-      "source_article": "[필독] 뉴스저작물 인용 관련 유의사항 및 가이드 안내",
-      "source_url": "https://mlbpark.donga.com/mp/b.php?p=1&b=notice&id=202508070000001926",
-      "source_name": "MLB파크 불펜",
-      "related_names": [
-        "안내"
-      ],
-      "template": "인맥",
-      "score": 6.0,
-      "dup_check": {
-        "is_duplicate": false,
-        "status": "통과",
-        "matched_title": "",
-        "matched_views": 0,
-        "reason": ""
-      },
-      "table": {
-        "headers": [
-          "이름",
-          "분류",
-          "이슈 내용",
-          "현재 상황"
-        ]
-      },
-      "channel": "초구딱"
-    }
-  ],
+  "topics": [],
   "all_topics": [
     {
-      "title": "\"이 둘이 가족이라고?\" 놀라운 연예계 혈연 TOP10",
+      "title": "\"숨은 부자였다고?\" 연예인 자산 서열 TOP10",
+      "angle_type": "자산·몸값",
+      "article_count": 3,
+      "source_article": "“결국 터질 게 터졌다” 설마 했는데…‘역대 최대’ 매출이라던 NHN, 보안 인력은 ‘반전’",
+      "source_url": "https://n.news.naver.com/article/016/0002734261?ntype=RANKING",
+      "source_name": "[폴백] 스포츠 랭킹",
+      "related_names": [
+        "터질",
+        "터졌다",
+        "설마",
+        "했는데",
+        "매출이"
+      ],
+      "template": "자산 서열",
+      "score": 7.3,
+      "dup_check": {
+        "is_duplicate": false,
+        "status": "통과",
+        "matched_title": "",
+        "matched_views": 0,
+        "reason": ""
+      },
+      "table": {
+        "headers": [
+          "이름",
+          "주요 수입원",
+          "추정 자산",
+          "자산 특이점"
+        ]
+      },
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "\"아들이이랑 형제였다고?\" 놀라운 연예계 가족 TOP10",
       "angle_type": "가족·혈연",
-      "article_count": 7,
+      "article_count": 9,
       "source_article": "쌈디, 42세 맞아? 시술 의심 받은 꿀 피부...\"우유 끊고 에스테틱 관리\"",
       "source_url": "https://m.entertain.naver.com/article/076/0004473380",
       "source_name": "엔터 많이 본 뉴스",
       "related_names": [
+        "아들이",
+        "살렸다",
         "쌈디",
         "맞아",
-        "시술",
-        "의심",
-        "받은"
+        "시술"
       ],
       "template": "동갑내기",
-      "score": 7.1,
+      "score": 6.8,
       "dup_check": {
         "is_duplicate": false,
         "status": "통과",
@@ -1083,101 +633,6 @@
           "나이",
           "대표작",
           "현재 활동"
-        ]
-      },
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "\"올해 대체 무슨 일이\" 팬들 충격 받은 스타 TOP10",
-      "angle_type": "논란·사건",
-      "article_count": 3,
-      "source_article": "이혜영, 전남편 이상민 향한 눈물의 고백…\"사과 한마디면 좋은 친구 될 수 있어\" ('남겨서')",
-      "source_url": "https://m.entertain.naver.com/article/312/0000787983",
-      "source_name": "엔터 많이 본 뉴스",
-      "related_names": [
-        "이혜영",
-        "전남편",
-        "이상민",
-        "향한",
-        "눈물의"
-      ],
-      "template": "논란 집합",
-      "score": 6.9,
-      "dup_check": {
-        "is_duplicate": false,
-        "status": "통과",
-        "matched_title": "",
-        "matched_views": 0,
-        "reason": ""
-      },
-      "table": {
-        "headers": [
-          "이름",
-          "소속·직업",
-          "논란 내용",
-          "현재 상황"
-        ]
-      },
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "\"죽을 고비 넘기고 돌아왔다\" 투병 이겨낸 스타 TOP10",
-      "angle_type": "투병·건강",
-      "article_count": 3,
-      "source_article": "“왼쪽 다리 절반 못 써” 충격 근황 최준희, 고관절 괴사 수술 결정",
-      "source_url": "https://m.entertain.naver.com/article/468/0001286288",
-      "source_name": "엔터 많이 본 뉴스",
-      "related_names": [
-        "조창조",
-        "사망",
-        "원로",
-        "왼쪽",
-        "다리"
-      ],
-      "template": "투병 극복",
-      "score": 6.8,
-      "dup_check": {
-        "is_duplicate": false,
-        "status": "통과",
-        "matched_title": "",
-        "matched_views": 0,
-        "reason": ""
-      },
-      "table": {
-        "headers": [
-          "이름",
-          "투병 질환",
-          "공백기",
-          "복귀 작품"
-        ]
-      },
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "\"사과 결혼설?\" 사과 연애사 총정리",
-      "angle_type": "👤 사과",
-      "article_count": 3,
-      "source_article": "이혜영, 전남편 이상민 향한 눈물의 고백…\"사과 한마디면 좋은 친구 될 수 있어\" ('남겨서')",
-      "source_url": "https://m.entertain.naver.com/article/312/0000787983",
-      "source_name": "엔터 많이 본 뉴스",
-      "related_names": [
-        "사과"
-      ],
-      "template": "결혼 화제",
-      "score": 6.7,
-      "dup_check": {
-        "is_duplicate": false,
-        "status": "통과",
-        "matched_title": "",
-        "matched_views": 0,
-        "reason": ""
-      },
-      "table": {
-        "headers": [
-          "이름",
-          "배우자",
-          "결혼 시점",
-          "화제 포인트"
         ]
       },
       "channel": "정보주는하마"
@@ -1245,6 +700,39 @@
       "channel": "정보주는하마"
     },
     {
+      "title": "\"죽을 고비 넘기고 돌아왔다\" 투병 이겨낸 스타 TOP10",
+      "angle_type": "투병·건강",
+      "article_count": 2,
+      "source_article": "“왼쪽 다리 절반 못 써” 충격 근황 최준희, 고관절 괴사 수술 결정",
+      "source_url": "https://m.entertain.naver.com/article/468/0001286288",
+      "source_name": "엔터 많이 본 뉴스",
+      "related_names": [
+        "왼쪽",
+        "다리",
+        "절반",
+        "근황",
+        "최준희"
+      ],
+      "template": "투병 극복",
+      "score": 6.3,
+      "dup_check": {
+        "is_duplicate": false,
+        "status": "통과",
+        "matched_title": "",
+        "matched_views": 0,
+        "reason": ""
+      },
+      "table": {
+        "headers": [
+          "이름",
+          "투병 질환",
+          "공백기",
+          "복귀 작품"
+        ]
+      },
+      "channel": "정보주는하마"
+    },
+    {
       "title": "\"그때 그 사람, 지금은?\" 근황 궁금한 스타 TOP10",
       "angle_type": "복귀·근황",
       "article_count": 2,
@@ -1278,56 +766,23 @@
       "channel": "정보주는하마"
     },
     {
-      "title": "\"숨은 부자였다고?\" 연예인 자산 서열 TOP10",
-      "angle_type": "자산·몸값",
-      "article_count": 2,
-      "source_article": "美서 날아온 10조짜리 청구서…텍사스 발전소 추가 송금 검토",
-      "source_url": "https://n.news.naver.com/article/020/0003768235?ntype=RANKING",
-      "source_name": "[폴백] 스포츠 랭킹",
-      "related_names": [
-        "날아온",
-        "조짜리",
-        "청구서",
-        "텍사스",
-        "발전소"
-      ],
-      "template": "자산 서열",
-      "score": 6.0,
-      "dup_check": {
-        "is_duplicate": false,
-        "status": "통과",
-        "matched_title": "",
-        "matched_views": 0,
-        "reason": ""
-      },
-      "table": {
-        "headers": [
-          "이름",
-          "주요 수입원",
-          "추정 자산",
-          "자산 특이점"
-        ]
-      },
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "\"한준호\" 관련 화제 스타 TOP10",
-      "angle_type": "👤 한준호",
+      "title": "\"운동\" 관련 화제 스타 TOP10",
+      "angle_type": "👤 운동",
       "article_count": 4,
-      "source_article": "한준호 공식 사과 이후 또 '추가 의혹'...\"경시대회 이력도\"",
-      "source_url": "https://n.news.naver.com/article/052/0002443993?ntype=RANKING",
-      "source_name": "[폴백] 스포츠 랭킹",
+      "source_article": "'48세' 이지아, 확 달라진 얼굴에 성형설까지…\"중안부 짧게 해주는 운동\" 일축",
+      "source_url": "https://m.entertain.naver.com/article/213/0001411025",
+      "source_name": "엔터 많이 본 뉴스",
       "related_names": [
-        "한준호"
+        "운동"
       ],
       "template": "인맥",
       "score": 6.0,
       "dup_check": {
         "is_duplicate": false,
-        "status": "통과",
-        "matched_title": "",
-        "matched_views": 0,
-        "reason": ""
+        "status": "재활용 가능",
+        "matched_title": "피아노 치던 박보검이 수영 선수? 반전 과거 운동 선출 스타 TOP 10 #연예인 #연예계소식",
+        "matched_views": 113690,
+        "reason": "검증됨 113,690회 · 268일 경과"
       },
       "table": {
         "headers": [
@@ -1369,23 +824,23 @@
       "channel": "정보주는하마"
     },
     {
-      "title": "\"운동\" 관련 화제 스타 TOP10",
-      "angle_type": "👤 운동",
+      "title": "\"년간\" 관련 화제 스타 TOP10",
+      "angle_type": "👤 년간",
       "article_count": 3,
-      "source_article": "'48세' 이지아, 확 달라진 얼굴에 성형설까지…\"중안부 짧게 해주는 운동\" 일축",
-      "source_url": "https://m.entertain.naver.com/article/213/0001411025",
+      "source_article": "김종민, '11세 연하♥'와 한 번에 자연임신 성공…\"1년간 술 끊고 운동→태몽 3개 꿨다\" ('미우새')",
+      "source_url": "https://m.entertain.naver.com/article/445/0000496940",
       "source_name": "엔터 많이 본 뉴스",
       "related_names": [
-        "운동"
+        "년간"
       ],
       "template": "인맥",
       "score": 6.0,
       "dup_check": {
         "is_duplicate": false,
-        "status": "재활용 가능",
-        "matched_title": "피아노 치던 박보검이 수영 선수? 반전 과거 운동 선출 스타 TOP 10 #연예인 #연예계소식",
-        "matched_views": 113690,
-        "reason": "검증됨 113,690회 · 268일 경과"
+        "status": "통과",
+        "matched_title": "",
+        "matched_views": 0,
+        "reason": ""
       },
       "table": {
         "headers": [
@@ -1398,14 +853,14 @@
       "channel": "정보주는하마"
     },
     {
-      "title": "\"까요\" 관련 화제 스타 TOP10",
-      "angle_type": "👤 까요",
-      "article_count": 4,
-      "source_article": "00년생은 어떤 나이일까요?",
-      "source_url": "https://mlbpark.donga.com/mp/b.php?id=202612090120551043&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=naver.com",
-      "source_name": "MLB파크 불펜",
+      "title": "\"강원\" 관련 화제 스타 TOP10",
+      "angle_type": "👤 강원",
+      "article_count": 3,
+      "source_article": "강원 산지 초겨울 이례적 폭설 예고…최대 70cm↑",
+      "source_url": "https://n.news.naver.com/article/056/0012309284?ntype=RANKING",
+      "source_name": "[폴백] 스포츠 랭킹",
       "related_names": [
-        "까요"
+        "강원"
       ],
       "template": "인맥",
       "score": 6.0,
@@ -1424,17 +879,17 @@
           "현재 상황"
         ]
       },
-      "channel": "초구딱"
+      "channel": "정보주는하마"
     },
     {
-      "title": "\"안내\" 관련 화제 스타 TOP10",
-      "angle_type": "👤 안내",
+      "title": "\"산지\" 관련 화제 스타 TOP10",
+      "angle_type": "👤 산지",
       "article_count": 3,
-      "source_article": "[필독] 뉴스저작물 인용 관련 유의사항 및 가이드 안내",
-      "source_url": "https://mlbpark.donga.com/mp/b.php?p=1&b=notice&id=202508070000001926",
-      "source_name": "MLB파크 불펜",
+      "source_article": "강원 산지 초겨울 이례적 폭설 예고…최대 70cm↑",
+      "source_url": "https://n.news.naver.com/article/056/0012309284?ntype=RANKING",
+      "source_name": "[폴백] 스포츠 랭킹",
       "related_names": [
-        "안내"
+        "산지"
       ],
       "template": "인맥",
       "score": 6.0,
@@ -1453,24 +908,61 @@
           "현재 상황"
         ]
       },
-      "channel": "초구딱"
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "\"이 기록은 못 깬다\" 역대급 스포츠 기록 TOP10",
+      "angle_type": "스포츠",
+      "article_count": 2,
+      "source_article": "간미연♥황바울 부부, 안타까운 소식…\"공황장애로 정신과 방문\" ('못간다')",
+      "source_url": "https://m.entertain.naver.com/article/312/0000787956",
+      "source_name": "엔터 많이 본 뉴스",
+      "related_names": [
+        "간미연",
+        "황바울",
+        "부부",
+        "안타까",
+        "소식"
+      ],
+      "template": "스포츠 기록",
+      "score": 5.8,
+      "dup_check": {
+        "is_duplicate": false,
+        "status": "통과",
+        "matched_title": "",
+        "matched_views": 0,
+        "reason": ""
+      },
+      "table": {
+        "headers": [
+          "선수",
+          "소속팀",
+          "기록 내용",
+          "기록 가치"
+        ]
+      },
+      "channel": "정보주는하마"
     }
   ],
   "keyword_freq": [
     [
-      "한준호",
-      4
-    ],
-    [
       "운동",
-      3
+      4
     ],
     [
       "사고",
       3
     ],
     [
-      "사과",
+      "년간",
+      3
+    ],
+    [
+      "강원",
+      3
+    ],
+    [
+      "산지",
       3
     ],
     [
@@ -1478,11 +970,15 @@
       2
     ],
     [
+      "받은",
+      2
+    ],
+    [
       "출가",
       2
     ],
     [
-      "뜻밖",
+      "김유정",
       2
     ],
     [
@@ -1494,10 +990,6 @@
       2
     ],
     [
-      "김유정",
-      2
-    ],
-    [
       "달라진",
       2
     ],
@@ -1506,15 +998,11 @@
       2
     ],
     [
-      "중안부",
-      2
-    ],
-    [
       "짧게",
       2
     ],
     [
-      "뉴진스",
+      "중안부",
       2
     ],
     [
@@ -1522,25 +1010,25 @@
       2
     ],
     [
+      "뉴진스",
+      2
+    ],
+    [
       "쳤다",
       2
     ],
     [
-      "보만",
+      "머쓱",
       2
     ],
     [
       "스님",
       2
-    ],
-    [
-      "하는",
-      2
     ]
   ],
   "name_freq": [
     [
-      "한준호",
+      "운동",
       4
     ],
     [
@@ -1548,15 +1036,19 @@
       3
     ],
     [
-      "운동",
-      3
-    ],
-    [
       "사고",
       3
     ],
     [
-      "사과",
+      "년간",
+      3
+    ],
+    [
+      "강원",
+      3
+    ],
+    [
+      "산지",
       3
     ],
     [
@@ -1564,11 +1056,11 @@
       2
     ],
     [
-      "출가",
+      "받은",
       2
     ],
     [
-      "뜻밖",
+      "출가",
       2
     ],
     [
@@ -1588,19 +1080,15 @@
       2
     ],
     [
-      "중안부",
-      2
-    ],
-    [
       "짧게",
       2
     ],
     [
-      "뉴진스",
+      "중안부",
       2
     ]
   ],
-  "total_topics_generated": 13,
-  "valid_topics": 13,
+  "total_topics_generated": 12,
+  "valid_topics": 12,
   "excluded_duplicates": 0
 }
