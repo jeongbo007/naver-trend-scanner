@@ -1,5 +1,12 @@
 [
   {
+    "time": "2026-12-09 05:16:55",
+    "articles": 60,
+    "hama_topics": 8,
+    "baseball_topics": 0,
+    "file": "scan_2026-12-09_0516.json"
+  },
+  {
     "time": "2026-12-09 02:16:02",
     "articles": 90,
     "hama_topics": 11,
@@ -341,12 +348,5 @@
     "hama_topics": 12,
     "baseball_topics": 1,
     "file": "scan_2026-11-30_0223.json"
-  },
-  {
-    "time": "2026-11-29 22:58:32",
-    "articles": 90,
-    "hama_topics": 6,
-    "baseball_topics": 2,
-    "file": "scan_2026-11-29_2258.json"
   }
 ]
