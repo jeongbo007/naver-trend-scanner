@@ -1,5 +1,5 @@
 {
-  "scan_time": "2026-12-09 12:22:07",
+  "scan_time": "2026-12-09 18:41:48",
   "scanner_version": "v4.0",
   "source_stats": {
     "엔터 많이 본 뉴스": 30,
@@ -9,26 +9,17 @@
     "[폴백] 스포츠 랭킹": 30,
     "DC 연예인 갤러리": 0,
     "DC 국내야구 갤러리": 0,
-    "MLB파크 불펜": 0
+    "MLB파크 불펜": 30
   },
-  "total_articles": 60,
+  "total_articles": 90,
   "articles": [
     {
       "title": "“1회 보다 말았다” “완전 속았다” 결국 14%→4% 시청률 ‘추락’…망할 위기",
       "url": "https://m.entertain.naver.com/article/112/0003815523",
       "source": "엔터 많이 본 뉴스",
       "category": "연예",
-      "views": 68652,
+      "views": 81437,
       "rank": 1,
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "이은지, 웨딩 사진 깜짝 공개했다…열애설 없이 결혼하나 했더니 \"유튜브 보러 오세요\"",
-      "url": "https://m.entertain.naver.com/article/312/0000788144",
-      "source": "엔터 많이 본 뉴스",
-      "category": "연예",
-      "views": 52963,
-      "rank": 2,
       "channel": "정보주는하마"
     },
     {
@@ -36,8 +27,8 @@
       "url": "https://m.entertain.naver.com/article/609/0001195568",
       "source": "엔터 많이 본 뉴스",
       "category": "연예",
-      "views": 41801,
-      "rank": 3,
+      "views": 45256,
+      "rank": 2,
       "channel": "정보주는하마"
     },
     {
@@ -45,7 +36,16 @@
       "url": "https://m.entertain.naver.com/article/076/0004473694",
       "source": "엔터 많이 본 뉴스",
       "category": "연예",
-      "views": 41495,
+      "views": 43418,
+      "rank": 3,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "이은지, 웨딩 사진 깜짝 공개했다…열애설 없이 결혼하나 했더니 \"유튜브 보러 오세요\"",
+      "url": "https://m.entertain.naver.com/article/312/0000788144",
+      "source": "엔터 많이 본 뉴스",
+      "category": "연예",
+      "views": 41802,
       "rank": 4,
       "channel": "정보주는하마"
     },
@@ -54,7 +54,7 @@
       "url": "https://m.entertain.naver.com/article/609/0001195753",
       "source": "엔터 많이 본 뉴스",
       "category": "연예",
-      "views": 26338,
+      "views": 24433,
       "rank": 5,
       "channel": "정보주는하마"
     },
@@ -63,107 +63,26 @@
       "url": "https://m.entertain.naver.com/article/076/0004473798",
       "source": "엔터 많이 본 뉴스",
       "category": "연예",
-      "views": 18872,
+      "views": 23298,
       "rank": 6,
       "channel": "정보주는하마"
     },
     {
-      "title": "'성대 무용과 합격' 성동일 딸, 47kg 마른 몸에 '조각 근육'..피나는 노력 빛봤다",
-      "url": "https://m.entertain.naver.com/article/076/0004473833",
+      "title": "이종혁 아들 준수 0표에 당황…“우리 집안에서 0표가 없었어” ('내새끼의연애3')",
+      "url": "https://m.entertain.naver.com/article/445/0000497444",
       "source": "엔터 많이 본 뉴스",
       "category": "연예",
-      "views": 11551,
+      "views": 13881,
       "rank": 7,
       "channel": "정보주는하마"
     },
     {
-      "title": "故이호재 영면 하루 지났는데..'90세' 현역 최고령 배우 신구, 7개월 전 공식석상 보니 '건강 걱정'",
-      "url": "https://m.entertain.naver.com/article/109/0005651338",
+      "title": "한지민, 벌써부터 부부 티 나네..동갑내기 구교환과 장난기 폭발 케미",
+      "url": "https://m.entertain.naver.com/article/112/0003815515",
       "source": "엔터 많이 본 뉴스",
       "category": "연예",
-      "views": 11463,
+      "views": 9671,
       "rank": 8,
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "이용규 '음주운전 징역 구형'인데…♥유하나, 같은 날 맥주 건배 '도마 위'",
-      "url": "https://m.entertain.naver.com/article/076/0004473879",
-      "source": "엔터 많이 본 뉴스",
-      "category": "연예",
-      "views": 11291,
-      "rank": 9,
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "'유하나♥' 이용규, 만취 음주운전 혐의 실형 구형…\"131km로 달리다 사고\"",
-      "url": "https://m.entertain.naver.com/article/477/0000643191",
-      "source": "엔터 많이 본 뉴스",
-      "category": "연예",
-      "views": 9900,
-      "rank": 10,
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "송혜교, 매일 바르는 크림 220만원+로션 115만원..총합 470만원 스킨케어 루틴에 '입이 쩍'",
-      "url": "https://m.entertain.naver.com/article/076/0004473836",
-      "source": "엔터 많이 본 뉴스",
-      "category": "연예",
-      "views": 9018,
-      "rank": 11,
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "‘아침마당’ 언어장애 극복 故 정성인 비보 6년만 알려졌다‥父 가수 데뷔 “아들 꿈 이룰 것”",
-      "url": "https://m.entertain.naver.com/article/609/0001195604",
-      "source": "엔터 많이 본 뉴스",
-      "category": "연예",
-      "views": 7584,
-      "rank": 12,
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "'라도♥' 윤보미, 결혼 8개월 차에 벅찬 소식 알렸다…송강·김소현과 호흡 확정 ('하얀')",
-      "url": "https://m.entertain.naver.com/article/312/0000788136",
-      "source": "엔터 많이 본 뉴스",
-      "category": "연예",
-      "views": 7486,
-      "rank": 13,
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "돈이 얼마나 많으면…강남 아파트에 살면서 용인 주택에서 노는 부부",
-      "url": "https://m.entertain.naver.com/article/415/0000054645",
-      "source": "엔터 많이 본 뉴스",
-      "category": "연예",
-      "views": 7049,
-      "rank": 14,
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "\"애는 아빠가 키워야 하나\"…'13남매 장녀' 남보라, 출산 6개월 만→상황 반전",
-      "url": "https://m.entertain.naver.com/article/213/0001411122",
-      "source": "엔터 많이 본 뉴스",
-      "category": "연예",
-      "views": 6205,
-      "rank": 15,
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "손 떠는 신구, 발걸음까지 휘청…친구 보낸 조문길에 ‘먹먹’",
-      "url": "https://m.entertain.naver.com/article/468/0001286537",
-      "source": "엔터 많이 본 뉴스",
-      "category": "연예",
-      "views": 6194,
-      "rank": 16,
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "장현성 아내, 두 아들 명문대 보내고 “왜 벌레 같은 삶을 살지?” 갱년기 위기 (동상이몽2)",
-      "url": "https://m.entertain.naver.com/article/609/0001195576",
-      "source": "엔터 많이 본 뉴스",
-      "category": "연예",
-      "views": 5603,
-      "rank": 17,
       "channel": "정보주는하마"
     },
     {
@@ -171,80 +90,35 @@
       "url": "https://m.entertain.naver.com/article/112/0003815516",
       "source": "엔터 많이 본 뉴스",
       "category": "연예",
-      "views": 5245,
-      "rank": 18,
+      "views": 9515,
+      "rank": 9,
       "channel": "정보주는하마"
     },
     {
-      "title": "34기 영철, 영자에 “퇴소하고 2~3주간 연락하지 말라, 내가 먼저 할 것”(‘나는 솔로’)",
-      "url": "https://m.entertain.naver.com/article/468/0001286527",
+      "title": "故이호재 영면 하루 지났는데..'90세' 현역 최고령 배우 신구, 7개월 전 공식석상 보니 '건강 걱정'",
+      "url": "https://m.entertain.naver.com/article/109/0005651338",
       "source": "엔터 많이 본 뉴스",
       "category": "연예",
-      "views": 5225,
-      "rank": 19,
+      "views": 9427,
+      "rank": 10,
       "channel": "정보주는하마"
     },
     {
-      "title": "“더러워” 김남일·김보민, 방송서 선 넘은 스킨십 논란…“아무리 부부라지만” vs “사랑하는 모습 좋다”",
-      "url": "https://m.entertain.naver.com/article/016/0002734657",
+      "title": "이용규 '음주운전 징역 구형'인데…♥유하나, 같은 날 맥주 건배 '도마 위'",
+      "url": "https://m.entertain.naver.com/article/076/0004473879",
       "source": "엔터 많이 본 뉴스",
       "category": "연예",
-      "views": 4938,
-      "rank": 20,
+      "views": 9397,
+      "rank": 11,
       "channel": "정보주는하마"
     },
     {
-      "title": "가족이 뭐길래...유하나, ♥이용규 음주운전 징역 1년 6개월에 또 '악플' 세례",
-      "url": "https://m.entertain.naver.com/article/109/0005651371",
+      "title": "‘산타 카리나’ 2탄 떴다…핑크 리본 드레스 입은 카리나의 심쿵 아이컨택",
+      "url": "https://m.entertain.naver.com/article/468/0001286716",
       "source": "엔터 많이 본 뉴스",
       "category": "연예",
-      "views": 4848,
-      "rank": 21,
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "\"개소리하고 계세요\" 中 출신 닝닝, 美서 사망한 중국계 '국적 운운' 악플에 분노",
-      "url": "https://m.entertain.naver.com/article/076/0004473853",
-      "source": "엔터 많이 본 뉴스",
-      "category": "연예",
-      "views": 4605,
-      "rank": 22,
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "'성동일 딸' 성빈, 체지방 0% 수준 성난 잔근육..조각같은 몸 '성대 합격'",
-      "url": "https://m.entertain.naver.com/article/109/0005651393",
-      "source": "엔터 많이 본 뉴스",
-      "category": "연예",
-      "views": 4548,
-      "rank": 23,
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "황정음, 리프팅 후 \"조커 같다\"더니..한층 자연스러워진 얼굴",
-      "url": "https://m.entertain.naver.com/article/076/0004473702",
-      "source": "엔터 많이 본 뉴스",
-      "category": "연예",
-      "views": 4222,
-      "rank": 24,
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "'나솔' 22기 돌싱 현숙, 16기 광수 결별 후 근황…\"너무 행복한 나날\"",
-      "url": "https://m.entertain.naver.com/article/415/0000054681",
-      "source": "엔터 많이 본 뉴스",
-      "category": "연예",
-      "views": 4114,
-      "rank": 25,
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "오연수♥손지창 아들, 이렇게 훈훈할 수가..입양한 유기견에 \"와줘서 고마워\" 뭉클",
-      "url": "https://m.entertain.naver.com/article/109/0005651072",
-      "source": "엔터 많이 본 뉴스",
-      "category": "연예",
-      "views": 4036,
-      "rank": 26,
+      "views": 8835,
+      "rank": 12,
       "channel": "정보주는하마"
     },
     {
@@ -252,8 +126,152 @@
       "url": "https://m.entertain.naver.com/article/076/0004473794",
       "source": "엔터 많이 본 뉴스",
       "category": "연예",
-      "views": 3876,
+      "views": 8362,
+      "rank": 13,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "‘성균관대 합격’ 성동일 딸 성빈, ‘47kg’라고 했는데… 성난 등근육 무슨 일?",
+      "url": "https://m.entertain.naver.com/article/144/0001154143",
+      "source": "엔터 많이 본 뉴스",
+      "category": "연예",
+      "views": 7875,
+      "rank": 14,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "'라도♥' 윤보미, 결혼 8개월 차에 벅찬 소식 알렸다…송강·김소현과 호흡 확정 ('하얀')",
+      "url": "https://m.entertain.naver.com/article/312/0000788136",
+      "source": "엔터 많이 본 뉴스",
+      "category": "연예",
+      "views": 7526,
+      "rank": 15,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "‘아침마당’ 언어장애 극복 故 정성인 비보 6년만 알려졌다‥父 가수 데뷔 “아들 꿈 이룰 것”",
+      "url": "https://m.entertain.naver.com/article/609/0001195604",
+      "source": "엔터 많이 본 뉴스",
+      "category": "연예",
+      "views": 7459,
+      "rank": 16,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "'성동일 딸' 성빈, 체지방 0% 수준 성난 잔근육..조각같은 몸 '성대 합격'",
+      "url": "https://m.entertain.naver.com/article/109/0005651393",
+      "source": "엔터 많이 본 뉴스",
+      "category": "연예",
+      "views": 6916,
+      "rank": 17,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "장신영 子, '불륜 의혹' 강경준 아닌 '친부 성' 따랐다..대학 합격증에 '위정안' 눈길",
+      "url": "https://m.entertain.naver.com/article/109/0005651571",
+      "source": "엔터 많이 본 뉴스",
+      "category": "연예",
+      "views": 6755,
+      "rank": 18,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "장신영♥강경준, 첫째 아들 일냈다…중앙대·동국대 동시 합격 '겹경사'",
+      "url": "https://m.entertain.naver.com/article/117/0004131941",
+      "source": "엔터 많이 본 뉴스",
+      "category": "연예",
+      "views": 6646,
+      "rank": 19,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "송혜교, 매일 바르는 크림 220만원+로션 115만원..총합 470만원 스킨케어 루틴에 '입이 쩍'",
+      "url": "https://m.entertain.naver.com/article/076/0004473836",
+      "source": "엔터 많이 본 뉴스",
+      "category": "연예",
+      "views": 6332,
+      "rank": 20,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "황정음, 리프팅 후 \"조커 같다\"더니..한층 자연스러워진 얼굴",
+      "url": "https://m.entertain.naver.com/article/076/0004473702",
+      "source": "엔터 많이 본 뉴스",
+      "category": "연예",
+      "views": 6185,
+      "rank": 21,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "‘대전 강도살인’ 지성오 정체, 10만 팔로워→월수입 2천 벌던 유튜버 ‘지노 복서’였다",
+      "url": "https://m.entertain.naver.com/article/609/0001195737",
+      "source": "엔터 많이 본 뉴스",
+      "category": "연예",
+      "views": 5970,
+      "rank": 22,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "성동일, 하정우 말에 소맥 끊더니…\"와인만 120병 구매해\"",
+      "url": "https://m.entertain.naver.com/article/003/0014373063",
+      "source": "엔터 많이 본 뉴스",
+      "category": "연예",
+      "views": 5818,
+      "rank": 23,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "“더러워” 김남일·김보민, 방송서 선 넘은 스킨십 논란…“아무리 부부라지만” vs “사랑하는 모습 좋다”",
+      "url": "https://m.entertain.naver.com/article/016/0002734657",
+      "source": "엔터 많이 본 뉴스",
+      "category": "연예",
+      "views": 5532,
+      "rank": 24,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "돈이 얼마나 많으면…강남 아파트에 살면서 용인 주택에서 노는 부부",
+      "url": "https://m.entertain.naver.com/article/415/0000054645",
+      "source": "엔터 많이 본 뉴스",
+      "category": "연예",
+      "views": 5198,
+      "rank": 25,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "손 떠는 신구, 발걸음까지 휘청…친구 보낸 조문길에 ‘먹먹’",
+      "url": "https://m.entertain.naver.com/article/468/0001286537",
+      "source": "엔터 많이 본 뉴스",
+      "category": "연예",
+      "views": 5190,
+      "rank": 26,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "‘성균관대 합격’ 성동일 딸 성빈, 뛰어오르자 드러난 허벅지 근육…“새벽까지 연습”",
+      "url": "https://m.entertain.naver.com/article/410/0001149690",
+      "source": "엔터 많이 본 뉴스",
+      "category": "연예",
+      "views": 5160,
       "rank": 27,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "강경준 성 안 따랐다…장신영 첫째 아들, 합격증에 찍힌 본명 '위정안'",
+      "url": "https://m.entertain.naver.com/article/076/0004473930",
+      "source": "엔터 많이 본 뉴스",
+      "category": "연예",
+      "views": 4773,
+      "rank": 28,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "34기 영철, 영자에 “퇴소하고 2~3주간 연락하지 말라, 내가 먼저 할 것”(‘나는 솔로’)",
+      "url": "https://m.entertain.naver.com/article/468/0001286527",
+      "source": "엔터 많이 본 뉴스",
+      "category": "연예",
+      "views": 4531,
+      "rank": 29,
       "channel": "정보주는하마"
     },
     {
@@ -261,31 +279,13 @@
       "url": "https://m.entertain.naver.com/article/117/0004131734",
       "source": "엔터 많이 본 뉴스",
       "category": "연예",
-      "views": 3592,
-      "rank": 28,
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "최산, 걸그룹 일어서자 시선 돌렸다..“매너남” 반응 폭발",
-      "url": "https://m.entertain.naver.com/article/468/0001286551",
-      "source": "엔터 많이 본 뉴스",
-      "category": "연예",
-      "views": 3591,
-      "rank": 29,
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "'아빠! 어디가?' 꼬마들 이렇게 컸다…성빈 성균관대 합격·윤후 가수 데뷔·지아 KLPGA",
-      "url": "https://m.entertain.naver.com/article/109/0005651370",
-      "source": "엔터 많이 본 뉴스",
-      "category": "연예",
-      "views": 3231,
+      "views": 4189,
       "rank": 30,
       "channel": "정보주는하마"
     },
     {
-      "title": "\"성과급으로 집 사자\" 벼르는 삼전닉스 직원들…서울 식는데 여긴 신고가",
-      "url": "https://n.news.naver.com/article/008/0005452988?ntype=RANKING",
+      "title": "삼성전자, SK하닉과 달랐다…'12월 주가 상승' 예측한 이유",
+      "url": "https://n.news.naver.com/article/015/0005363968?ntype=RANKING",
       "source": "[폴백] 스포츠 랭킹",
       "category": "스포츠",
       "views": 0,
@@ -293,8 +293,8 @@
       "channel": "정보주는하마"
     },
     {
-      "title": "\"집값 15억→7억원, 파멸적 하락\" 내년 100% 폭락?...전망 나온 이유",
-      "url": "https://n.news.naver.com/article/008/0005452959?ntype=RANKING",
+      "title": "블랙핑크 로제도 푹 빠졌다…80배 폭등한 '핫템' 뭐길래",
+      "url": "https://n.news.naver.com/article/015/0005363979?ntype=RANKING",
       "source": "[폴백] 스포츠 랭킹",
       "category": "스포츠",
       "views": 0,
@@ -302,8 +302,8 @@
       "channel": "정보주는하마"
     },
     {
-      "title": "\"변호사가 학폭재판 노쇼\" 딸 잃었다...法 \"유족에 9000만원 더 줘야\"",
-      "url": "https://n.news.naver.com/article/008/0005453195?ntype=RANKING",
+      "title": "조진웅이 100억?…'시그널2' 위약금에 변호사 '뜻밖의 전망'",
+      "url": "https://n.news.naver.com/article/015/0005363986?ntype=RANKING",
       "source": "[폴백] 스포츠 랭킹",
       "category": "스포츠",
       "views": 0,
@@ -311,8 +311,8 @@
       "channel": "정보주는하마"
     },
     {
-      "title": "曺 탄핵열차 출발했다…헌정사 최초 대법원장 탄핵 초읽기",
-      "url": "https://n.news.naver.com/article/008/0005453096?ntype=RANKING",
+      "title": "한준호, MBC 16년 선배에 \"예의를 갖춰\"…김장겸 소환한 황당한 그날",
+      "url": "https://n.news.naver.com/article/015/0005363969?ntype=RANKING",
       "source": "[폴백] 스포츠 랭킹",
       "category": "스포츠",
       "views": 0,
@@ -320,8 +320,8 @@
       "channel": "정보주는하마"
     },
     {
-      "title": "\"최저시급 안 줘도 돼\"…세무사 합격 28세, 60곳 탈락에 '공개 구직'",
-      "url": "https://n.news.naver.com/article/008/0005452995?ntype=RANKING",
+      "title": "K5 타고 온 친구에게 \"요즘 어렵니?\"…벤츠 차주 발언 '시끌'",
+      "url": "https://n.news.naver.com/article/015/0005363957?ntype=RANKING",
       "source": "[폴백] 스포츠 랭킹",
       "category": "스포츠",
       "views": 0,
@@ -329,8 +329,8 @@
       "channel": "정보주는하마"
     },
     {
-      "title": "트럼프, ‘뉴욕 중국인 폭행 사망’ 12살 가해자에 “짐승... 더 큰 대가 치러야”",
-      "url": "https://n.news.naver.com/article/023/0004014320?ntype=RANKING",
+      "title": "\"코로나 때보다 더 힘들어\"…달라진 회식 문화 '연말 특수' 실종",
+      "url": "https://n.news.naver.com/article/057/0001981963?ntype=RANKING",
       "source": "[폴백] 스포츠 랭킹",
       "category": "스포츠",
       "views": 0,
@@ -338,8 +338,8 @@
       "channel": "정보주는하마"
     },
     {
-      "title": "시민단체 “한준호 사퇴하라... 양치기 소년에게 국가안전 못 맡겨”",
-      "url": "https://n.news.naver.com/article/023/0004014375?ntype=RANKING",
+      "title": "철도파업 유보…코레일 노사, 교섭서 잠정합의",
+      "url": "https://n.news.naver.com/article/057/0001981975?ntype=RANKING",
       "source": "[폴백] 스포츠 랭킹",
       "category": "스포츠",
       "views": 0,
@@ -347,8 +347,8 @@
       "channel": "정보주는하마"
     },
     {
-      "title": "선수 사망 사고 나흘 지났는데… “‘맨손 복싱’ 국제대회 추진”",
-      "url": "https://n.news.naver.com/article/023/0004014361?ntype=RANKING",
+      "title": "'알 박기' 버티면 보상금 대박?…국세청 '1500억 세금 철퇴'로 응징",
+      "url": "https://n.news.naver.com/article/057/0001981955?ntype=RANKING",
       "source": "[폴백] 스포츠 랭킹",
       "category": "스포츠",
       "views": 0,
@@ -356,8 +356,8 @@
       "channel": "정보주는하마"
     },
     {
-      "title": "법원공무원노조 “조희대 대법원장 사퇴해야”",
-      "url": "https://n.news.naver.com/article/023/0004014374?ntype=RANKING",
+      "title": "'장모 봉양'에 집 비운 임웅순…1주택자 세제 불이익엔 '묵묵부답'",
+      "url": "https://n.news.naver.com/article/057/0001981949?ntype=RANKING",
       "source": "[폴백] 스포츠 랭킹",
       "category": "스포츠",
       "views": 0,
@@ -365,8 +365,8 @@
       "channel": "정보주는하마"
     },
     {
-      "title": "김민석·정청래 화합하라며 내놓은 양장피… 中선 ‘따로 논다’는 뜻",
-      "url": "https://n.news.naver.com/article/023/0004014299?ntype=RANKING",
+      "title": "'더러운 인종 발언' 한준호, 싱가포르 대사에 사과 \"명백한 제 잘못\"",
+      "url": "https://n.news.naver.com/article/057/0001981926?ntype=RANKING",
       "source": "[폴백] 스포츠 랭킹",
       "category": "스포츠",
       "views": 0,
@@ -374,8 +374,8 @@
       "channel": "정보주는하마"
     },
     {
-      "title": "“나이·소득 상관 없다”…내년부터 ‘1인당 40만원’ 쏘는 이곳",
-      "url": "https://n.news.naver.com/article/025/0003571169?ntype=RANKING",
+      "title": "하이닉스 개미들 어쩌나…20조원 '자사주 방파제' 소진 D-4",
+      "url": "https://n.news.naver.com/article/018/0006422908?ntype=RANKING",
       "source": "[폴백] 스포츠 랭킹",
       "category": "스포츠",
       "views": 0,
@@ -383,8 +383,8 @@
       "channel": "정보주는하마"
     },
     {
-      "title": "“군대 안 갑니다” 웃던 이기혁…金 두달만에 병역특례 서류 제출",
-      "url": "https://n.news.naver.com/article/025/0003571188?ntype=RANKING",
+      "title": "“삼전닉스, 지금은 꽉 붙들어야?”…전문가가 꼽은 매도 시점은",
+      "url": "https://n.news.naver.com/article/018/0006423050?ntype=RANKING",
       "source": "[폴백] 스포츠 랭킹",
       "category": "스포츠",
       "views": 0,
@@ -392,8 +392,8 @@
       "channel": "정보주는하마"
     },
     {
-      "title": "“결혼 앞둔 아들, 쓰레기더미서 사망”…동료도 안전바도 없었다",
-      "url": "https://n.news.naver.com/article/025/0003571202?ntype=RANKING",
+      "title": "'대전 강도살인' 지성오, 10만 복싱 유튜버였다…전 여친 폭행 전력도",
+      "url": "https://n.news.naver.com/article/018/0006422623?ntype=RANKING",
       "source": "[폴백] 스포츠 랭킹",
       "category": "스포츠",
       "views": 0,
@@ -401,8 +401,8 @@
       "channel": "정보주는하마"
     },
     {
-      "title": "‘아빠 어디가’ 꼬마, 잘 자랐네…성동일 딸 성빈, 성균관대 합격",
-      "url": "https://n.news.naver.com/article/025/0003571239?ntype=RANKING",
+      "title": "철도노조, 10일 총파업 유보…노사 막판 교섭서 잠정합의",
+      "url": "https://n.news.naver.com/article/018/0006423052?ntype=RANKING",
       "source": "[폴백] 스포츠 랭킹",
       "category": "스포츠",
       "views": 0,
@@ -410,8 +410,8 @@
       "channel": "정보주는하마"
     },
     {
-      "title": "李 “죽을 빚이면 면책해야”…빚 6조 탕감해줘도 ‘재연체 악순환’",
-      "url": "https://n.news.naver.com/article/025/0003571332?ntype=RANKING",
+      "title": "\"15억 아파트, 7억까지 떨어질 수도\"…내년 폭락 전망한 전문가",
+      "url": "https://n.news.naver.com/article/018/0006422711?ntype=RANKING",
       "source": "[폴백] 스포츠 랭킹",
       "category": "스포츠",
       "views": 0,
@@ -419,8 +419,8 @@
       "channel": "정보주는하마"
     },
     {
-      "title": "‘리트냥이’에 밀린 서울대 치대 ‘예비 1번’ 구제? 서울대 “답변 거부”",
-      "url": "https://n.news.naver.com/article/005/0001890252?ntype=RANKING",
+      "title": "멘사·수학과라더니…‘덧셈 틀리는 한준호’ 19년전 예능 화제",
+      "url": "https://n.news.naver.com/article/020/0003768575?ntype=RANKING",
       "source": "[폴백] 스포츠 랭킹",
       "category": "스포츠",
       "views": 0,
@@ -428,8 +428,8 @@
       "channel": "정보주는하마"
     },
     {
-      "title": "‘1만피’ 어디 갔나...증권가 내년 전망치 확 낮췄다",
-      "url": "https://n.news.naver.com/article/005/0001890251?ntype=RANKING",
+      "title": "조희대 탄핵안 헌재 가면…재판관 9명중 4명이 여권 추천·지명",
+      "url": "https://n.news.naver.com/article/020/0003768586?ntype=RANKING",
       "source": "[폴백] 스포츠 랭킹",
       "category": "스포츠",
       "views": 0,
@@ -437,8 +437,8 @@
       "channel": "정보주는하마"
     },
     {
-      "title": "선 넘은 여권, 조희대 탄핵 속전속결…이르면 10일 표결",
-      "url": "https://n.news.naver.com/article/005/0001890253?ntype=RANKING",
+      "title": "전도연 “칸의 여왕 무게에 눌린 19년…이창동 작품은 치유였다”",
+      "url": "https://n.news.naver.com/article/020/0003768592?ntype=RANKING",
       "source": "[폴백] 스포츠 랭킹",
       "category": "스포츠",
       "views": 0,
@@ -446,8 +446,8 @@
       "channel": "정보주는하마"
     },
     {
-      "title": "가짜 번역가, 실체는 AI였다…출판사 “알고 있었다” 사과",
-      "url": "https://n.news.naver.com/article/005/0001890254?ntype=RANKING",
+      "title": "“한준호, 신천지 인사와 함께 활동해 목사들에 불려가기도”",
+      "url": "https://n.news.naver.com/article/020/0003768590?ntype=RANKING",
       "source": "[폴백] 스포츠 랭킹",
       "category": "스포츠",
       "views": 0,
@@ -455,8 +455,8 @@
       "channel": "정보주는하마"
     },
     {
-      "title": "선관위, 예비비까지 끌어다 노태악 등에 6.8억 활동비 줬다",
-      "url": "https://n.news.naver.com/article/005/0001890272?ntype=RANKING",
+      "title": "노무현 사위 곽상언, 與의원 대화방에 “탄핵 옳은지 고민”",
+      "url": "https://n.news.naver.com/article/020/0003768593?ntype=RANKING",
       "source": "[폴백] 스포츠 랭킹",
       "category": "스포츠",
       "views": 0,
@@ -464,8 +464,8 @@
       "channel": "정보주는하마"
     },
     {
-      "title": "“6+86=91” 외친 한준호… 덧셈 문제 연달아 틀린 19년 전 방송 재조명",
-      "url": "https://n.news.naver.com/article/366/0001210563?ntype=RANKING",
+      "title": "삼전닉스 손절 고민하는 개미들…전문가 \"지금 팔고 나오는 것, 늦은 감 있어\"",
+      "url": "https://n.news.naver.com/article/014/0005616575?ntype=RANKING",
       "source": "[폴백] 스포츠 랭킹",
       "category": "스포츠",
       "views": 0,
@@ -473,8 +473,8 @@
       "channel": "정보주는하마"
     },
     {
-      "title": "‘조개순두부칼국수’를 ‘조두순’으로 소개한 주점… 본사 “가맹 계약 해지”",
-      "url": "https://n.news.naver.com/article/366/0001210361?ntype=RANKING",
+      "title": "日 히로시마 치과서 총격으로 2명 사망…용의자는 85세 한국인 남성",
+      "url": "https://n.news.naver.com/article/014/0005616928?ntype=RANKING",
       "source": "[폴백] 스포츠 랭킹",
       "category": "스포츠",
       "views": 0,
@@ -482,8 +482,8 @@
       "channel": "정보주는하마"
     },
     {
-      "title": "조원태, 한진칼 최대주주 복귀 눈앞… 지분 0.49% 매입권리 확보",
-      "url": "https://n.news.naver.com/article/366/0001210590?ntype=RANKING",
+      "title": "\"대한독립만세 외치더니 며칠 만에\"...김유정, 종영 직후 올린 '이 사진'에 발칵",
+      "url": "https://n.news.naver.com/article/014/0005616684?ntype=RANKING",
       "source": "[폴백] 스포츠 랭킹",
       "category": "스포츠",
       "views": 0,
@@ -491,8 +491,8 @@
       "channel": "정보주는하마"
     },
     {
-      "title": "父 토지 보상금으로 한강뷰 아파트 산 20대 무직 자녀들... 국세청, 세무조사",
-      "url": "https://n.news.naver.com/article/366/0001210447?ntype=RANKING",
+      "title": "벤츠 타고 동창회 온 친구, K5 타는 친구에게 \"쟤 요즘 어렵니?\"…결국 손절",
+      "url": "https://n.news.naver.com/article/014/0005616328?ntype=RANKING",
       "source": "[폴백] 스포츠 랭킹",
       "category": "스포츠",
       "views": 0,
@@ -500,8 +500,8 @@
       "channel": "정보주는하마"
     },
     {
-      "title": "3년 만에 바뀐 현대차 싼타페… 앞뒤 ‘H’자 조명, 실내엔 대형 화면",
-      "url": "https://n.news.naver.com/article/366/0001210348?ntype=RANKING",
+      "title": "'3+69=71' 답한 멘사 회원?...한준호, 19년 전 방송서 초등 덧셈 4연속 오답",
+      "url": "https://n.news.naver.com/article/014/0005616731?ntype=RANKING",
       "source": "[폴백] 스포츠 랭킹",
       "category": "스포츠",
       "views": 0,
@@ -509,8 +509,8 @@
       "channel": "정보주는하마"
     },
     {
-      "title": "구자욱 308억 계약에 스타벅스 노조 \"참담한 박탈감과 분노\"",
-      "url": "https://n.news.naver.com/article/437/0000524734?ntype=RANKING",
+      "title": "현대차 연구소 또 '죽음'‥마지막 키워드는 \"괴롭힘\"",
+      "url": "https://n.news.naver.com/article/214/0001541083?ntype=RANKING",
       "source": "[폴백] 스포츠 랭킹",
       "category": "스포츠",
       "views": 0,
@@ -518,8 +518,8 @@
       "channel": "정보주는하마"
     },
     {
-      "title": "'역린 건드렸나' 한준호 임명, 국민 1000명에 물었더니…",
-      "url": "https://n.news.naver.com/article/437/0000524773?ntype=RANKING",
+      "title": "\"아스팔트 눕자·의원직 던져\" 국힘 '탄핵 반대' 총공세",
+      "url": "https://n.news.naver.com/article/214/0001541068?ntype=RANKING",
       "source": "[폴백] 스포츠 랭킹",
       "category": "스포츠",
       "views": 0,
@@ -527,8 +527,8 @@
       "channel": "정보주는하마"
     },
     {
-      "title": "\"아줌마가 막아줄게, 빨리 뛰어\"…성범죄 위기 여중생 구한 이혜숙",
-      "url": "https://n.news.naver.com/article/437/0000524678?ntype=RANKING",
+      "title": "'내란 피고인' 이상민 풀려나나‥대법원 선고 계획도 불투명",
+      "url": "https://n.news.naver.com/article/214/0001541071?ntype=RANKING",
       "source": "[폴백] 스포츠 랭킹",
       "category": "스포츠",
       "views": 0,
@@ -536,8 +536,8 @@
       "channel": "정보주는하마"
     },
     {
-      "title": "'노태우 일가 152억' 흐름 기록한 '김옥숙 메모' 찾았다",
-      "url": "https://n.news.naver.com/article/437/0000524783?ntype=RANKING",
+      "title": "'붕 날아서 꽝'‥주택에 거꾸로 처박힌 차량",
+      "url": "https://n.news.naver.com/article/214/0001541085?ntype=RANKING",
       "source": "[폴백] 스포츠 랭킹",
       "category": "스포츠",
       "views": 0,
@@ -545,13 +545,283 @@
       "channel": "정보주는하마"
     },
     {
-      "title": "송달 즉시 조희대 '직무정지'…국힘 책상 쾅쾅 \"탄핵중단\"",
-      "url": "https://n.news.naver.com/article/437/0000524770?ntype=RANKING",
+      "title": "철도 노사, 인력충원 등 쟁점 합의‥총파업 유보·열차 정상운행",
+      "url": "https://n.news.naver.com/article/214/0001541106?ntype=RANKING",
       "source": "[폴백] 스포츠 랭킹",
       "category": "스포츠",
       "views": 0,
       "rank": 30,
       "channel": "정보주는하마"
+    },
+    {
+      "title": "정치 말머리 위반 처리 및 향후 진행 예정 사항 (23.06.19 시행)",
+      "url": "https://mlbpark.donga.com/mp/b.php?p=1&b=notice&id=202306190000001281",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 0,
+      "rank": 1,
+      "channel": "초구딱"
+    },
+    {
+      "title": "[필독] 뉴스저작물 인용 관련 유의사항 및 가이드 안내",
+      "url": "https://mlbpark.donga.com/mp/b.php?p=1&b=notice&id=202508070000001926",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 0,
+      "rank": 2,
+      "channel": "초구딱"
+    },
+    {
+      "title": "🛠️[업데이트] 해외 접속 장애 조치 관련 안내_260814🛠️",
+      "url": "https://mlbpark.donga.com/mp/b.php?b=notice&id=202608130000002151",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 0,
+      "rank": 3,
+      "channel": "초구딱"
+    },
+    {
+      "title": "[공지] 이미지 업로드 시 불법촬영물등 비교·식별 조치 적용 안내",
+      "url": "https://mlbpark.donga.com/mp/b.php?b=notice&id=202609040000002163",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 0,
+      "rank": 4,
+      "channel": "초구딱"
+    },
+    {
+      "title": "⚾2027 KBO FA 선수명단 확인 바로가기 (12/9 업데이트)⚾",
+      "url": "https://mlbpark.donga.com/mp/b.php?p=1&b=notice&id=202611260000002205",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 0,
+      "rank": 5,
+      "channel": "초구딱"
+    },
+    {
+      "title": "호프 이것 참",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202612100120567441&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 26,
+      "rank": 6,
+      "channel": "초구딱"
+    },
+    {
+      "title": "트리플에스 지연",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202612100120567438&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 36,
+      "rank": 7,
+      "channel": "초구딱"
+    },
+    {
+      "title": "이 중에 역대 누적 위상 영향력 커리어 등등 탑3는 누구인가요?",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202612100120567429&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 83,
+      "rank": 8,
+      "channel": "초구딱"
+    },
+    {
+      "title": "미장 폭락중 ㅋㅋㅋㅋ",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202612100120567426&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 475,
+      "rank": 9,
+      "channel": "초구딱"
+    },
+    {
+      "title": "저는 일본이 한국과 무역을 하는 이유가 궁금하더라구요",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202612100120567420&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 282,
+      "rank": 10,
+      "channel": "초구딱"
+    },
+    {
+      "title": "모덱서스 솔루션스 현재 시총",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202612100120567414&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 167,
+      "rank": 11,
+      "channel": "초구딱"
+    },
+    {
+      "title": "중국집에서 한끼 떼우는 용으론 무슨 음식이 젤 좋나요?",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202612100120567408&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 237,
+      "rank": 12,
+      "channel": "초구딱"
+    },
+    {
+      "title": "미국은 이미 망한나라고 봅니다",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202612100120567405&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 471,
+      "rank": 13,
+      "channel": "초구딱"
+    },
+    {
+      "title": "SSG 정용진 회장이 청라돔을 짓는 이유..",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202612100120567402&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 294,
+      "rank": 14,
+      "channel": "초구딱"
+    },
+    {
+      "title": "퐁퐁남들이 보면 맛잇다고 댓글달리는 식단",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202612100120567399&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 319,
+      "rank": 15,
+      "channel": "초구딱"
+    },
+    {
+      "title": "옵세션 여주인공",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202612100120567396&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 248,
+      "rank": 16,
+      "channel": "초구딱"
+    },
+    {
+      "title": "허리에 정말 안좋은 행위.jpg",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202612100120567390&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 1631,
+      "rank": 17,
+      "channel": "초구딱"
+    },
+    {
+      "title": "커리같은 선수 보다는 자모란트 같은 선수의 플레이가",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202612100120567378&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 127,
+      "rank": 18,
+      "channel": "초구딱"
+    },
+    {
+      "title": "이 중에 역대 누적 위상 영향력 커리어 등등 탑3는 누구죠?",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202612100120567366&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 98,
+      "rank": 19,
+      "channel": "초구딱"
+    },
+    {
+      "title": "네이버페이 231원 (신속히 받으세요)",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202612100120567363&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 213,
+      "rank": 20,
+      "channel": "초구딱"
+    },
+    {
+      "title": "중국집가면 짜장면이나 짬뽕보다",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202612100120567360&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 351,
+      "rank": 21,
+      "channel": "초구딱"
+    },
+    {
+      "title": "리오넬 메시 바비 인형",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202612100120567357&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 363,
+      "rank": 22,
+      "channel": "초구딱"
+    },
+    {
+      "title": "옵세션 봤는데",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202612100120567354&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 254,
+      "rank": 23,
+      "channel": "초구딱"
+    },
+    {
+      "title": "21살에 창업한 여사장",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202612100120567351&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 1736,
+      "rank": 24,
+      "channel": "초구딱"
+    },
+    {
+      "title": "현건은 메가 빨리 퇴출하지 않으면 이면계약 의심 사게 됨.",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202612100120567345&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 185,
+      "rank": 25,
+      "channel": "초구딱"
+    },
+    {
+      "title": "결혼 생각이   없어진 이유",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202612100120567342&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 373,
+      "rank": 26,
+      "channel": "초구딱"
+    },
+    {
+      "title": "미국 조시 홀리 의원...미국 전역에서 AI 데이터센터 신규 건설을 1년간 금지법안",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202612100120567339&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 255,
+      "rank": 27,
+      "channel": "초구딱"
+    },
+    {
+      "title": "수지 유퀴즈 스틸컷....jpg",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202612100120567336&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 795,
+      "rank": 28,
+      "channel": "초구딱"
+    },
+    {
+      "title": "박진영처럼 인생에서 해볼거 다 해보고",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202612100120567333&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 347,
+      "rank": 29,
+      "channel": "초구딱"
+    },
+    {
+      "title": "[식품][2,480원]크라운산도 딸기, 161g, 2개",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202612100120567327&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 175,
+      "rank": 30,
+      "channel": "초구딱"
     }
   ],
   "channels": {
@@ -561,15 +831,15 @@
         {
           "title": "\"합격이랑 형제였다고?\" 놀라운 연예계 가족 TOP10",
           "angle_type": "가족·혈연",
-          "article_count": 12,
+          "article_count": 10,
           "source_article": "“아버지가 자꾸 만져” 여고생 딸 성추행 고백에 어머니 반응 ‘충격’ (이호선 상담소)",
           "source_url": "https://m.entertain.naver.com/article/609/0001195568",
           "source_name": "엔터 많이 본 뉴스",
           "related_names": [
             "합격",
             "성동일",
-            "아들",
             "성빈",
+            "아들",
             "성균관"
           ],
           "template": "동갑내기",
@@ -594,19 +864,19 @@
         {
           "title": "\"숨은 부자였다고?\" 연예인 자산 서열 TOP10",
           "angle_type": "자산·몸값",
-          "article_count": 5,
-          "source_article": "\"집값 15억→7억원, 파멸적 하락\" 내년 100% 폭락?...전망 나온 이유",
-          "source_url": "https://n.news.naver.com/article/008/0005452959?ntype=RANKING",
+          "article_count": 4,
+          "source_article": "조진웅이 100억?…'시그널2' 위약금에 변호사 '뜻밖의 전망'",
+          "source_url": "https://n.news.naver.com/article/015/0005363986?ntype=RANKING",
           "source_name": "[폴백] 스포츠 랭킹",
           "related_names": [
-            "집값",
-            "억원",
-            "파멸적",
-            "하락",
-            "내년"
+            "조진웅",
+            "시그널",
+            "위약금",
+            "변호사",
+            "뜻밖의"
           ],
           "template": "자산 서열",
-          "score": 7.0,
+          "score": 6.5,
           "dup_check": {
             "is_duplicate": false,
             "status": "통과",
@@ -625,18 +895,18 @@
           "channel": "정보주는하마"
         },
         {
-          "title": "\"이용규까지 이럴 줄은...\" 올해 팬들 분노 터진 스타 TOP10",
+          "title": "\"올해 대체 무슨 일이\" 팬들 충격 받은 스타 TOP10",
           "angle_type": "논란·사건",
-          "article_count": 4,
+          "article_count": 2,
           "source_article": "이용규 '음주운전 징역 구형'인데…♥유하나, 같은 날 맥주 건배 '도마 위'",
           "source_url": "https://m.entertain.naver.com/article/076/0004473879",
           "source_name": "엔터 많이 본 뉴스",
           "related_names": [
             "이용규",
             "음주운",
-            "유하나",
             "징역",
-            "구형"
+            "구형",
+            "인데"
           ],
           "template": "논란 집합",
           "score": 6.5,
@@ -658,16 +928,16 @@
           "channel": "정보주는하마"
         },
         {
-          "title": "\"유하나, 대체 무슨 일이?\" 유하나 관련 이슈 총정리",
-          "angle_type": "👤 유하나",
-          "article_count": 3,
-          "source_article": "이용규 '음주운전 징역 구형'인데…♥유하나, 같은 날 맥주 건배 '도마 위'",
-          "source_url": "https://m.entertain.naver.com/article/076/0004473879",
+          "title": "\"성동일\" 관련 화제 스타 TOP10",
+          "angle_type": "👤 성동일",
+          "article_count": 5,
+          "source_article": "‘성균관대 무용 합격’ 성동일 딸 성빈, 온몸이 근육으로 갈라졌다…피나는 노력 인증",
+          "source_url": "https://m.entertain.naver.com/article/609/0001195753",
           "source_name": "엔터 많이 본 뉴스",
           "related_names": [
-            "유하나"
+            "성동일"
           ],
-          "template": "논란 집합",
+          "template": "인맥",
           "score": 6.5,
           "dup_check": {
             "is_duplicate": false,
@@ -679,24 +949,24 @@
           "table": {
             "headers": [
               "이름",
-              "소속·직업",
-              "논란 내용",
+              "분류",
+              "이슈 내용",
               "현재 상황"
             ]
           },
           "channel": "정보주는하마"
         },
         {
-          "title": "\"음주운, 대체 무슨 일이?\" 음주운 관련 이슈 총정리",
-          "angle_type": "👤 음주운",
-          "article_count": 3,
-          "source_article": "이용규 '음주운전 징역 구형'인데…♥유하나, 같은 날 맥주 건배 '도마 위'",
-          "source_url": "https://m.entertain.naver.com/article/076/0004473879",
-          "source_name": "엔터 많이 본 뉴스",
+          "title": "\"한준호\" 관련 화제 스타 TOP10",
+          "angle_type": "👤 한준호",
+          "article_count": 5,
+          "source_article": "한준호, MBC 16년 선배에 \"예의를 갖춰\"…김장겸 소환한 황당한 그날",
+          "source_url": "https://n.news.naver.com/article/015/0005363969?ntype=RANKING",
+          "source_name": "[폴백] 스포츠 랭킹",
           "related_names": [
-            "음주운"
+            "한준호"
           ],
-          "template": "논란 집합",
+          "template": "인맥",
           "score": 6.5,
           "dup_check": {
             "is_duplicate": false,
@@ -708,87 +978,25 @@
           "table": {
             "headers": [
               "이름",
-              "소속·직업",
-              "논란 내용",
+              "분류",
+              "이슈 내용",
               "현재 상황"
             ]
           },
           "channel": "정보주는하마"
         },
         {
-          "title": "\"결혼 결혼 상대가 누구?\" 화제의 결혼 발표 스타 TOP10",
-          "angle_type": "결혼·이혼",
-          "article_count": 4,
-          "source_article": "이은지, 웨딩 사진 깜짝 공개했다…열애설 없이 결혼하나 했더니 \"유튜브 보러 오세요\"",
-          "source_url": "https://m.entertain.naver.com/article/312/0000788144",
-          "source_name": "엔터 많이 본 뉴스",
-          "related_names": [
-            "결혼",
-            "개월",
-            "이은지",
-            "웨딩",
-            "깜짝"
-          ],
-          "template": "결혼 화제",
-          "score": 6.3,
-          "dup_check": {
-            "is_duplicate": false,
-            "status": "통과",
-            "matched_title": "",
-            "matched_views": 0,
-            "reason": ""
-          },
-          "table": {
-            "headers": [
-              "이름",
-              "배우자",
-              "결혼 시점",
-              "화제 포인트"
-            ]
-          },
-          "channel": "정보주는하마"
-        },
-        {
-          "title": "\"아들 결혼설?\" 아들 연애사 총정리",
-          "angle_type": "👤 아들",
-          "article_count": 4,
-          "source_article": "‘아침마당’ 언어장애 극복 故 정성인 비보 6년만 알려졌다‥父 가수 데뷔 “아들 꿈 이룰 것”",
-          "source_url": "https://m.entertain.naver.com/article/609/0001195604",
-          "source_name": "엔터 많이 본 뉴스",
-          "related_names": [
-            "아들"
-          ],
-          "template": "결혼 화제",
-          "score": 6.3,
-          "dup_check": {
-            "is_duplicate": false,
-            "status": "통과",
-            "matched_title": "",
-            "matched_views": 0,
-            "reason": ""
-          },
-          "table": {
-            "headers": [
-              "이름",
-              "배우자",
-              "결혼 시점",
-              "화제 포인트"
-            ]
-          },
-          "channel": "정보주는하마"
-        },
-        {
-          "title": "\"개월 결혼설?\" 개월 연애사 총정리",
-          "angle_type": "👤 개월",
+          "title": "\"전문가 자산이 얼마?\" 전문가급 자산가 스타 TOP10",
+          "angle_type": "👤 전문가",
           "article_count": 3,
-          "source_article": "故이호재 영면 하루 지났는데..'90세' 현역 최고령 배우 신구, 7개월 전 공식석상 보니 '건강 걱정'",
-          "source_url": "https://m.entertain.naver.com/article/109/0005651338",
-          "source_name": "엔터 많이 본 뉴스",
+          "source_article": "“삼전닉스, 지금은 꽉 붙들어야?”…전문가가 꼽은 매도 시점은",
+          "source_url": "https://n.news.naver.com/article/018/0006423050?ntype=RANKING",
+          "source_name": "[폴백] 스포츠 랭킹",
           "related_names": [
-            "개월"
+            "전문가"
           ],
-          "template": "결혼 화제",
-          "score": 6.3,
+          "template": "자산 서열",
+          "score": 6.5,
           "dup_check": {
             "is_duplicate": false,
             "status": "통과",
@@ -799,42 +1007,9 @@
           "table": {
             "headers": [
               "이름",
-              "배우자",
-              "결혼 시점",
-              "화제 포인트"
-            ]
-          },
-          "channel": "정보주는하마"
-        },
-        {
-          "title": "\"죽을 고비 넘기고 돌아왔다\" 투병 이겨낸 스타 TOP10",
-          "angle_type": "투병·건강",
-          "article_count": 4,
-          "source_article": "\"개소리하고 계세요\" 中 출신 닝닝, 美서 사망한 중국계 '국적 운운' 악플에 분노",
-          "source_url": "https://m.entertain.naver.com/article/076/0004473853",
-          "source_name": "엔터 많이 본 뉴스",
-          "related_names": [
-            "사망",
-            "개소리",
-            "하고",
-            "계세요",
-            "출신"
-          ],
-          "template": "투병 극복",
-          "score": 6.0,
-          "dup_check": {
-            "is_duplicate": false,
-            "status": "통과",
-            "matched_title": "",
-            "matched_views": 0,
-            "reason": ""
-          },
-          "table": {
-            "headers": [
-              "이름",
-              "투병 질환",
-              "공백기",
-              "복귀 작품"
+              "주요 수입원",
+              "추정 자산",
+              "자산 특이점"
             ]
           },
           "channel": "정보주는하마"
@@ -869,43 +1044,14 @@
           "channel": "정보주는하마"
         },
         {
-          "title": "\"성동일\" 관련 화제 스타 TOP10",
-          "angle_type": "👤 성동일",
+          "title": "\"아들\" 관련 화제 스타 TOP10",
+          "angle_type": "👤 아들",
           "article_count": 4,
-          "source_article": "‘성균관대 무용 합격’ 성동일 딸 성빈, 온몸이 근육으로 갈라졌다…피나는 노력 인증",
-          "source_url": "https://m.entertain.naver.com/article/609/0001195753",
+          "source_article": "이종혁 아들 준수 0표에 당황…“우리 집안에서 0표가 없었어” ('내새끼의연애3')",
+          "source_url": "https://m.entertain.naver.com/article/445/0000497444",
           "source_name": "엔터 많이 본 뉴스",
           "related_names": [
-            "성동일"
-          ],
-          "template": "인맥",
-          "score": 6.0,
-          "dup_check": {
-            "is_duplicate": false,
-            "status": "통과",
-            "matched_title": "",
-            "matched_views": 0,
-            "reason": ""
-          },
-          "table": {
-            "headers": [
-              "이름",
-              "분류",
-              "이슈 내용",
-              "현재 상황"
-            ]
-          },
-          "channel": "정보주는하마"
-        },
-        {
-          "title": "\"위기\" 관련 화제 스타 TOP10",
-          "angle_type": "👤 위기",
-          "article_count": 3,
-          "source_article": "“1회 보다 말았다” “완전 속았다” 결국 14%→4% 시청률 ‘추락’…망할 위기",
-          "source_url": "https://m.entertain.naver.com/article/112/0003815523",
-          "source_name": "엔터 많이 본 뉴스",
-          "related_names": [
-            "위기"
+            "아들"
           ],
           "template": "인맥",
           "score": 6.0,
@@ -956,14 +1102,14 @@
           "channel": "정보주는하마"
         },
         {
-          "title": "\"만원\" 관련 화제 스타 TOP10",
-          "angle_type": "👤 만원",
+          "title": "\"강경준\" 관련 화제 스타 TOP10",
+          "angle_type": "👤 강경준",
           "article_count": 3,
-          "source_article": "송혜교, 매일 바르는 크림 220만원+로션 115만원..총합 470만원 스킨케어 루틴에 '입이 쩍'",
-          "source_url": "https://m.entertain.naver.com/article/076/0004473836",
+          "source_article": "장신영 子, '불륜 의혹' 강경준 아닌 '친부 성' 따랐다..대학 합격증에 '위정안' 눈길",
+          "source_url": "https://m.entertain.naver.com/article/109/0005651571",
           "source_name": "엔터 많이 본 뉴스",
           "related_names": [
-            "만원"
+            "강경준"
           ],
           "template": "인맥",
           "score": 6.0,
@@ -985,43 +1131,14 @@
           "channel": "정보주는하마"
         },
         {
-          "title": "\"사망, 대체 무슨 일이?\" 사망 관련 이슈 총정리",
-          "angle_type": "👤 사망",
+          "title": "\"장신영\" 관련 화제 스타 TOP10",
+          "angle_type": "👤 장신영",
           "article_count": 3,
-          "source_article": "트럼프, ‘뉴욕 중국인 폭행 사망’ 12살 가해자에 “짐승... 더 큰 대가 치러야”",
-          "source_url": "https://n.news.naver.com/article/023/0004014320?ntype=RANKING",
-          "source_name": "[폴백] 스포츠 랭킹",
+          "source_article": "장신영 子, '불륜 의혹' 강경준 아닌 '친부 성' 따랐다..대학 합격증에 '위정안' 눈길",
+          "source_url": "https://m.entertain.naver.com/article/109/0005651571",
+          "source_name": "엔터 많이 본 뉴스",
           "related_names": [
-            "사망"
-          ],
-          "template": "논란 집합",
-          "score": 6.0,
-          "dup_check": {
-            "is_duplicate": false,
-            "status": "통과",
-            "matched_title": "",
-            "matched_views": 0,
-            "reason": ""
-          },
-          "table": {
-            "headers": [
-              "이름",
-              "소속·직업",
-              "논란 내용",
-              "현재 상황"
-            ]
-          },
-          "channel": "정보주는하마"
-        },
-        {
-          "title": "\"한준호\" 관련 화제 스타 TOP10",
-          "angle_type": "👤 한준호",
-          "article_count": 3,
-          "source_article": "시민단체 “한준호 사퇴하라... 양치기 소년에게 국가안전 못 맡겨”",
-          "source_url": "https://n.news.naver.com/article/023/0004014375?ntype=RANKING",
-          "source_name": "[폴백] 스포츠 랭킹",
-          "related_names": [
-            "한준호"
+            "장신영"
           ],
           "template": "인맥",
           "score": 6.0,
@@ -1043,14 +1160,14 @@
           "channel": "정보주는하마"
         },
         {
-          "title": "\"조희대\" 관련 화제 스타 TOP10",
-          "angle_type": "👤 조희대",
+          "title": "\"유보\" 관련 화제 스타 TOP10",
+          "angle_type": "👤 유보",
           "article_count": 3,
-          "source_article": "법원공무원노조 “조희대 대법원장 사퇴해야”",
-          "source_url": "https://n.news.naver.com/article/023/0004014374?ntype=RANKING",
+          "source_article": "철도파업 유보…코레일 노사, 교섭서 잠정합의",
+          "source_url": "https://n.news.naver.com/article/057/0001981975?ntype=RANKING",
           "source_name": "[폴백] 스포츠 랭킹",
           "related_names": [
-            "조희대"
+            "유보"
           ],
           "template": "인맥",
           "score": 6.0,
@@ -1072,20 +1189,278 @@
           "channel": "정보주는하마"
         },
         {
-          "title": "\"그때 그 사람, 지금은?\" 근황 궁금한 스타 TOP10",
-          "angle_type": "복귀·근황",
+          "title": "\"노사\" 관련 화제 스타 TOP10",
+          "angle_type": "👤 노사",
+          "article_count": 3,
+          "source_article": "철도파업 유보…코레일 노사, 교섭서 잠정합의",
+          "source_url": "https://n.news.naver.com/article/057/0001981975?ntype=RANKING",
+          "source_name": "[폴백] 스포츠 랭킹",
+          "related_names": [
+            "노사"
+          ],
+          "template": "인맥",
+          "score": 6.0,
+          "dup_check": {
+            "is_duplicate": false,
+            "status": "통과",
+            "matched_title": "",
+            "matched_views": 0,
+            "reason": ""
+          },
+          "table": {
+            "headers": [
+              "이름",
+              "분류",
+              "이슈 내용",
+              "현재 상황"
+            ]
+          },
+          "channel": "정보주는하마"
+        },
+        {
+          "title": "\"남편이 누구길래 난리?\" 화제의 결혼 스타 TOP10",
+          "angle_type": "결혼·이혼",
           "article_count": 2,
-          "source_article": "'나솔' 22기 돌싱 현숙, 16기 광수 결별 후 근황…\"너무 행복한 나날\"",
-          "source_url": "https://m.entertain.naver.com/article/415/0000054681",
+          "source_article": "이은지, 웨딩 사진 깜짝 공개했다…열애설 없이 결혼하나 했더니 \"유튜브 보러 오세요\"",
+          "source_url": "https://m.entertain.naver.com/article/312/0000788144",
           "source_name": "엔터 많이 본 뉴스",
           "related_names": [
-            "나솔",
-            "돌싱",
-            "현숙",
-            "광수",
-            "결별"
+            "이은지",
+            "웨딩",
+            "깜짝",
+            "공개했",
+            "열애설"
           ],
-          "template": "장기 공백 복귀",
+          "template": "결혼 화제",
+          "score": 5.8,
+          "dup_check": {
+            "is_duplicate": false,
+            "status": "재활용 가능",
+            "matched_title": "\"남편 누구길래 난리였나?\" 역대 걸그룹 화제의 결혼 TOP10 #연예인 #연예계소식",
+            "matched_views": 720727,
+            "reason": "검증됨 720,727회 · 242일 경과"
+          },
+          "table": {
+            "headers": [
+              "이름",
+              "배우자",
+              "결혼 시점",
+              "화제 포인트"
+            ]
+          },
+          "channel": "정보주는하마"
+        }
+      ],
+      "keyword_freq": [
+        [
+          "합격",
+          5
+        ],
+        [
+          "성동일",
+          5
+        ],
+        [
+          "한준호",
+          5
+        ],
+        [
+          "성빈",
+          4
+        ],
+        [
+          "아들",
+          4
+        ],
+        [
+          "성균관대",
+          3
+        ],
+        [
+          "강경준",
+          3
+        ],
+        [
+          "장신영",
+          3
+        ],
+        [
+          "유보",
+          3
+        ],
+        [
+          "노사",
+          3
+        ],
+        [
+          "웨딩",
+          2
+        ],
+        [
+          "부부",
+          2
+        ],
+        [
+          "세금",
+          2
+        ],
+        [
+          "개월",
+          2
+        ],
+        [
+          "신구",
+          2
+        ],
+        [
+          "성난",
+          2
+        ],
+        [
+          "합격증에",
+          2
+        ],
+        [
+          "따랐다",
+          2
+        ],
+        [
+          "위정안",
+          2
+        ],
+        [
+          "첫째",
+          2
+        ]
+      ],
+      "name_freq": [
+        [
+          "합격",
+          5
+        ],
+        [
+          "성동일",
+          5
+        ],
+        [
+          "한준호",
+          5
+        ],
+        [
+          "성빈",
+          4
+        ],
+        [
+          "아들",
+          4
+        ],
+        [
+          "성균관",
+          3
+        ],
+        [
+          "강경준",
+          3
+        ],
+        [
+          "장신영",
+          3
+        ],
+        [
+          "유보",
+          3
+        ],
+        [
+          "노사",
+          3
+        ],
+        [
+          "전문가",
+          3
+        ],
+        [
+          "웨딩",
+          2
+        ],
+        [
+          "부부",
+          2
+        ],
+        [
+          "세금",
+          2
+        ],
+        [
+          "개월",
+          2
+        ]
+      ],
+      "angle_scores": [
+        [
+          "자산·몸값",
+          4
+        ],
+        [
+          "논란·사건",
+          2
+        ],
+        [
+          "결혼·이혼",
+          2
+        ],
+        [
+          "가족·혈연",
+          10
+        ]
+      ]
+    },
+    "초구딱": {
+      "article_count": 30,
+      "topics": [
+        {
+          "title": "\"안내\" 관련 화제 스타 TOP10",
+          "angle_type": "👤 안내",
+          "article_count": 3,
+          "source_article": "[필독] 뉴스저작물 인용 관련 유의사항 및 가이드 안내",
+          "source_url": "https://mlbpark.donga.com/mp/b.php?p=1&b=notice&id=202508070000001926",
+          "source_name": "MLB파크 불펜",
+          "related_names": [
+            "안내"
+          ],
+          "template": "인맥",
+          "score": 6.0,
+          "dup_check": {
+            "is_duplicate": false,
+            "status": "통과",
+            "matched_title": "",
+            "matched_views": 0,
+            "reason": ""
+          },
+          "table": {
+            "headers": [
+              "이름",
+              "분류",
+              "이슈 내용",
+              "현재 상황"
+            ]
+          },
+          "channel": "초구딱"
+        },
+        {
+          "title": "\"이 기록은 못 깬다\" 역대급 스포츠 기록 TOP10",
+          "angle_type": "스포츠",
+          "article_count": 2,
+          "source_article": "커리같은 선수 보다는 자모란트 같은 선수의 플레이가",
+          "source_url": "https://mlbpark.donga.com/mp/b.php?id=202612100120567378&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+          "source_name": "MLB파크 불펜",
+          "related_names": [
+            "선수명",
+            "바로가",
+            "업데이",
+            "커리같",
+            "선수"
+          ],
+          "template": "스포츠 기록",
           "score": 5.8,
           "dup_check": {
             "is_duplicate": false,
@@ -1096,207 +1471,164 @@
           },
           "table": {
             "headers": [
-              "이름",
-              "공백 기간",
-              "공백 사유",
-              "복귀 작품"
+              "선수",
+              "소속팀",
+              "기록 내용",
+              "기록 가치"
             ]
           },
-          "channel": "정보주는하마"
+          "channel": "초구딱"
         }
       ],
       "keyword_freq": [
         [
-          "합격",
-          6
-        ],
-        [
-          "성동일",
-          4
-        ],
-        [
-          "성빈",
-          4
-        ],
-        [
-          "아들",
-          4
-        ],
-        [
-          "위기",
+          "안내",
           3
         ],
         [
-          "성균관대",
-          3
-        ],
-        [
-          "개월",
-          3
-        ],
-        [
-          "유하나",
-          3
-        ],
-        [
-          "이용규",
-          3
-        ],
-        [
-          "음주운전",
-          3
-        ],
-        [
-          "만원",
-          3
-        ],
-        [
-          "사망",
-          3
-        ],
-        [
-          "한준호",
-          3
-        ],
-        [
-          "조희대",
-          3
-        ],
-        [
-          "웨딩",
+          "업데이트",
           2
         ],
         [
-          "반응",
+          "조치",
           2
         ],
         [
-          "피나는",
+          "커리어",
           2
         ],
         [
-          "노력",
+          "위상",
           2
         ],
         [
-          "성대",
+          "누적",
           2
         ],
         [
-          "지났는데",
+          "중에",
           2
+        ],
+        [
+          "영향력",
+          2
+        ],
+        [
+          "등등",
+          2
+        ],
+        [
+          "옵세션",
+          2
+        ],
+        [
+          "말머리",
+          1
+        ],
+        [
+          "사항",
+          1
+        ],
+        [
+          "처리",
+          1
+        ],
+        [
+          "시행",
+          1
+        ],
+        [
+          "위반",
+          1
+        ],
+        [
+          "향후",
+          1
+        ],
+        [
+          "인용",
+          1
+        ],
+        [
+          "뉴스저작물",
+          1
+        ],
+        [
+          "가이드",
+          1
+        ],
+        [
+          "필독",
+          1
         ]
       ],
       "name_freq": [
         [
-          "합격",
-          6
-        ],
-        [
-          "성빈",
-          4
-        ],
-        [
-          "성동일",
-          4
-        ],
-        [
-          "아들",
-          4
-        ],
-        [
-          "위기",
+          "안내",
           3
         ],
         [
-          "성균관",
-          3
+          "조치",
+          2
         ],
         [
-          "개월",
-          3
+          "업데이",
+          2
         ],
         [
-          "유하나",
-          3
+          "커리어",
+          2
         ],
         [
-          "이용규",
-          3
+          "위상",
+          2
         ],
         [
-          "음주운",
-          3
+          "누적",
+          2
         ],
         [
-          "만원",
-          3
+          "중에",
+          2
         ],
         [
-          "사망",
-          3
+          "영향력",
+          2
         ],
         [
-          "한준호",
-          3
+          "등등",
+          2
         ],
         [
-          "조희대",
-          3
+          "중국집",
+          2
         ],
         [
-          "웨딩",
+          "옵세션",
           2
         ]
       ],
       "angle_scores": [
         [
-          "자산·몸값",
-          5
-        ],
-        [
-          "논란·사건",
-          4
-        ],
-        [
-          "결혼·이혼",
-          4
-        ],
-        [
-          "복귀·근황",
+          "스포츠",
           2
-        ],
-        [
-          "투병·건강",
-          4
-        ],
-        [
-          "가족·혈연",
-          12
         ]
       ]
-    },
-    "초구딱": {
-      "article_count": 0,
-      "topics": [],
-      "keyword_freq": [],
-      "name_freq": [],
-      "angle_scores": []
     }
   },
   "topics": [
     {
       "title": "\"합격이랑 형제였다고?\" 놀라운 연예계 가족 TOP10",
       "angle_type": "가족·혈연",
-      "article_count": 12,
+      "article_count": 10,
       "source_article": "“아버지가 자꾸 만져” 여고생 딸 성추행 고백에 어머니 반응 ‘충격’ (이호선 상담소)",
       "source_url": "https://m.entertain.naver.com/article/609/0001195568",
       "source_name": "엔터 많이 본 뉴스",
       "related_names": [
         "합격",
         "성동일",
-        "아들",
         "성빈",
+        "아들",
         "성균관"
       ],
       "template": "동갑내기",
@@ -1321,19 +1653,19 @@
     {
       "title": "\"숨은 부자였다고?\" 연예인 자산 서열 TOP10",
       "angle_type": "자산·몸값",
-      "article_count": 5,
-      "source_article": "\"집값 15억→7억원, 파멸적 하락\" 내년 100% 폭락?...전망 나온 이유",
-      "source_url": "https://n.news.naver.com/article/008/0005452959?ntype=RANKING",
+      "article_count": 4,
+      "source_article": "조진웅이 100억?…'시그널2' 위약금에 변호사 '뜻밖의 전망'",
+      "source_url": "https://n.news.naver.com/article/015/0005363986?ntype=RANKING",
       "source_name": "[폴백] 스포츠 랭킹",
       "related_names": [
-        "집값",
-        "억원",
-        "파멸적",
-        "하락",
-        "내년"
+        "조진웅",
+        "시그널",
+        "위약금",
+        "변호사",
+        "뜻밖의"
       ],
       "template": "자산 서열",
-      "score": 7.0,
+      "score": 6.5,
       "dup_check": {
         "is_duplicate": false,
         "status": "통과",
@@ -1352,18 +1684,18 @@
       "channel": "정보주는하마"
     },
     {
-      "title": "\"이용규까지 이럴 줄은...\" 올해 팬들 분노 터진 스타 TOP10",
+      "title": "\"올해 대체 무슨 일이\" 팬들 충격 받은 스타 TOP10",
       "angle_type": "논란·사건",
-      "article_count": 4,
+      "article_count": 2,
       "source_article": "이용규 '음주운전 징역 구형'인데…♥유하나, 같은 날 맥주 건배 '도마 위'",
       "source_url": "https://m.entertain.naver.com/article/076/0004473879",
       "source_name": "엔터 많이 본 뉴스",
       "related_names": [
         "이용규",
         "음주운",
-        "유하나",
         "징역",
-        "구형"
+        "구형",
+        "인데"
       ],
       "template": "논란 집합",
       "score": 6.5,
@@ -1385,16 +1717,16 @@
       "channel": "정보주는하마"
     },
     {
-      "title": "\"유하나, 대체 무슨 일이?\" 유하나 관련 이슈 총정리",
-      "angle_type": "👤 유하나",
-      "article_count": 3,
-      "source_article": "이용규 '음주운전 징역 구형'인데…♥유하나, 같은 날 맥주 건배 '도마 위'",
-      "source_url": "https://m.entertain.naver.com/article/076/0004473879",
+      "title": "\"성동일\" 관련 화제 스타 TOP10",
+      "angle_type": "👤 성동일",
+      "article_count": 5,
+      "source_article": "‘성균관대 무용 합격’ 성동일 딸 성빈, 온몸이 근육으로 갈라졌다…피나는 노력 인증",
+      "source_url": "https://m.entertain.naver.com/article/609/0001195753",
       "source_name": "엔터 많이 본 뉴스",
       "related_names": [
-        "유하나"
+        "성동일"
       ],
-      "template": "논란 집합",
+      "template": "인맥",
       "score": 6.5,
       "dup_check": {
         "is_duplicate": false,
@@ -1406,24 +1738,24 @@
       "table": {
         "headers": [
           "이름",
-          "소속·직업",
-          "논란 내용",
+          "분류",
+          "이슈 내용",
           "현재 상황"
         ]
       },
       "channel": "정보주는하마"
     },
     {
-      "title": "\"음주운, 대체 무슨 일이?\" 음주운 관련 이슈 총정리",
-      "angle_type": "👤 음주운",
-      "article_count": 3,
-      "source_article": "이용규 '음주운전 징역 구형'인데…♥유하나, 같은 날 맥주 건배 '도마 위'",
-      "source_url": "https://m.entertain.naver.com/article/076/0004473879",
-      "source_name": "엔터 많이 본 뉴스",
+      "title": "\"한준호\" 관련 화제 스타 TOP10",
+      "angle_type": "👤 한준호",
+      "article_count": 5,
+      "source_article": "한준호, MBC 16년 선배에 \"예의를 갖춰\"…김장겸 소환한 황당한 그날",
+      "source_url": "https://n.news.naver.com/article/015/0005363969?ntype=RANKING",
+      "source_name": "[폴백] 스포츠 랭킹",
       "related_names": [
-        "음주운"
+        "한준호"
       ],
-      "template": "논란 집합",
+      "template": "인맥",
       "score": 6.5,
       "dup_check": {
         "is_duplicate": false,
@@ -1435,87 +1767,25 @@
       "table": {
         "headers": [
           "이름",
-          "소속·직업",
-          "논란 내용",
+          "분류",
+          "이슈 내용",
           "현재 상황"
         ]
       },
       "channel": "정보주는하마"
     },
     {
-      "title": "\"결혼 결혼 상대가 누구?\" 화제의 결혼 발표 스타 TOP10",
-      "angle_type": "결혼·이혼",
-      "article_count": 4,
-      "source_article": "이은지, 웨딩 사진 깜짝 공개했다…열애설 없이 결혼하나 했더니 \"유튜브 보러 오세요\"",
-      "source_url": "https://m.entertain.naver.com/article/312/0000788144",
-      "source_name": "엔터 많이 본 뉴스",
-      "related_names": [
-        "결혼",
-        "개월",
-        "이은지",
-        "웨딩",
-        "깜짝"
-      ],
-      "template": "결혼 화제",
-      "score": 6.3,
-      "dup_check": {
-        "is_duplicate": false,
-        "status": "통과",
-        "matched_title": "",
-        "matched_views": 0,
-        "reason": ""
-      },
-      "table": {
-        "headers": [
-          "이름",
-          "배우자",
-          "결혼 시점",
-          "화제 포인트"
-        ]
-      },
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "\"아들 결혼설?\" 아들 연애사 총정리",
-      "angle_type": "👤 아들",
-      "article_count": 4,
-      "source_article": "‘아침마당’ 언어장애 극복 故 정성인 비보 6년만 알려졌다‥父 가수 데뷔 “아들 꿈 이룰 것”",
-      "source_url": "https://m.entertain.naver.com/article/609/0001195604",
-      "source_name": "엔터 많이 본 뉴스",
-      "related_names": [
-        "아들"
-      ],
-      "template": "결혼 화제",
-      "score": 6.3,
-      "dup_check": {
-        "is_duplicate": false,
-        "status": "통과",
-        "matched_title": "",
-        "matched_views": 0,
-        "reason": ""
-      },
-      "table": {
-        "headers": [
-          "이름",
-          "배우자",
-          "결혼 시점",
-          "화제 포인트"
-        ]
-      },
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "\"개월 결혼설?\" 개월 연애사 총정리",
-      "angle_type": "👤 개월",
+      "title": "\"전문가 자산이 얼마?\" 전문가급 자산가 스타 TOP10",
+      "angle_type": "👤 전문가",
       "article_count": 3,
-      "source_article": "故이호재 영면 하루 지났는데..'90세' 현역 최고령 배우 신구, 7개월 전 공식석상 보니 '건강 걱정'",
-      "source_url": "https://m.entertain.naver.com/article/109/0005651338",
-      "source_name": "엔터 많이 본 뉴스",
+      "source_article": "“삼전닉스, 지금은 꽉 붙들어야?”…전문가가 꼽은 매도 시점은",
+      "source_url": "https://n.news.naver.com/article/018/0006423050?ntype=RANKING",
+      "source_name": "[폴백] 스포츠 랭킹",
       "related_names": [
-        "개월"
+        "전문가"
       ],
-      "template": "결혼 화제",
-      "score": 6.3,
+      "template": "자산 서열",
+      "score": 6.5,
       "dup_check": {
         "is_duplicate": false,
         "status": "통과",
@@ -1526,42 +1796,9 @@
       "table": {
         "headers": [
           "이름",
-          "배우자",
-          "결혼 시점",
-          "화제 포인트"
-        ]
-      },
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "\"죽을 고비 넘기고 돌아왔다\" 투병 이겨낸 스타 TOP10",
-      "angle_type": "투병·건강",
-      "article_count": 4,
-      "source_article": "\"개소리하고 계세요\" 中 출신 닝닝, 美서 사망한 중국계 '국적 운운' 악플에 분노",
-      "source_url": "https://m.entertain.naver.com/article/076/0004473853",
-      "source_name": "엔터 많이 본 뉴스",
-      "related_names": [
-        "사망",
-        "개소리",
-        "하고",
-        "계세요",
-        "출신"
-      ],
-      "template": "투병 극복",
-      "score": 6.0,
-      "dup_check": {
-        "is_duplicate": false,
-        "status": "통과",
-        "matched_title": "",
-        "matched_views": 0,
-        "reason": ""
-      },
-      "table": {
-        "headers": [
-          "이름",
-          "투병 질환",
-          "공백기",
-          "복귀 작품"
+          "주요 수입원",
+          "추정 자산",
+          "자산 특이점"
         ]
       },
       "channel": "정보주는하마"
@@ -1596,43 +1833,14 @@
       "channel": "정보주는하마"
     },
     {
-      "title": "\"성동일\" 관련 화제 스타 TOP10",
-      "angle_type": "👤 성동일",
+      "title": "\"아들\" 관련 화제 스타 TOP10",
+      "angle_type": "👤 아들",
       "article_count": 4,
-      "source_article": "‘성균관대 무용 합격’ 성동일 딸 성빈, 온몸이 근육으로 갈라졌다…피나는 노력 인증",
-      "source_url": "https://m.entertain.naver.com/article/609/0001195753",
+      "source_article": "이종혁 아들 준수 0표에 당황…“우리 집안에서 0표가 없었어” ('내새끼의연애3')",
+      "source_url": "https://m.entertain.naver.com/article/445/0000497444",
       "source_name": "엔터 많이 본 뉴스",
       "related_names": [
-        "성동일"
-      ],
-      "template": "인맥",
-      "score": 6.0,
-      "dup_check": {
-        "is_duplicate": false,
-        "status": "통과",
-        "matched_title": "",
-        "matched_views": 0,
-        "reason": ""
-      },
-      "table": {
-        "headers": [
-          "이름",
-          "분류",
-          "이슈 내용",
-          "현재 상황"
-        ]
-      },
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "\"위기\" 관련 화제 스타 TOP10",
-      "angle_type": "👤 위기",
-      "article_count": 3,
-      "source_article": "“1회 보다 말았다” “완전 속았다” 결국 14%→4% 시청률 ‘추락’…망할 위기",
-      "source_url": "https://m.entertain.naver.com/article/112/0003815523",
-      "source_name": "엔터 많이 본 뉴스",
-      "related_names": [
-        "위기"
+        "아들"
       ],
       "template": "인맥",
       "score": 6.0,
@@ -1683,14 +1891,14 @@
       "channel": "정보주는하마"
     },
     {
-      "title": "\"만원\" 관련 화제 스타 TOP10",
-      "angle_type": "👤 만원",
+      "title": "\"강경준\" 관련 화제 스타 TOP10",
+      "angle_type": "👤 강경준",
       "article_count": 3,
-      "source_article": "송혜교, 매일 바르는 크림 220만원+로션 115만원..총합 470만원 스킨케어 루틴에 '입이 쩍'",
-      "source_url": "https://m.entertain.naver.com/article/076/0004473836",
+      "source_article": "장신영 子, '불륜 의혹' 강경준 아닌 '친부 성' 따랐다..대학 합격증에 '위정안' 눈길",
+      "source_url": "https://m.entertain.naver.com/article/109/0005651571",
       "source_name": "엔터 많이 본 뉴스",
       "related_names": [
-        "만원"
+        "강경준"
       ],
       "template": "인맥",
       "score": 6.0,
@@ -1712,43 +1920,14 @@
       "channel": "정보주는하마"
     },
     {
-      "title": "\"사망, 대체 무슨 일이?\" 사망 관련 이슈 총정리",
-      "angle_type": "👤 사망",
+      "title": "\"장신영\" 관련 화제 스타 TOP10",
+      "angle_type": "👤 장신영",
       "article_count": 3,
-      "source_article": "트럼프, ‘뉴욕 중국인 폭행 사망’ 12살 가해자에 “짐승... 더 큰 대가 치러야”",
-      "source_url": "https://n.news.naver.com/article/023/0004014320?ntype=RANKING",
-      "source_name": "[폴백] 스포츠 랭킹",
+      "source_article": "장신영 子, '불륜 의혹' 강경준 아닌 '친부 성' 따랐다..대학 합격증에 '위정안' 눈길",
+      "source_url": "https://m.entertain.naver.com/article/109/0005651571",
+      "source_name": "엔터 많이 본 뉴스",
       "related_names": [
-        "사망"
-      ],
-      "template": "논란 집합",
-      "score": 6.0,
-      "dup_check": {
-        "is_duplicate": false,
-        "status": "통과",
-        "matched_title": "",
-        "matched_views": 0,
-        "reason": ""
-      },
-      "table": {
-        "headers": [
-          "이름",
-          "소속·직업",
-          "논란 내용",
-          "현재 상황"
-        ]
-      },
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "\"한준호\" 관련 화제 스타 TOP10",
-      "angle_type": "👤 한준호",
-      "article_count": 3,
-      "source_article": "시민단체 “한준호 사퇴하라... 양치기 소년에게 국가안전 못 맡겨”",
-      "source_url": "https://n.news.naver.com/article/023/0004014375?ntype=RANKING",
-      "source_name": "[폴백] 스포츠 랭킹",
-      "related_names": [
-        "한준호"
+        "장신영"
       ],
       "template": "인맥",
       "score": 6.0,
@@ -1770,14 +1949,14 @@
       "channel": "정보주는하마"
     },
     {
-      "title": "\"조희대\" 관련 화제 스타 TOP10",
-      "angle_type": "👤 조희대",
+      "title": "\"유보\" 관련 화제 스타 TOP10",
+      "angle_type": "👤 유보",
       "article_count": 3,
-      "source_article": "법원공무원노조 “조희대 대법원장 사퇴해야”",
-      "source_url": "https://n.news.naver.com/article/023/0004014374?ntype=RANKING",
+      "source_article": "철도파업 유보…코레일 노사, 교섭서 잠정합의",
+      "source_url": "https://n.news.naver.com/article/057/0001981975?ntype=RANKING",
       "source_name": "[폴백] 스포츠 랭킹",
       "related_names": [
-        "조희대"
+        "유보"
       ],
       "template": "인맥",
       "score": 6.0,
@@ -1799,20 +1978,111 @@
       "channel": "정보주는하마"
     },
     {
-      "title": "\"그때 그 사람, 지금은?\" 근황 궁금한 스타 TOP10",
-      "angle_type": "복귀·근황",
+      "title": "\"노사\" 관련 화제 스타 TOP10",
+      "angle_type": "👤 노사",
+      "article_count": 3,
+      "source_article": "철도파업 유보…코레일 노사, 교섭서 잠정합의",
+      "source_url": "https://n.news.naver.com/article/057/0001981975?ntype=RANKING",
+      "source_name": "[폴백] 스포츠 랭킹",
+      "related_names": [
+        "노사"
+      ],
+      "template": "인맥",
+      "score": 6.0,
+      "dup_check": {
+        "is_duplicate": false,
+        "status": "통과",
+        "matched_title": "",
+        "matched_views": 0,
+        "reason": ""
+      },
+      "table": {
+        "headers": [
+          "이름",
+          "분류",
+          "이슈 내용",
+          "현재 상황"
+        ]
+      },
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "\"남편이 누구길래 난리?\" 화제의 결혼 스타 TOP10",
+      "angle_type": "결혼·이혼",
       "article_count": 2,
-      "source_article": "'나솔' 22기 돌싱 현숙, 16기 광수 결별 후 근황…\"너무 행복한 나날\"",
-      "source_url": "https://m.entertain.naver.com/article/415/0000054681",
+      "source_article": "이은지, 웨딩 사진 깜짝 공개했다…열애설 없이 결혼하나 했더니 \"유튜브 보러 오세요\"",
+      "source_url": "https://m.entertain.naver.com/article/312/0000788144",
       "source_name": "엔터 많이 본 뉴스",
       "related_names": [
-        "나솔",
-        "돌싱",
-        "현숙",
-        "광수",
-        "결별"
+        "이은지",
+        "웨딩",
+        "깜짝",
+        "공개했",
+        "열애설"
       ],
-      "template": "장기 공백 복귀",
+      "template": "결혼 화제",
+      "score": 5.8,
+      "dup_check": {
+        "is_duplicate": false,
+        "status": "재활용 가능",
+        "matched_title": "\"남편 누구길래 난리였나?\" 역대 걸그룹 화제의 결혼 TOP10 #연예인 #연예계소식",
+        "matched_views": 720727,
+        "reason": "검증됨 720,727회 · 242일 경과"
+      },
+      "table": {
+        "headers": [
+          "이름",
+          "배우자",
+          "결혼 시점",
+          "화제 포인트"
+        ]
+      },
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "\"안내\" 관련 화제 스타 TOP10",
+      "angle_type": "👤 안내",
+      "article_count": 3,
+      "source_article": "[필독] 뉴스저작물 인용 관련 유의사항 및 가이드 안내",
+      "source_url": "https://mlbpark.donga.com/mp/b.php?p=1&b=notice&id=202508070000001926",
+      "source_name": "MLB파크 불펜",
+      "related_names": [
+        "안내"
+      ],
+      "template": "인맥",
+      "score": 6.0,
+      "dup_check": {
+        "is_duplicate": false,
+        "status": "통과",
+        "matched_title": "",
+        "matched_views": 0,
+        "reason": ""
+      },
+      "table": {
+        "headers": [
+          "이름",
+          "분류",
+          "이슈 내용",
+          "현재 상황"
+        ]
+      },
+      "channel": "초구딱"
+    },
+    {
+      "title": "\"이 기록은 못 깬다\" 역대급 스포츠 기록 TOP10",
+      "angle_type": "스포츠",
+      "article_count": 2,
+      "source_article": "커리같은 선수 보다는 자모란트 같은 선수의 플레이가",
+      "source_url": "https://mlbpark.donga.com/mp/b.php?id=202612100120567378&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source_name": "MLB파크 불펜",
+      "related_names": [
+        "선수명",
+        "바로가",
+        "업데이",
+        "커리같",
+        "선수"
+      ],
+      "template": "스포츠 기록",
       "score": 5.8,
       "dup_check": {
         "is_duplicate": false,
@@ -1823,28 +2093,28 @@
       },
       "table": {
         "headers": [
-          "이름",
-          "공백 기간",
-          "공백 사유",
-          "복귀 작품"
+          "선수",
+          "소속팀",
+          "기록 내용",
+          "기록 가치"
         ]
       },
-      "channel": "정보주는하마"
+      "channel": "초구딱"
     }
   ],
   "all_topics": [
     {
       "title": "\"합격이랑 형제였다고?\" 놀라운 연예계 가족 TOP10",
       "angle_type": "가족·혈연",
-      "article_count": 12,
+      "article_count": 10,
       "source_article": "“아버지가 자꾸 만져” 여고생 딸 성추행 고백에 어머니 반응 ‘충격’ (이호선 상담소)",
       "source_url": "https://m.entertain.naver.com/article/609/0001195568",
       "source_name": "엔터 많이 본 뉴스",
       "related_names": [
         "합격",
         "성동일",
-        "아들",
         "성빈",
+        "아들",
         "성균관"
       ],
       "template": "동갑내기",
@@ -1869,19 +2139,19 @@
     {
       "title": "\"숨은 부자였다고?\" 연예인 자산 서열 TOP10",
       "angle_type": "자산·몸값",
-      "article_count": 5,
-      "source_article": "\"집값 15억→7억원, 파멸적 하락\" 내년 100% 폭락?...전망 나온 이유",
-      "source_url": "https://n.news.naver.com/article/008/0005452959?ntype=RANKING",
+      "article_count": 4,
+      "source_article": "조진웅이 100억?…'시그널2' 위약금에 변호사 '뜻밖의 전망'",
+      "source_url": "https://n.news.naver.com/article/015/0005363986?ntype=RANKING",
       "source_name": "[폴백] 스포츠 랭킹",
       "related_names": [
-        "집값",
-        "억원",
-        "파멸적",
-        "하락",
-        "내년"
+        "조진웅",
+        "시그널",
+        "위약금",
+        "변호사",
+        "뜻밖의"
       ],
       "template": "자산 서열",
-      "score": 7.0,
+      "score": 6.5,
       "dup_check": {
         "is_duplicate": false,
         "status": "통과",
@@ -1900,18 +2170,18 @@
       "channel": "정보주는하마"
     },
     {
-      "title": "\"이용규까지 이럴 줄은...\" 올해 팬들 분노 터진 스타 TOP10",
+      "title": "\"올해 대체 무슨 일이\" 팬들 충격 받은 스타 TOP10",
       "angle_type": "논란·사건",
-      "article_count": 4,
+      "article_count": 2,
       "source_article": "이용규 '음주운전 징역 구형'인데…♥유하나, 같은 날 맥주 건배 '도마 위'",
       "source_url": "https://m.entertain.naver.com/article/076/0004473879",
       "source_name": "엔터 많이 본 뉴스",
       "related_names": [
         "이용규",
         "음주운",
-        "유하나",
         "징역",
-        "구형"
+        "구형",
+        "인데"
       ],
       "template": "논란 집합",
       "score": 6.5,
@@ -1933,16 +2203,16 @@
       "channel": "정보주는하마"
     },
     {
-      "title": "\"유하나, 대체 무슨 일이?\" 유하나 관련 이슈 총정리",
-      "angle_type": "👤 유하나",
-      "article_count": 3,
-      "source_article": "이용규 '음주운전 징역 구형'인데…♥유하나, 같은 날 맥주 건배 '도마 위'",
-      "source_url": "https://m.entertain.naver.com/article/076/0004473879",
+      "title": "\"성동일\" 관련 화제 스타 TOP10",
+      "angle_type": "👤 성동일",
+      "article_count": 5,
+      "source_article": "‘성균관대 무용 합격’ 성동일 딸 성빈, 온몸이 근육으로 갈라졌다…피나는 노력 인증",
+      "source_url": "https://m.entertain.naver.com/article/609/0001195753",
       "source_name": "엔터 많이 본 뉴스",
       "related_names": [
-        "유하나"
+        "성동일"
       ],
-      "template": "논란 집합",
+      "template": "인맥",
       "score": 6.5,
       "dup_check": {
         "is_duplicate": false,
@@ -1954,24 +2224,24 @@
       "table": {
         "headers": [
           "이름",
-          "소속·직업",
-          "논란 내용",
+          "분류",
+          "이슈 내용",
           "현재 상황"
         ]
       },
       "channel": "정보주는하마"
     },
     {
-      "title": "\"음주운, 대체 무슨 일이?\" 음주운 관련 이슈 총정리",
-      "angle_type": "👤 음주운",
-      "article_count": 3,
-      "source_article": "이용규 '음주운전 징역 구형'인데…♥유하나, 같은 날 맥주 건배 '도마 위'",
-      "source_url": "https://m.entertain.naver.com/article/076/0004473879",
-      "source_name": "엔터 많이 본 뉴스",
+      "title": "\"한준호\" 관련 화제 스타 TOP10",
+      "angle_type": "👤 한준호",
+      "article_count": 5,
+      "source_article": "한준호, MBC 16년 선배에 \"예의를 갖춰\"…김장겸 소환한 황당한 그날",
+      "source_url": "https://n.news.naver.com/article/015/0005363969?ntype=RANKING",
+      "source_name": "[폴백] 스포츠 랭킹",
       "related_names": [
-        "음주운"
+        "한준호"
       ],
-      "template": "논란 집합",
+      "template": "인맥",
       "score": 6.5,
       "dup_check": {
         "is_duplicate": false,
@@ -1983,87 +2253,25 @@
       "table": {
         "headers": [
           "이름",
-          "소속·직업",
-          "논란 내용",
+          "분류",
+          "이슈 내용",
           "현재 상황"
         ]
       },
       "channel": "정보주는하마"
     },
     {
-      "title": "\"결혼 결혼 상대가 누구?\" 화제의 결혼 발표 스타 TOP10",
-      "angle_type": "결혼·이혼",
-      "article_count": 4,
-      "source_article": "이은지, 웨딩 사진 깜짝 공개했다…열애설 없이 결혼하나 했더니 \"유튜브 보러 오세요\"",
-      "source_url": "https://m.entertain.naver.com/article/312/0000788144",
-      "source_name": "엔터 많이 본 뉴스",
-      "related_names": [
-        "결혼",
-        "개월",
-        "이은지",
-        "웨딩",
-        "깜짝"
-      ],
-      "template": "결혼 화제",
-      "score": 6.3,
-      "dup_check": {
-        "is_duplicate": false,
-        "status": "통과",
-        "matched_title": "",
-        "matched_views": 0,
-        "reason": ""
-      },
-      "table": {
-        "headers": [
-          "이름",
-          "배우자",
-          "결혼 시점",
-          "화제 포인트"
-        ]
-      },
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "\"아들 결혼설?\" 아들 연애사 총정리",
-      "angle_type": "👤 아들",
-      "article_count": 4,
-      "source_article": "‘아침마당’ 언어장애 극복 故 정성인 비보 6년만 알려졌다‥父 가수 데뷔 “아들 꿈 이룰 것”",
-      "source_url": "https://m.entertain.naver.com/article/609/0001195604",
-      "source_name": "엔터 많이 본 뉴스",
-      "related_names": [
-        "아들"
-      ],
-      "template": "결혼 화제",
-      "score": 6.3,
-      "dup_check": {
-        "is_duplicate": false,
-        "status": "통과",
-        "matched_title": "",
-        "matched_views": 0,
-        "reason": ""
-      },
-      "table": {
-        "headers": [
-          "이름",
-          "배우자",
-          "결혼 시점",
-          "화제 포인트"
-        ]
-      },
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "\"개월 결혼설?\" 개월 연애사 총정리",
-      "angle_type": "👤 개월",
+      "title": "\"전문가 자산이 얼마?\" 전문가급 자산가 스타 TOP10",
+      "angle_type": "👤 전문가",
       "article_count": 3,
-      "source_article": "故이호재 영면 하루 지났는데..'90세' 현역 최고령 배우 신구, 7개월 전 공식석상 보니 '건강 걱정'",
-      "source_url": "https://m.entertain.naver.com/article/109/0005651338",
-      "source_name": "엔터 많이 본 뉴스",
+      "source_article": "“삼전닉스, 지금은 꽉 붙들어야?”…전문가가 꼽은 매도 시점은",
+      "source_url": "https://n.news.naver.com/article/018/0006423050?ntype=RANKING",
+      "source_name": "[폴백] 스포츠 랭킹",
       "related_names": [
-        "개월"
+        "전문가"
       ],
-      "template": "결혼 화제",
-      "score": 6.3,
+      "template": "자산 서열",
+      "score": 6.5,
       "dup_check": {
         "is_duplicate": false,
         "status": "통과",
@@ -2074,42 +2282,9 @@
       "table": {
         "headers": [
           "이름",
-          "배우자",
-          "결혼 시점",
-          "화제 포인트"
-        ]
-      },
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "\"죽을 고비 넘기고 돌아왔다\" 투병 이겨낸 스타 TOP10",
-      "angle_type": "투병·건강",
-      "article_count": 4,
-      "source_article": "\"개소리하고 계세요\" 中 출신 닝닝, 美서 사망한 중국계 '국적 운운' 악플에 분노",
-      "source_url": "https://m.entertain.naver.com/article/076/0004473853",
-      "source_name": "엔터 많이 본 뉴스",
-      "related_names": [
-        "사망",
-        "개소리",
-        "하고",
-        "계세요",
-        "출신"
-      ],
-      "template": "투병 극복",
-      "score": 6.0,
-      "dup_check": {
-        "is_duplicate": false,
-        "status": "통과",
-        "matched_title": "",
-        "matched_views": 0,
-        "reason": ""
-      },
-      "table": {
-        "headers": [
-          "이름",
-          "투병 질환",
-          "공백기",
-          "복귀 작품"
+          "주요 수입원",
+          "추정 자산",
+          "자산 특이점"
         ]
       },
       "channel": "정보주는하마"
@@ -2144,43 +2319,14 @@
       "channel": "정보주는하마"
     },
     {
-      "title": "\"성동일\" 관련 화제 스타 TOP10",
-      "angle_type": "👤 성동일",
+      "title": "\"아들\" 관련 화제 스타 TOP10",
+      "angle_type": "👤 아들",
       "article_count": 4,
-      "source_article": "‘성균관대 무용 합격’ 성동일 딸 성빈, 온몸이 근육으로 갈라졌다…피나는 노력 인증",
-      "source_url": "https://m.entertain.naver.com/article/609/0001195753",
+      "source_article": "이종혁 아들 준수 0표에 당황…“우리 집안에서 0표가 없었어” ('내새끼의연애3')",
+      "source_url": "https://m.entertain.naver.com/article/445/0000497444",
       "source_name": "엔터 많이 본 뉴스",
       "related_names": [
-        "성동일"
-      ],
-      "template": "인맥",
-      "score": 6.0,
-      "dup_check": {
-        "is_duplicate": false,
-        "status": "통과",
-        "matched_title": "",
-        "matched_views": 0,
-        "reason": ""
-      },
-      "table": {
-        "headers": [
-          "이름",
-          "분류",
-          "이슈 내용",
-          "현재 상황"
-        ]
-      },
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "\"위기\" 관련 화제 스타 TOP10",
-      "angle_type": "👤 위기",
-      "article_count": 3,
-      "source_article": "“1회 보다 말았다” “완전 속았다” 결국 14%→4% 시청률 ‘추락’…망할 위기",
-      "source_url": "https://m.entertain.naver.com/article/112/0003815523",
-      "source_name": "엔터 많이 본 뉴스",
-      "related_names": [
-        "위기"
+        "아들"
       ],
       "template": "인맥",
       "score": 6.0,
@@ -2231,14 +2377,14 @@
       "channel": "정보주는하마"
     },
     {
-      "title": "\"만원\" 관련 화제 스타 TOP10",
-      "angle_type": "👤 만원",
+      "title": "\"강경준\" 관련 화제 스타 TOP10",
+      "angle_type": "👤 강경준",
       "article_count": 3,
-      "source_article": "송혜교, 매일 바르는 크림 220만원+로션 115만원..총합 470만원 스킨케어 루틴에 '입이 쩍'",
-      "source_url": "https://m.entertain.naver.com/article/076/0004473836",
+      "source_article": "장신영 子, '불륜 의혹' 강경준 아닌 '친부 성' 따랐다..대학 합격증에 '위정안' 눈길",
+      "source_url": "https://m.entertain.naver.com/article/109/0005651571",
       "source_name": "엔터 많이 본 뉴스",
       "related_names": [
-        "만원"
+        "강경준"
       ],
       "template": "인맥",
       "score": 6.0,
@@ -2260,43 +2406,14 @@
       "channel": "정보주는하마"
     },
     {
-      "title": "\"사망, 대체 무슨 일이?\" 사망 관련 이슈 총정리",
-      "angle_type": "👤 사망",
+      "title": "\"장신영\" 관련 화제 스타 TOP10",
+      "angle_type": "👤 장신영",
       "article_count": 3,
-      "source_article": "트럼프, ‘뉴욕 중국인 폭행 사망’ 12살 가해자에 “짐승... 더 큰 대가 치러야”",
-      "source_url": "https://n.news.naver.com/article/023/0004014320?ntype=RANKING",
-      "source_name": "[폴백] 스포츠 랭킹",
+      "source_article": "장신영 子, '불륜 의혹' 강경준 아닌 '친부 성' 따랐다..대학 합격증에 '위정안' 눈길",
+      "source_url": "https://m.entertain.naver.com/article/109/0005651571",
+      "source_name": "엔터 많이 본 뉴스",
       "related_names": [
-        "사망"
-      ],
-      "template": "논란 집합",
-      "score": 6.0,
-      "dup_check": {
-        "is_duplicate": false,
-        "status": "통과",
-        "matched_title": "",
-        "matched_views": 0,
-        "reason": ""
-      },
-      "table": {
-        "headers": [
-          "이름",
-          "소속·직업",
-          "논란 내용",
-          "현재 상황"
-        ]
-      },
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "\"한준호\" 관련 화제 스타 TOP10",
-      "angle_type": "👤 한준호",
-      "article_count": 3,
-      "source_article": "시민단체 “한준호 사퇴하라... 양치기 소년에게 국가안전 못 맡겨”",
-      "source_url": "https://n.news.naver.com/article/023/0004014375?ntype=RANKING",
-      "source_name": "[폴백] 스포츠 랭킹",
-      "related_names": [
-        "한준호"
+        "장신영"
       ],
       "template": "인맥",
       "score": 6.0,
@@ -2318,14 +2435,14 @@
       "channel": "정보주는하마"
     },
     {
-      "title": "\"조희대\" 관련 화제 스타 TOP10",
-      "angle_type": "👤 조희대",
+      "title": "\"유보\" 관련 화제 스타 TOP10",
+      "angle_type": "👤 유보",
       "article_count": 3,
-      "source_article": "법원공무원노조 “조희대 대법원장 사퇴해야”",
-      "source_url": "https://n.news.naver.com/article/023/0004014374?ntype=RANKING",
+      "source_article": "철도파업 유보…코레일 노사, 교섭서 잠정합의",
+      "source_url": "https://n.news.naver.com/article/057/0001981975?ntype=RANKING",
       "source_name": "[폴백] 스포츠 랭킹",
       "related_names": [
-        "조희대"
+        "유보"
       ],
       "template": "인맥",
       "score": 6.0,
@@ -2347,20 +2464,111 @@
       "channel": "정보주는하마"
     },
     {
-      "title": "\"그때 그 사람, 지금은?\" 근황 궁금한 스타 TOP10",
-      "angle_type": "복귀·근황",
+      "title": "\"노사\" 관련 화제 스타 TOP10",
+      "angle_type": "👤 노사",
+      "article_count": 3,
+      "source_article": "철도파업 유보…코레일 노사, 교섭서 잠정합의",
+      "source_url": "https://n.news.naver.com/article/057/0001981975?ntype=RANKING",
+      "source_name": "[폴백] 스포츠 랭킹",
+      "related_names": [
+        "노사"
+      ],
+      "template": "인맥",
+      "score": 6.0,
+      "dup_check": {
+        "is_duplicate": false,
+        "status": "통과",
+        "matched_title": "",
+        "matched_views": 0,
+        "reason": ""
+      },
+      "table": {
+        "headers": [
+          "이름",
+          "분류",
+          "이슈 내용",
+          "현재 상황"
+        ]
+      },
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "\"남편이 누구길래 난리?\" 화제의 결혼 스타 TOP10",
+      "angle_type": "결혼·이혼",
       "article_count": 2,
-      "source_article": "'나솔' 22기 돌싱 현숙, 16기 광수 결별 후 근황…\"너무 행복한 나날\"",
-      "source_url": "https://m.entertain.naver.com/article/415/0000054681",
+      "source_article": "이은지, 웨딩 사진 깜짝 공개했다…열애설 없이 결혼하나 했더니 \"유튜브 보러 오세요\"",
+      "source_url": "https://m.entertain.naver.com/article/312/0000788144",
       "source_name": "엔터 많이 본 뉴스",
       "related_names": [
-        "나솔",
-        "돌싱",
-        "현숙",
-        "광수",
-        "결별"
+        "이은지",
+        "웨딩",
+        "깜짝",
+        "공개했",
+        "열애설"
       ],
-      "template": "장기 공백 복귀",
+      "template": "결혼 화제",
+      "score": 5.8,
+      "dup_check": {
+        "is_duplicate": false,
+        "status": "재활용 가능",
+        "matched_title": "\"남편 누구길래 난리였나?\" 역대 걸그룹 화제의 결혼 TOP10 #연예인 #연예계소식",
+        "matched_views": 720727,
+        "reason": "검증됨 720,727회 · 242일 경과"
+      },
+      "table": {
+        "headers": [
+          "이름",
+          "배우자",
+          "결혼 시점",
+          "화제 포인트"
+        ]
+      },
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "\"안내\" 관련 화제 스타 TOP10",
+      "angle_type": "👤 안내",
+      "article_count": 3,
+      "source_article": "[필독] 뉴스저작물 인용 관련 유의사항 및 가이드 안내",
+      "source_url": "https://mlbpark.donga.com/mp/b.php?p=1&b=notice&id=202508070000001926",
+      "source_name": "MLB파크 불펜",
+      "related_names": [
+        "안내"
+      ],
+      "template": "인맥",
+      "score": 6.0,
+      "dup_check": {
+        "is_duplicate": false,
+        "status": "통과",
+        "matched_title": "",
+        "matched_views": 0,
+        "reason": ""
+      },
+      "table": {
+        "headers": [
+          "이름",
+          "분류",
+          "이슈 내용",
+          "현재 상황"
+        ]
+      },
+      "channel": "초구딱"
+    },
+    {
+      "title": "\"이 기록은 못 깬다\" 역대급 스포츠 기록 TOP10",
+      "angle_type": "스포츠",
+      "article_count": 2,
+      "source_article": "커리같은 선수 보다는 자모란트 같은 선수의 플레이가",
+      "source_url": "https://mlbpark.donga.com/mp/b.php?id=202612100120567378&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source_name": "MLB파크 불펜",
+      "related_names": [
+        "선수명",
+        "바로가",
+        "업데이",
+        "커리같",
+        "선수"
+      ],
+      "template": "스포츠 기록",
       "score": 5.8,
       "dup_check": {
         "is_duplicate": false,
@@ -2371,23 +2579,27 @@
       },
       "table": {
         "headers": [
-          "이름",
-          "공백 기간",
-          "공백 사유",
-          "복귀 작품"
+          "선수",
+          "소속팀",
+          "기록 내용",
+          "기록 가치"
         ]
       },
-      "channel": "정보주는하마"
+      "channel": "초구딱"
     }
   ],
   "keyword_freq": [
     [
       "합격",
-      6
+      5
     ],
     [
       "성동일",
-      4
+      5
+    ],
+    [
+      "한준호",
+      5
     ],
     [
       "성빈",
@@ -2396,45 +2608,25 @@
     [
       "아들",
       4
-    ],
-    [
-      "위기",
-      3
     ],
     [
       "성균관대",
       3
     ],
     [
-      "개월",
+      "강경준",
       3
     ],
     [
-      "유하나",
+      "장신영",
       3
     ],
     [
-      "이용규",
+      "유보",
       3
     ],
     [
-      "음주운전",
-      3
-    ],
-    [
-      "만원",
-      3
-    ],
-    [
-      "사망",
-      3
-    ],
-    [
-      "한준호",
-      3
-    ],
-    [
-      "조희대",
+      "노사",
       3
     ],
     [
@@ -2442,37 +2634,57 @@
       2
     ],
     [
-      "반응",
+      "부부",
       2
     ],
     [
-      "피나는",
+      "세금",
       2
     ],
     [
-      "노력",
+      "개월",
       2
     ],
     [
-      "성대",
+      "신구",
       2
     ],
     [
-      "지났는데",
+      "성난",
+      2
+    ],
+    [
+      "합격증에",
+      2
+    ],
+    [
+      "따랐다",
+      2
+    ],
+    [
+      "위정안",
+      2
+    ],
+    [
+      "첫째",
       2
     ]
   ],
   "name_freq": [
     [
       "합격",
-      6
-    ],
-    [
-      "성빈",
-      4
+      5
     ],
     [
       "성동일",
+      5
+    ],
+    [
+      "한준호",
+      5
+    ],
+    [
+      "성빈",
       4
     ],
     [
@@ -2480,51 +2692,47 @@
       4
     ],
     [
-      "위기",
-      3
-    ],
-    [
       "성균관",
       3
     ],
     [
-      "개월",
+      "강경준",
       3
     ],
     [
-      "유하나",
+      "장신영",
       3
     ],
     [
-      "이용규",
+      "유보",
       3
     ],
     [
-      "음주운",
+      "노사",
       3
     ],
     [
-      "만원",
-      3
-    ],
-    [
-      "사망",
-      3
-    ],
-    [
-      "한준호",
-      3
-    ],
-    [
-      "조희대",
+      "전문가",
       3
     ],
     [
       "웨딩",
       2
+    ],
+    [
+      "부부",
+      2
+    ],
+    [
+      "세금",
+      2
+    ],
+    [
+      "개월",
+      2
     ]
   ],
-  "total_topics_generated": 18,
-  "valid_topics": 18,
+  "total_topics_generated": 16,
+  "valid_topics": 16,
   "excluded_duplicates": 0
 }
