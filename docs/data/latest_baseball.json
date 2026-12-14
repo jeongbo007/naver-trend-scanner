@@ -1,5 +1,5 @@
 {
-  "scan_time": "2026-12-14 06:54:35",
+  "scan_time": "2026-12-14 09:18:31",
   "scanner_version": "v4.0",
   "source_stats": {
     "엔터 많이 본 뉴스": 30,
@@ -9,301 +9,92 @@
     "[폴백] 스포츠 랭킹": 30,
     "DC 연예인 갤러리": 0,
     "DC 국내야구 갤러리": 0,
-    "MLB파크 불펜": 30
+    "MLB파크 불펜": 0
   },
-  "total_articles": 90,
-  "articles": [
-    {
-      "title": "정치 말머리 위반 처리 및 향후 진행 예정 사항 (23.06.19 시행)",
-      "url": "https://mlbpark.donga.com/mp/b.php?p=1&b=notice&id=202306190000001281",
-      "source": "MLB파크 불펜",
-      "category": "야구",
-      "views": 0,
-      "rank": 1,
-      "channel": "초구딱"
-    },
-    {
-      "title": "[필독] 뉴스저작물 인용 관련 유의사항 및 가이드 안내",
-      "url": "https://mlbpark.donga.com/mp/b.php?p=1&b=notice&id=202508070000001926",
-      "source": "MLB파크 불펜",
-      "category": "야구",
-      "views": 0,
-      "rank": 2,
-      "channel": "초구딱"
-    },
-    {
-      "title": "🛠️[업데이트] 해외 접속 장애 조치 관련 안내_260814🛠️",
-      "url": "https://mlbpark.donga.com/mp/b.php?b=notice&id=202608130000002151",
-      "source": "MLB파크 불펜",
-      "category": "야구",
-      "views": 0,
-      "rank": 3,
-      "channel": "초구딱"
-    },
-    {
-      "title": "[공지] 이미지 업로드 시 불법촬영물등 비교·식별 조치 적용 안내",
-      "url": "https://mlbpark.donga.com/mp/b.php?b=notice&id=202609040000002163",
-      "source": "MLB파크 불펜",
-      "category": "야구",
-      "views": 0,
-      "rank": 4,
-      "channel": "초구딱"
-    },
-    {
-      "title": "⚾2027 KBO FA 선수명단 확인 바로가기 (12/14 업데이트)⚾",
-      "url": "https://mlbpark.donga.com/mp/b.php?p=1&b=notice&id=202611260000002205",
-      "source": "MLB파크 불펜",
-      "category": "야구",
-      "views": 0,
-      "rank": 5,
-      "channel": "초구딱"
-    },
-    {
-      "title": "증권사에 있는 연구원?들, 거의 천재들이겠죠?",
-      "url": "https://mlbpark.donga.com/mp/b.php?id=202612140120640698&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
-      "source": "MLB파크 불펜",
-      "category": "야구",
-      "views": 0,
-      "rank": 6,
-      "channel": "초구딱"
-    },
-    {
-      "title": "운동하면 피부 젊어지고 노화 늦춰져.jpg",
-      "url": "https://mlbpark.donga.com/mp/b.php?id=202612140120640695&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
-      "source": "MLB파크 불펜",
-      "category": "야구",
-      "views": 0,
-      "rank": 7,
-      "channel": "초구딱"
-    },
-    {
-      "title": "공유 송혜교 드라마는 평이 어떤가요?.jpg",
-      "url": "https://mlbpark.donga.com/mp/b.php?id=202612140120640692&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
-      "source": "MLB파크 불펜",
-      "category": "야구",
-      "views": 19,
-      "rank": 8,
-      "channel": "초구딱"
-    },
-    {
-      "title": "곰 Vs  무기 든 인간 무리",
-      "url": "https://mlbpark.donga.com/mp/b.php?id=202612140120640683&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
-      "source": "MLB파크 불펜",
-      "category": "야구",
-      "views": 0,
-      "rank": 9,
-      "channel": "초구딱"
-    },
-    {
-      "title": "르윈 디아즈 부활할까요?",
-      "url": "https://mlbpark.donga.com/mp/b.php?id=202612140120640677&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
-      "source": "MLB파크 불펜",
-      "category": "야구",
-      "views": 31,
-      "rank": 10,
-      "channel": "초구딱"
-    },
-    {
-      "title": "주식과 코인은 젊은 직장인들 모든걸 앗아가네요",
-      "url": "https://mlbpark.donga.com/mp/b.php?id=202612140120640671&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
-      "source": "MLB파크 불펜",
-      "category": "야구",
-      "views": 66,
-      "rank": 11,
-      "channel": "초구딱"
-    },
-    {
-      "title": "트리플에스) 정하연은 유니크하게 예뻐서 좋음 ㅎㅎ",
-      "url": "https://mlbpark.donga.com/mp/b.php?id=202612140120640668&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
-      "source": "MLB파크 불펜",
-      "category": "야구",
-      "views": 45,
-      "rank": 12,
-      "channel": "초구딱"
-    },
-    {
-      "title": "이번 어벤져스는 꼭 인피니티 비전으로 봐야할까요?",
-      "url": "https://mlbpark.donga.com/mp/b.php?id=202612140120640656&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=naver.com",
-      "source": "MLB파크 불펜",
-      "category": "야구",
-      "views": 70,
-      "rank": 13,
-      "channel": "초구딱"
-    },
-    {
-      "title": "AI로 gta 비스무리한거뚝딱 만들어내는거 보면,, 진짜 세상처럼 시뮬레이션 만드는것도 얼마 안남은듯",
-      "url": "https://mlbpark.donga.com/mp/b.php?id=202612140120640653&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
-      "source": "MLB파크 불펜",
-      "category": "야구",
-      "views": 42,
-      "rank": 14,
-      "channel": "초구딱"
-    },
-    {
-      "title": "더 다이나믹하게 바뀔 예정인 부산도시철도 노선도",
-      "url": "https://mlbpark.donga.com/mp/b.php?id=202612140120640641&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
-      "source": "MLB파크 불펜",
-      "category": "야구",
-      "views": 109,
-      "rank": 15,
-      "channel": "초구딱"
-    },
-    {
-      "title": "십일전쯤 넘어져서 팔꿈치가 다까졌거든요",
-      "url": "https://mlbpark.donga.com/mp/b.php?id=202612140120640635&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
-      "source": "MLB파크 불펜",
-      "category": "야구",
-      "views": 46,
-      "rank": 16,
-      "channel": "초구딱"
-    },
-    {
-      "title": "호프가 실패한 이유가  sf 영화에 한국 신파가 들어감",
-      "url": "https://mlbpark.donga.com/mp/b.php?id=202612140120640632&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
-      "source": "MLB파크 불펜",
-      "category": "야구",
-      "views": 105,
-      "rank": 17,
-      "channel": "초구딱"
-    },
-    {
-      "title": "역체원비교 바이퍼 vs 룰러 vs 구마유시",
-      "url": "https://mlbpark.donga.com/mp/b.php?id=202612140120640629&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
-      "source": "MLB파크 불펜",
-      "category": "야구",
-      "views": 41,
-      "rank": 18,
-      "channel": "초구딱"
-    },
-    {
-      "title": "다들 AI 걱정하지만 지금 기후위기도 장난 아닌가 보네요..",
-      "url": "https://mlbpark.donga.com/mp/b.php?id=202612140120640623&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
-      "source": "MLB파크 불펜",
-      "category": "야구",
-      "views": 65,
-      "rank": 19,
-      "channel": "초구딱"
-    },
-    {
-      "title": "지능 높은 사람, 타인 지능도 정확히 판단한다…연구",
-      "url": "https://mlbpark.donga.com/mp/b.php?id=202612140120640617&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
-      "source": "MLB파크 불펜",
-      "category": "야구",
-      "views": 131,
-      "rank": 20,
-      "channel": "초구딱"
-    },
-    {
-      "title": "[식품][50원]토스 타겟 깜짝 50% 할인 쿠폰 상품 모음(12월 14일)",
-      "url": "https://mlbpark.donga.com/mp/b.php?id=202612140120636156&b=bullpen&m=view&select=spf&query=%ED%95%AB%EB%94%9C",
-      "source": "MLB파크 불펜",
-      "category": "야구",
-      "views": 712,
-      "rank": 21,
-      "channel": "초구딱"
-    },
-    {
-      "title": "발렌타인 30년 구매문의드립니다.",
-      "url": "https://mlbpark.donga.com/mp/b.php?id=202612140120640614&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
-      "source": "MLB파크 불펜",
-      "category": "야구",
-      "views": 133,
-      "rank": 22,
-      "channel": "초구딱"
-    },
-    {
-      "title": "이삭토스트 주 2번 먹었는데",
-      "url": "https://mlbpark.donga.com/mp/b.php?id=202612140120640611&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
-      "source": "MLB파크 불펜",
-      "category": "야구",
-      "views": 126,
-      "rank": 23,
-      "channel": "초구딱"
-    },
-    {
-      "title": "올해 90살 배우 신구 근황.mp4",
-      "url": "https://mlbpark.donga.com/mp/b.php?id=202612140120640608&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
-      "source": "MLB파크 불펜",
-      "category": "야구",
-      "views": 244,
-      "rank": 24,
-      "channel": "초구딱"
-    },
-    {
-      "title": "AI 를 사용하면서  느낀 업무량.",
-      "url": "https://mlbpark.donga.com/mp/b.php?id=202612140120640605&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
-      "source": "MLB파크 불펜",
-      "category": "야구",
-      "views": 257,
-      "rank": 25,
-      "channel": "초구딱"
-    },
-    {
-      "title": "세대비하를 극혐하는게 어차피 전부 본인들에 돌아오게되는거",
-      "url": "https://mlbpark.donga.com/mp/b.php?id=202612140120640596&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
-      "source": "MLB파크 불펜",
-      "category": "야구",
-      "views": 46,
-      "rank": 26,
-      "channel": "초구딱"
-    },
-    {
-      "title": "AI의 진짜 효용은 챗지피티 따위가 아니죠",
-      "url": "https://mlbpark.donga.com/mp/b.php?id=202612140120640593&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
-      "source": "MLB파크 불펜",
-      "category": "야구",
-      "views": 95,
-      "rank": 27,
-      "channel": "초구딱"
-    },
-    {
-      "title": "스페인 러닝크루 여왕벌 ㄷㄷ.gif",
-      "url": "https://mlbpark.donga.com/mp/b.php?id=202612140120640587&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
-      "source": "MLB파크 불펜",
-      "category": "야구",
-      "views": 705,
-      "rank": 28,
-      "channel": "초구딱"
-    },
-    {
-      "title": "가보셨던 여행지중에 여긴 나중에 꼭 다니와야지! 라고 생각했던 곳 있나요?",
-      "url": "https://mlbpark.donga.com/mp/b.php?id=202612140120640581&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
-      "source": "MLB파크 불펜",
-      "category": "야구",
-      "views": 88,
-      "rank": 29,
-      "channel": "초구딱"
-    },
-    {
-      "title": "한준호 관상 보면",
-      "url": "https://mlbpark.donga.com/mp/b.php?id=202612140120640578&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
-      "source": "MLB파크 불펜",
-      "category": "야구",
-      "views": 243,
-      "rank": 30,
-      "channel": "초구딱"
-    }
-  ],
+  "total_articles": 60,
+  "articles": [],
   "channels": {
     "정보주는하마": {
       "article_count": 60,
       "topics": [
         {
+          "title": "\"이 둘이 가족이라고?\" 놀라운 연예계 혈연 TOP10",
+          "angle_type": "가족·혈연",
+          "article_count": 9,
+          "source_article": "지예은 남동생, 결혼식 비하인드 사진 풀었다..가족사진에 변우석·이광수까지",
+          "source_url": "https://m.entertain.naver.com/article/109/0005653137",
+          "source_name": "엔터 많이 본 뉴스",
+          "related_names": [
+            "지예은",
+            "남동생",
+            "결혼식",
+            "비하인",
+            "풀었다"
+          ],
+          "template": "동갑내기",
+          "score": 7.4,
+          "dup_check": {
+            "is_duplicate": false,
+            "status": "통과",
+            "matched_title": "",
+            "matched_views": 0,
+            "reason": ""
+          },
+          "table": {
+            "headers": [
+              "이름",
+              "나이",
+              "대표작",
+              "현재 활동"
+            ]
+          },
+          "channel": "정보주는하마"
+        },
+        {
           "title": "\"결혼식 결혼 상대가 누구?\" 화제의 결혼 발표 스타 TOP10",
           "angle_type": "결혼·이혼",
-          "article_count": 11,
+          "article_count": 10,
           "source_article": "살 쪽 빠진 정경호, 수영과 결별 후 첫 공식 석상…하정우 결혼식 빛낸 의리",
           "source_url": "https://m.entertain.naver.com/article/468/0001287445",
           "source_name": "엔터 많이 본 뉴스",
           "related_names": [
             "결혼식",
             "하정우",
-            "차정원",
-            "업로드",
-            "현장"
+            "출신",
+            "커플",
+            "지예은"
           ],
           "template": "결혼 화제",
           "score": 7.2,
+          "dup_check": {
+            "is_duplicate": false,
+            "status": "통과",
+            "matched_title": "",
+            "matched_views": 0,
+            "reason": ""
+          },
+          "table": {
+            "headers": [
+              "이름",
+              "배우자",
+              "결혼 시점",
+              "화제 포인트"
+            ]
+          },
+          "channel": "정보주는하마"
+        },
+        {
+          "title": "\"지예은 결혼설?\" 지예은 연애사 총정리",
+          "angle_type": "👤 지예은",
+          "article_count": 3,
+          "source_article": "지예은, 신혼여행 대신 ‘야구 레전드’ 만났다…“오늘(14일) ‘런닝맨’ 특집 녹화”",
+          "source_url": "https://m.entertain.naver.com/article/241/0003546744",
+          "source_name": "엔터 많이 본 뉴스",
+          "related_names": [
+            "지예은"
+          ],
+          "template": "결혼 화제",
+          "score": 6.8,
           "dup_check": {
             "is_duplicate": false,
             "status": "통과",
@@ -324,7 +115,7 @@
         {
           "title": "\"하정우 결혼설?\" 하정우 연애사 총정리",
           "angle_type": "👤 하정우",
-          "article_count": 7,
+          "article_count": 4,
           "source_article": "살 쪽 빠진 정경호, 수영과 결별 후 첫 공식 석상…하정우 결혼식 빛낸 의리",
           "source_url": "https://m.entertain.naver.com/article/468/0001287445",
           "source_name": "엔터 많이 본 뉴스",
@@ -332,97 +123,6 @@
             "하정우"
           ],
           "template": "결혼 화제",
-          "score": 7.2,
-          "dup_check": {
-            "is_duplicate": false,
-            "status": "통과",
-            "matched_title": "",
-            "matched_views": 0,
-            "reason": ""
-          },
-          "table": {
-            "headers": [
-              "이름",
-              "배우자",
-              "결혼 시점",
-              "화제 포인트"
-            ]
-          },
-          "channel": "정보주는하마"
-        },
-        {
-          "title": "\"차정원 결혼설?\" 차정원 연애사 총정리",
-          "angle_type": "👤 차정원",
-          "article_count": 5,
-          "source_article": "\"SNS 업로드 삼가달라\" 당부에도…하정우♥차정원, '극비 결혼식' 현장 유출",
-          "source_url": "https://m.entertain.naver.com/article/477/0000643757",
-          "source_name": "엔터 많이 본 뉴스",
-          "related_names": [
-            "차정원"
-          ],
-          "template": "결혼 화제",
-          "score": 7.2,
-          "dup_check": {
-            "is_duplicate": false,
-            "status": "통과",
-            "matched_title": "",
-            "matched_views": 0,
-            "reason": ""
-          },
-          "table": {
-            "headers": [
-              "이름",
-              "배우자",
-              "결혼 시점",
-              "화제 포인트"
-            ]
-          },
-          "channel": "정보주는하마"
-        },
-        {
-          "title": "\"첫째이랑 형제였다고?\" 놀라운 연예계 가족 TOP10",
-          "angle_type": "가족·혈연",
-          "article_count": 6,
-          "source_article": "김승현, 첫째 딸 내년 12월 결혼 발표…생모 초대 고민에 “왔으면 좋겠다” (광산김씨패밀리)",
-          "source_url": "https://m.entertain.naver.com/article/241/0003546649",
-          "source_name": "엔터 많이 본 뉴스",
-          "related_names": [
-            "첫째",
-            "김승현",
-            "내년",
-            "결혼",
-            "생모"
-          ],
-          "template": "동갑내기",
-          "score": 7.1,
-          "dup_check": {
-            "is_duplicate": false,
-            "status": "통과",
-            "matched_title": "",
-            "matched_views": 0,
-            "reason": ""
-          },
-          "table": {
-            "headers": [
-              "이름",
-              "나이",
-              "대표작",
-              "현재 활동"
-            ]
-          },
-          "channel": "정보주는하마"
-        },
-        {
-          "title": "\"현장 결혼설?\" 현장 연애사 총정리",
-          "angle_type": "👤 현장",
-          "article_count": 3,
-          "source_article": "\"SNS 업로드 삼가달라\" 당부에도…하정우♥차정원, '극비 결혼식' 현장 유출",
-          "source_url": "https://m.entertain.naver.com/article/477/0000643757",
-          "source_name": "엔터 많이 본 뉴스",
-          "related_names": [
-            "현장"
-          ],
-          "template": "결혼 화제",
           "score": 6.7,
           "dup_check": {
             "is_duplicate": false,
@@ -442,17 +142,21 @@
           "channel": "정보주는하마"
         },
         {
-          "title": "\"업로드 결혼설?\" 업로드 연애사 총정리",
-          "angle_type": "👤 업로드",
-          "article_count": 3,
-          "source_article": "\"SNS 업로드 삼가달라\" 당부에도…하정우♥차정원, '극비 결혼식' 현장 유출",
-          "source_url": "https://m.entertain.naver.com/article/477/0000643757",
+          "title": "\"만원, 자산이 이 정도였다고?\" 연예인 숨은 자산 서열 TOP10",
+          "angle_type": "자산·몸값",
+          "article_count": 2,
+          "source_article": "'빚 7억원' 김선근, KBS 아나운서 퇴사…\"배달하며 번 3만원, 일주일 식비\"('인간극장')",
+          "source_url": "https://m.entertain.naver.com/article/312/0000788830",
           "source_name": "엔터 많이 본 뉴스",
           "related_names": [
-            "업로드"
+            "만원",
+            "억원",
+            "김선근",
+            "아나운",
+            "퇴사"
           ],
-          "template": "결혼 화제",
-          "score": 6.7,
+          "template": "자산 서열",
+          "score": 6.5,
           "dup_check": {
             "is_duplicate": false,
             "status": "통과",
@@ -463,9 +167,9 @@
           "table": {
             "headers": [
               "이름",
-              "배우자",
-              "결혼 시점",
-              "화제 포인트"
+              "주요 수입원",
+              "추정 자산",
+              "자산 특이점"
             ]
           },
           "channel": "정보주는하마"
@@ -473,9 +177,9 @@
         {
           "title": "\"한준호\" 관련 화제 스타 TOP10",
           "angle_type": "👤 한준호",
-          "article_count": 7,
-          "source_article": "이 대통령, 순방 중 한준호·강유정 장관 후보자 임명안 재가",
-          "source_url": "https://n.news.naver.com/article/082/0001411693?ntype=RANKING",
+          "article_count": 5,
+          "source_article": "李, 범여권 반대에도 한준호 임명… 헌재 ‘조희대 탄핵’ 심판 본격화",
+          "source_url": "https://n.news.naver.com/article/022/0004182917?ntype=RANKING",
           "source_name": "[폴백] 스포츠 랭킹",
           "related_names": [
             "한준호"
@@ -500,224 +204,21 @@
           "channel": "정보주는하마"
         },
         {
-          "title": "\"범죄도\" 관련 화제 스타 TOP10",
-          "angle_type": "👤 범죄도",
-          "article_count": 3,
-          "source_article": "“사람 하나 살리고 죽읍시다” 마동석 분노 폭발…‘범죄도시5’, 8년 복수 빌런 김재영과 격돌",
-          "source_url": "https://m.entertain.naver.com/article/468/0001287556",
-          "source_name": "엔터 많이 본 뉴스",
-          "related_names": [
-            "범죄도"
-          ],
-          "template": "인맥",
-          "score": 6.4,
-          "dup_check": {
-            "is_duplicate": false,
-            "status": "통과",
-            "matched_title": "",
-            "matched_views": 0,
-            "reason": ""
-          },
-          "table": {
-            "headers": [
-              "이름",
-              "분류",
-              "이슈 내용",
-              "현재 상황"
-            ]
-          },
-          "channel": "정보주는하마"
-        },
-        {
-          "title": "\"강유정\" 관련 화제 스타 TOP10",
-          "angle_type": "👤 강유정",
-          "article_count": 4,
-          "source_article": "이 대통령, 순방 중 한준호·강유정 장관 후보자 임명안 재가",
-          "source_url": "https://n.news.naver.com/article/082/0001411693?ntype=RANKING",
-          "source_name": "[폴백] 스포츠 랭킹",
-          "related_names": [
-            "강유정"
-          ],
-          "template": "인맥",
-          "score": 6.0,
-          "dup_check": {
-            "is_duplicate": false,
-            "status": "통과",
-            "matched_title": "",
-            "matched_views": 0,
-            "reason": ""
-          },
-          "table": {
-            "headers": [
-              "이름",
-              "분류",
-              "이슈 내용",
-              "현재 상황"
-            ]
-          },
-          "channel": "정보주는하마"
-        },
-        {
-          "title": "\"탄핵\" 관련 화제 스타 TOP10",
-          "angle_type": "👤 탄핵",
-          "article_count": 4,
-          "source_article": "“조희대 탄핵 막다 구둣발에 짓밟혔다”…국힘 女의원들 사진 공개",
-          "source_url": "https://n.news.naver.com/article/025/0003572314?ntype=RANKING",
-          "source_name": "[폴백] 스포츠 랭킹",
-          "related_names": [
-            "탄핵"
-          ],
-          "template": "인맥",
-          "score": 6.0,
-          "dup_check": {
-            "is_duplicate": false,
-            "status": "통과",
-            "matched_title": "",
-            "matched_views": 0,
-            "reason": ""
-          },
-          "table": {
-            "headers": [
-              "이름",
-              "분류",
-              "이슈 내용",
-              "현재 상황"
-            ]
-          },
-          "channel": "정보주는하마"
-        },
-        {
-          "title": "\"임명안\" 관련 화제 스타 TOP10",
-          "angle_type": "👤 임명안",
-          "article_count": 3,
-          "source_article": "이 대통령, 순방 중 한준호·강유정 장관 후보자 임명안 재가",
-          "source_url": "https://n.news.naver.com/article/082/0001411693?ntype=RANKING",
-          "source_name": "[폴백] 스포츠 랭킹",
-          "related_names": [
-            "임명안"
-          ],
-          "template": "인맥",
-          "score": 6.0,
-          "dup_check": {
-            "is_duplicate": false,
-            "status": "통과",
-            "matched_title": "",
-            "matched_views": 0,
-            "reason": ""
-          },
-          "table": {
-            "headers": [
-              "이름",
-              "분류",
-              "이슈 내용",
-              "현재 상황"
-            ]
-          },
-          "channel": "정보주는하마"
-        },
-        {
-          "title": "\"재가\" 관련 화제 스타 TOP10",
-          "angle_type": "👤 재가",
-          "article_count": 3,
-          "source_article": "이 대통령, 순방 중 한준호·강유정 장관 후보자 임명안 재가",
-          "source_url": "https://n.news.naver.com/article/082/0001411693?ntype=RANKING",
-          "source_name": "[폴백] 스포츠 랭킹",
-          "related_names": [
-            "재가"
-          ],
-          "template": "인맥",
-          "score": 6.0,
-          "dup_check": {
-            "is_duplicate": false,
-            "status": "통과",
-            "matched_title": "",
-            "matched_views": 0,
-            "reason": ""
-          },
-          "table": {
-            "headers": [
-              "이름",
-              "분류",
-              "이슈 내용",
-              "현재 상황"
-            ]
-          },
-          "channel": "정보주는하마"
-        },
-        {
-          "title": "\"경찰\" 관련 화제 스타 TOP10",
-          "angle_type": "👤 경찰",
-          "article_count": 3,
-          "source_article": "리트 만점자 고대 수능시험지 남아있었다…경찰 분석중",
-          "source_url": "https://n.news.naver.com/article/082/0001411669?ntype=RANKING",
-          "source_name": "[폴백] 스포츠 랭킹",
-          "related_names": [
-            "경찰"
-          ],
-          "template": "인맥",
-          "score": 6.0,
-          "dup_check": {
-            "is_duplicate": false,
-            "status": "통과",
-            "matched_title": "",
-            "matched_views": 0,
-            "reason": ""
-          },
-          "table": {
-            "headers": [
-              "이름",
-              "분류",
-              "이슈 내용",
-              "현재 상황"
-            ]
-          },
-          "channel": "정보주는하마"
-        },
-        {
-          "title": "\"조희대\" 관련 화제 스타 TOP10",
-          "angle_type": "👤 조희대",
-          "article_count": 3,
-          "source_article": "조희대 ‘거물급 변호인단’ 꾸렸다…이종석 전 헌재소장 누구",
-          "source_url": "https://n.news.naver.com/article/025/0003572332?ntype=RANKING",
-          "source_name": "[폴백] 스포츠 랭킹",
-          "related_names": [
-            "조희대"
-          ],
-          "template": "인맥",
-          "score": 6.0,
-          "dup_check": {
-            "is_duplicate": false,
-            "status": "통과",
-            "matched_title": "",
-            "matched_views": 0,
-            "reason": ""
-          },
-          "table": {
-            "headers": [
-              "이름",
-              "분류",
-              "이슈 내용",
-              "현재 상황"
-            ]
-          },
-          "channel": "정보주는하마"
-        },
-        {
-          "title": "\"설현까지 이럴 줄은...\" 올해 팬들 분노 터진 스타 TOP10",
+          "title": "\"올해 대체 무슨 일이\" 팬들 충격 받은 스타 TOP10",
           "angle_type": "논란·사건",
           "article_count": 2,
-          "source_article": "“차라리 걸그룹 하지” 발연기 논란 ‘설현’, 왜 하필 여기에 ‘망연자실’…예전 그가 아니다?",
-          "source_url": "https://m.entertain.naver.com/article/112/0003815713",
+          "source_article": "이동국 중1 딸들, 美서 돌아왔다…공항서 눈물의 재회 \"이산가족 상봉 수준\"",
+          "source_url": "https://m.entertain.naver.com/article/076/0004474928",
           "source_name": "엔터 많이 본 뉴스",
           "related_names": [
-            "설현",
-            "차라리",
-            "걸그룹",
-            "하지",
-            "발연기"
+            "이동국",
+            "딸들",
+            "돌아왔",
+            "공항서",
+            "눈물의"
           ],
           "template": "논란 집합",
-          "score": 5.4,
+          "score": 6.3,
           "dup_check": {
             "is_duplicate": false,
             "status": "통과",
@@ -734,179 +235,140 @@
             ]
           },
           "channel": "정보주는하마"
-        }
-      ],
-      "keyword_freq": [
-        [
-          "결혼식",
-          7
-        ],
-        [
-          "하정우",
-          7
-        ],
-        [
-          "한준호",
-          7
-        ],
-        [
-          "차정원",
-          5
-        ],
-        [
-          "강유정",
-          4
-        ],
-        [
-          "탄핵",
-          4
-        ],
-        [
-          "범죄도시",
-          3
-        ],
-        [
-          "현장",
-          3
-        ],
-        [
-          "업로드",
-          3
-        ],
-        [
-          "임명안",
-          3
-        ],
-        [
-          "재가",
-          3
-        ],
-        [
-          "경찰",
-          3
-        ],
-        [
-          "내년",
-          2
-        ],
-        [
-          "결혼",
-          2
-        ],
-        [
-          "첫째",
-          2
-        ],
-        [
-          "일파만파",
-          2
-        ],
-        [
-          "삼가달라",
-          2
-        ],
-        [
-          "설현",
-          2
-        ],
-        [
-          "지예은",
-          2
-        ],
-        [
-          "만원",
-          2
-        ]
-      ],
-      "name_freq": [
-        [
-          "결혼식",
-          8
-        ],
-        [
-          "하정우",
-          7
-        ],
-        [
-          "한준호",
-          7
-        ],
-        [
-          "차정원",
-          5
-        ],
-        [
-          "강유정",
-          4
-        ],
-        [
-          "탄핵",
-          4
-        ],
-        [
-          "범죄도",
-          3
-        ],
-        [
-          "현장",
-          3
-        ],
-        [
-          "업로드",
-          3
-        ],
-        [
-          "임명안",
-          3
-        ],
-        [
-          "재가",
-          3
-        ],
-        [
-          "경찰",
-          3
-        ],
-        [
-          "조희대",
-          3
-        ],
-        [
-          "내년",
-          2
-        ],
-        [
-          "결혼",
-          2
-        ]
-      ],
-      "angle_scores": [
-        [
-          "논란·사건",
-          2
-        ],
-        [
-          "결혼·이혼",
-          11
-        ],
-        [
-          "가족·혈연",
-          6
-        ]
-      ]
-    },
-    "초구딱": {
-      "article_count": 30,
-      "topics": [
+        },
         {
-          "title": "\"안내\" 관련 화제 스타 TOP10",
-          "angle_type": "👤 안내",
+          "title": "\"미스코 결혼설?\" 미스코 연애사 총정리",
+          "angle_type": "👤 미스코",
           "article_count": 3,
-          "source_article": "[필독] 뉴스저작물 인용 관련 유의사항 및 가이드 안내",
-          "source_url": "https://mlbpark.donga.com/mp/b.php?p=1&b=notice&id=202508070000001926",
-          "source_name": "MLB파크 불펜",
+          "source_article": "우지원, 첫째 미스코리아 진→둘째 한예종 합격 경사..\"자랑스러워\"",
+          "source_url": "https://m.entertain.naver.com/article/108/0003495257",
+          "source_name": "엔터 많이 본 뉴스",
           "related_names": [
-            "안내"
+            "미스코"
+          ],
+          "template": "결혼 화제",
+          "score": 6.3,
+          "dup_check": {
+            "is_duplicate": false,
+            "status": "통과",
+            "matched_title": "",
+            "matched_views": 0,
+            "reason": ""
+          },
+          "table": {
+            "headers": [
+              "이름",
+              "배우자",
+              "결혼 시점",
+              "화제 포인트"
+            ]
+          },
+          "channel": "정보주는하마"
+        },
+        {
+          "title": "\"리아 결혼설?\" 리아 연애사 총정리",
+          "angle_type": "👤 리아",
+          "article_count": 3,
+          "source_article": "우지원, 첫째 미스코리아 진→둘째 한예종 합격 경사..\"자랑스러워\"",
+          "source_url": "https://m.entertain.naver.com/article/108/0003495257",
+          "source_name": "엔터 많이 본 뉴스",
+          "related_names": [
+            "리아"
+          ],
+          "template": "결혼 화제",
+          "score": 6.3,
+          "dup_check": {
+            "is_duplicate": false,
+            "status": "통과",
+            "matched_title": "",
+            "matched_views": 0,
+            "reason": ""
+          },
+          "table": {
+            "headers": [
+              "이름",
+              "배우자",
+              "결혼 시점",
+              "화제 포인트"
+            ]
+          },
+          "channel": "정보주는하마"
+        },
+        {
+          "title": "\"죽을 고비 넘기고 돌아왔다\" 투병 이겨낸 스타 TOP10",
+          "angle_type": "투병·건강",
+          "article_count": 2,
+          "source_article": "'코피 수술→수액 투혼' 차주영, 하정우♥차정원 결혼식 '시선 강탈'",
+          "source_url": "https://m.entertain.naver.com/article/076/0004475036",
+          "source_name": "엔터 많이 본 뉴스",
+          "related_names": [
+            "수술",
+            "코피",
+            "수액",
+            "투혼",
+            "차주영"
+          ],
+          "template": "투병 극복",
+          "score": 6.2,
+          "dup_check": {
+            "is_duplicate": false,
+            "status": "통과",
+            "matched_title": "",
+            "matched_views": 0,
+            "reason": ""
+          },
+          "table": {
+            "headers": [
+              "이름",
+              "투병 질환",
+              "공백기",
+              "복귀 작품"
+            ]
+          },
+          "channel": "정보주는하마"
+        },
+        {
+          "title": "\"그때 그 사람, 지금은?\" 근황 궁금한 스타 TOP10",
+          "angle_type": "복귀·근황",
+          "article_count": 2,
+          "source_article": "정년 60세→65세로 연장하면?...한은 \"근로자·은퇴자 모두 여력 확대, 국가 부담도 줄어\"",
+          "source_url": "https://n.news.naver.com/article/437/0000525480?ntype=RANKING",
+          "source_name": "[폴백] 스포츠 랭킹",
+          "related_names": [
+            "정년",
+            "세로",
+            "연장하",
+            "한은",
+            "근로자"
+          ],
+          "template": "장기 공백 복귀",
+          "score": 6.1,
+          "dup_check": {
+            "is_duplicate": false,
+            "status": "통과",
+            "matched_title": "",
+            "matched_views": 0,
+            "reason": ""
+          },
+          "table": {
+            "headers": [
+              "이름",
+              "공백 기간",
+              "공백 사유",
+              "복귀 작품"
+            ]
+          },
+          "channel": "정보주는하마"
+        },
+        {
+          "title": "\"임명\" 관련 화제 스타 TOP10",
+          "angle_type": "👤 임명",
+          "article_count": 3,
+          "source_article": "李, 범여권 반대에도 한준호 임명… 헌재 ‘조희대 탄핵’ 심판 본격화",
+          "source_url": "https://n.news.naver.com/article/022/0004182917?ntype=RANKING",
+          "source_name": "[폴백] 스포츠 랭킹",
+          "related_names": [
+            "임명"
           ],
           "template": "인맥",
           "score": 6.0,
@@ -925,133 +387,235 @@
               "현재 상황"
             ]
           },
-          "channel": "초구딱"
+          "channel": "정보주는하마"
+        },
+        {
+          "title": "\"출신 결혼설?\" 출신 연애사 총정리",
+          "angle_type": "👤 출신",
+          "article_count": 3,
+          "source_article": "아이돌 출신 커플 탄생? 김종현♥이현주 열애설 일파만파…같은 식기·커플 잠옷까지",
+          "source_url": "https://m.entertain.naver.com/article/468/0001287545",
+          "source_name": "엔터 많이 본 뉴스",
+          "related_names": [
+            "출신"
+          ],
+          "template": "결혼 화제",
+          "score": 5.7,
+          "dup_check": {
+            "is_duplicate": false,
+            "status": "통과",
+            "matched_title": "",
+            "matched_views": 0,
+            "reason": ""
+          },
+          "table": {
+            "headers": [
+              "이름",
+              "배우자",
+              "결혼 시점",
+              "화제 포인트"
+            ]
+          },
+          "channel": "정보주는하마"
         }
       ],
       "keyword_freq": [
         [
-          "안내",
+          "만원",
+          6
+        ],
+        [
+          "결혼식",
+          5
+        ],
+        [
+          "한준호",
+          5
+        ],
+        [
+          "하정우",
+          4
+        ],
+        [
+          "지예은",
           3
         ],
         [
-          "조치",
+          "출신",
+          3
+        ],
+        [
+          "미스코리아",
+          3
+        ],
+        [
+          "임명",
+          3
+        ],
+        [
+          "결별",
           2
         ],
         [
-          "업데이트",
+          "사람",
           2
         ],
         [
-          "보면",
+          "염정아",
           2
         ],
         [
-          "진짜",
+          "결혼",
           2
         ],
         [
-          "시행",
-          1
+          "이다해",
+          2
         ],
         [
-          "향후",
-          1
+          "세븐",
+          2
         ],
         [
-          "말머리",
-          1
+          "수술",
+          2
         ],
         [
-          "위반",
-          1
+          "차정원",
+          2
         ],
         [
-          "처리",
-          1
+          "우지원",
+          2
         ],
         [
-          "사항",
-          1
+          "한예종",
+          2
         ],
         [
-          "인용",
-          1
+          "첫째",
+          2
         ],
         [
-          "필독",
-          1
-        ],
-        [
-          "뉴스저작물",
-          1
-        ],
-        [
-          "가이드",
-          1
-        ],
-        [
-          "유의사항",
-          1
-        ],
-        [
-          "장애",
-          1
-        ],
-        [
-          "해외",
-          1
-        ],
-        [
-          "접속",
-          1
-        ],
-        [
-          "이미지",
-          1
+          "둘째",
+          2
         ]
       ],
       "name_freq": [
         [
-          "안내",
+          "결혼식",
+          6
+        ],
+        [
+          "만원",
+          6
+        ],
+        [
+          "한준호",
+          5
+        ],
+        [
+          "하정우",
+          4
+        ],
+        [
+          "지예은",
           3
         ],
         [
-          "조치",
+          "출신",
+          3
+        ],
+        [
+          "미스코",
+          3
+        ],
+        [
+          "리아",
+          3
+        ],
+        [
+          "임명",
+          3
+        ],
+        [
+          "결별",
           2
         ],
         [
-          "업데이",
+          "사람",
           2
         ],
         [
-          "까요",
+          "염정아",
           2
         ],
         [
-          "보면",
+          "결혼",
           2
         ],
         [
-          "진짜",
+          "이다해",
+          2
+        ],
+        [
+          "세븐",
           2
         ]
       ],
+      "angle_scores": [
+        [
+          "자산·몸값",
+          2
+        ],
+        [
+          "논란·사건",
+          2
+        ],
+        [
+          "결혼·이혼",
+          10
+        ],
+        [
+          "복귀·근황",
+          2
+        ],
+        [
+          "투병·건강",
+          2
+        ],
+        [
+          "가족·혈연",
+          9
+        ]
+      ]
+    },
+    "초구딱": {
+      "article_count": 0,
+      "topics": [],
+      "keyword_freq": [],
+      "name_freq": [],
       "angle_scores": []
     }
   },
-  "topics": [
+  "topics": [],
+  "all_topics": [
     {
-      "title": "\"안내\" 관련 화제 스타 TOP10",
-      "angle_type": "👤 안내",
-      "article_count": 3,
-      "source_article": "[필독] 뉴스저작물 인용 관련 유의사항 및 가이드 안내",
-      "source_url": "https://mlbpark.donga.com/mp/b.php?p=1&b=notice&id=202508070000001926",
-      "source_name": "MLB파크 불펜",
+      "title": "\"이 둘이 가족이라고?\" 놀라운 연예계 혈연 TOP10",
+      "angle_type": "가족·혈연",
+      "article_count": 9,
+      "source_article": "지예은 남동생, 결혼식 비하인드 사진 풀었다..가족사진에 변우석·이광수까지",
+      "source_url": "https://m.entertain.naver.com/article/109/0005653137",
+      "source_name": "엔터 많이 본 뉴스",
       "related_names": [
-        "안내"
+        "지예은",
+        "남동생",
+        "결혼식",
+        "비하인",
+        "풀었다"
       ],
-      "template": "인맥",
-      "score": 6.0,
+      "template": "동갑내기",
+      "score": 7.4,
       "dup_check": {
         "is_duplicate": false,
         "status": "통과",
@@ -1062,31 +626,58 @@
       "table": {
         "headers": [
           "이름",
-          "분류",
-          "이슈 내용",
-          "현재 상황"
+          "나이",
+          "대표작",
+          "현재 활동"
         ]
       },
-      "channel": "초구딱"
-    }
-  ],
-  "all_topics": [
+      "channel": "정보주는하마"
+    },
     {
       "title": "\"결혼식 결혼 상대가 누구?\" 화제의 결혼 발표 스타 TOP10",
       "angle_type": "결혼·이혼",
-      "article_count": 11,
+      "article_count": 10,
       "source_article": "살 쪽 빠진 정경호, 수영과 결별 후 첫 공식 석상…하정우 결혼식 빛낸 의리",
       "source_url": "https://m.entertain.naver.com/article/468/0001287445",
       "source_name": "엔터 많이 본 뉴스",
       "related_names": [
         "결혼식",
         "하정우",
-        "차정원",
-        "업로드",
-        "현장"
+        "출신",
+        "커플",
+        "지예은"
       ],
       "template": "결혼 화제",
       "score": 7.2,
+      "dup_check": {
+        "is_duplicate": false,
+        "status": "통과",
+        "matched_title": "",
+        "matched_views": 0,
+        "reason": ""
+      },
+      "table": {
+        "headers": [
+          "이름",
+          "배우자",
+          "결혼 시점",
+          "화제 포인트"
+        ]
+      },
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "\"지예은 결혼설?\" 지예은 연애사 총정리",
+      "angle_type": "👤 지예은",
+      "article_count": 3,
+      "source_article": "지예은, 신혼여행 대신 ‘야구 레전드’ 만났다…“오늘(14일) ‘런닝맨’ 특집 녹화”",
+      "source_url": "https://m.entertain.naver.com/article/241/0003546744",
+      "source_name": "엔터 많이 본 뉴스",
+      "related_names": [
+        "지예은"
+      ],
+      "template": "결혼 화제",
+      "score": 6.8,
       "dup_check": {
         "is_duplicate": false,
         "status": "통과",
@@ -1107,7 +698,7 @@
     {
       "title": "\"하정우 결혼설?\" 하정우 연애사 총정리",
       "angle_type": "👤 하정우",
-      "article_count": 7,
+      "article_count": 4,
       "source_article": "살 쪽 빠진 정경호, 수영과 결별 후 첫 공식 석상…하정우 결혼식 빛낸 의리",
       "source_url": "https://m.entertain.naver.com/article/468/0001287445",
       "source_name": "엔터 많이 본 뉴스",
@@ -1115,97 +706,6 @@
         "하정우"
       ],
       "template": "결혼 화제",
-      "score": 7.2,
-      "dup_check": {
-        "is_duplicate": false,
-        "status": "통과",
-        "matched_title": "",
-        "matched_views": 0,
-        "reason": ""
-      },
-      "table": {
-        "headers": [
-          "이름",
-          "배우자",
-          "결혼 시점",
-          "화제 포인트"
-        ]
-      },
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "\"차정원 결혼설?\" 차정원 연애사 총정리",
-      "angle_type": "👤 차정원",
-      "article_count": 5,
-      "source_article": "\"SNS 업로드 삼가달라\" 당부에도…하정우♥차정원, '극비 결혼식' 현장 유출",
-      "source_url": "https://m.entertain.naver.com/article/477/0000643757",
-      "source_name": "엔터 많이 본 뉴스",
-      "related_names": [
-        "차정원"
-      ],
-      "template": "결혼 화제",
-      "score": 7.2,
-      "dup_check": {
-        "is_duplicate": false,
-        "status": "통과",
-        "matched_title": "",
-        "matched_views": 0,
-        "reason": ""
-      },
-      "table": {
-        "headers": [
-          "이름",
-          "배우자",
-          "결혼 시점",
-          "화제 포인트"
-        ]
-      },
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "\"첫째이랑 형제였다고?\" 놀라운 연예계 가족 TOP10",
-      "angle_type": "가족·혈연",
-      "article_count": 6,
-      "source_article": "김승현, 첫째 딸 내년 12월 결혼 발표…생모 초대 고민에 “왔으면 좋겠다” (광산김씨패밀리)",
-      "source_url": "https://m.entertain.naver.com/article/241/0003546649",
-      "source_name": "엔터 많이 본 뉴스",
-      "related_names": [
-        "첫째",
-        "김승현",
-        "내년",
-        "결혼",
-        "생모"
-      ],
-      "template": "동갑내기",
-      "score": 7.1,
-      "dup_check": {
-        "is_duplicate": false,
-        "status": "통과",
-        "matched_title": "",
-        "matched_views": 0,
-        "reason": ""
-      },
-      "table": {
-        "headers": [
-          "이름",
-          "나이",
-          "대표작",
-          "현재 활동"
-        ]
-      },
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "\"현장 결혼설?\" 현장 연애사 총정리",
-      "angle_type": "👤 현장",
-      "article_count": 3,
-      "source_article": "\"SNS 업로드 삼가달라\" 당부에도…하정우♥차정원, '극비 결혼식' 현장 유출",
-      "source_url": "https://m.entertain.naver.com/article/477/0000643757",
-      "source_name": "엔터 많이 본 뉴스",
-      "related_names": [
-        "현장"
-      ],
-      "template": "결혼 화제",
       "score": 6.7,
       "dup_check": {
         "is_duplicate": false,
@@ -1225,17 +725,21 @@
       "channel": "정보주는하마"
     },
     {
-      "title": "\"업로드 결혼설?\" 업로드 연애사 총정리",
-      "angle_type": "👤 업로드",
-      "article_count": 3,
-      "source_article": "\"SNS 업로드 삼가달라\" 당부에도…하정우♥차정원, '극비 결혼식' 현장 유출",
-      "source_url": "https://m.entertain.naver.com/article/477/0000643757",
+      "title": "\"만원, 자산이 이 정도였다고?\" 연예인 숨은 자산 서열 TOP10",
+      "angle_type": "자산·몸값",
+      "article_count": 2,
+      "source_article": "'빚 7억원' 김선근, KBS 아나운서 퇴사…\"배달하며 번 3만원, 일주일 식비\"('인간극장')",
+      "source_url": "https://m.entertain.naver.com/article/312/0000788830",
       "source_name": "엔터 많이 본 뉴스",
       "related_names": [
-        "업로드"
+        "만원",
+        "억원",
+        "김선근",
+        "아나운",
+        "퇴사"
       ],
-      "template": "결혼 화제",
-      "score": 6.7,
+      "template": "자산 서열",
+      "score": 6.5,
       "dup_check": {
         "is_duplicate": false,
         "status": "통과",
@@ -1246,9 +750,9 @@
       "table": {
         "headers": [
           "이름",
-          "배우자",
-          "결혼 시점",
-          "화제 포인트"
+          "주요 수입원",
+          "추정 자산",
+          "자산 특이점"
         ]
       },
       "channel": "정보주는하마"
@@ -1256,9 +760,9 @@
     {
       "title": "\"한준호\" 관련 화제 스타 TOP10",
       "angle_type": "👤 한준호",
-      "article_count": 7,
-      "source_article": "이 대통령, 순방 중 한준호·강유정 장관 후보자 임명안 재가",
-      "source_url": "https://n.news.naver.com/article/082/0001411693?ntype=RANKING",
+      "article_count": 5,
+      "source_article": "李, 범여권 반대에도 한준호 임명… 헌재 ‘조희대 탄핵’ 심판 본격화",
+      "source_url": "https://n.news.naver.com/article/022/0004182917?ntype=RANKING",
       "source_name": "[폴백] 스포츠 랭킹",
       "related_names": [
         "한준호"
@@ -1283,224 +787,21 @@
       "channel": "정보주는하마"
     },
     {
-      "title": "\"범죄도\" 관련 화제 스타 TOP10",
-      "angle_type": "👤 범죄도",
-      "article_count": 3,
-      "source_article": "“사람 하나 살리고 죽읍시다” 마동석 분노 폭발…‘범죄도시5’, 8년 복수 빌런 김재영과 격돌",
-      "source_url": "https://m.entertain.naver.com/article/468/0001287556",
-      "source_name": "엔터 많이 본 뉴스",
-      "related_names": [
-        "범죄도"
-      ],
-      "template": "인맥",
-      "score": 6.4,
-      "dup_check": {
-        "is_duplicate": false,
-        "status": "통과",
-        "matched_title": "",
-        "matched_views": 0,
-        "reason": ""
-      },
-      "table": {
-        "headers": [
-          "이름",
-          "분류",
-          "이슈 내용",
-          "현재 상황"
-        ]
-      },
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "\"강유정\" 관련 화제 스타 TOP10",
-      "angle_type": "👤 강유정",
-      "article_count": 4,
-      "source_article": "이 대통령, 순방 중 한준호·강유정 장관 후보자 임명안 재가",
-      "source_url": "https://n.news.naver.com/article/082/0001411693?ntype=RANKING",
-      "source_name": "[폴백] 스포츠 랭킹",
-      "related_names": [
-        "강유정"
-      ],
-      "template": "인맥",
-      "score": 6.0,
-      "dup_check": {
-        "is_duplicate": false,
-        "status": "통과",
-        "matched_title": "",
-        "matched_views": 0,
-        "reason": ""
-      },
-      "table": {
-        "headers": [
-          "이름",
-          "분류",
-          "이슈 내용",
-          "현재 상황"
-        ]
-      },
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "\"탄핵\" 관련 화제 스타 TOP10",
-      "angle_type": "👤 탄핵",
-      "article_count": 4,
-      "source_article": "“조희대 탄핵 막다 구둣발에 짓밟혔다”…국힘 女의원들 사진 공개",
-      "source_url": "https://n.news.naver.com/article/025/0003572314?ntype=RANKING",
-      "source_name": "[폴백] 스포츠 랭킹",
-      "related_names": [
-        "탄핵"
-      ],
-      "template": "인맥",
-      "score": 6.0,
-      "dup_check": {
-        "is_duplicate": false,
-        "status": "통과",
-        "matched_title": "",
-        "matched_views": 0,
-        "reason": ""
-      },
-      "table": {
-        "headers": [
-          "이름",
-          "분류",
-          "이슈 내용",
-          "현재 상황"
-        ]
-      },
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "\"임명안\" 관련 화제 스타 TOP10",
-      "angle_type": "👤 임명안",
-      "article_count": 3,
-      "source_article": "이 대통령, 순방 중 한준호·강유정 장관 후보자 임명안 재가",
-      "source_url": "https://n.news.naver.com/article/082/0001411693?ntype=RANKING",
-      "source_name": "[폴백] 스포츠 랭킹",
-      "related_names": [
-        "임명안"
-      ],
-      "template": "인맥",
-      "score": 6.0,
-      "dup_check": {
-        "is_duplicate": false,
-        "status": "통과",
-        "matched_title": "",
-        "matched_views": 0,
-        "reason": ""
-      },
-      "table": {
-        "headers": [
-          "이름",
-          "분류",
-          "이슈 내용",
-          "현재 상황"
-        ]
-      },
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "\"재가\" 관련 화제 스타 TOP10",
-      "angle_type": "👤 재가",
-      "article_count": 3,
-      "source_article": "이 대통령, 순방 중 한준호·강유정 장관 후보자 임명안 재가",
-      "source_url": "https://n.news.naver.com/article/082/0001411693?ntype=RANKING",
-      "source_name": "[폴백] 스포츠 랭킹",
-      "related_names": [
-        "재가"
-      ],
-      "template": "인맥",
-      "score": 6.0,
-      "dup_check": {
-        "is_duplicate": false,
-        "status": "통과",
-        "matched_title": "",
-        "matched_views": 0,
-        "reason": ""
-      },
-      "table": {
-        "headers": [
-          "이름",
-          "분류",
-          "이슈 내용",
-          "현재 상황"
-        ]
-      },
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "\"경찰\" 관련 화제 스타 TOP10",
-      "angle_type": "👤 경찰",
-      "article_count": 3,
-      "source_article": "리트 만점자 고대 수능시험지 남아있었다…경찰 분석중",
-      "source_url": "https://n.news.naver.com/article/082/0001411669?ntype=RANKING",
-      "source_name": "[폴백] 스포츠 랭킹",
-      "related_names": [
-        "경찰"
-      ],
-      "template": "인맥",
-      "score": 6.0,
-      "dup_check": {
-        "is_duplicate": false,
-        "status": "통과",
-        "matched_title": "",
-        "matched_views": 0,
-        "reason": ""
-      },
-      "table": {
-        "headers": [
-          "이름",
-          "분류",
-          "이슈 내용",
-          "현재 상황"
-        ]
-      },
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "\"조희대\" 관련 화제 스타 TOP10",
-      "angle_type": "👤 조희대",
-      "article_count": 3,
-      "source_article": "조희대 ‘거물급 변호인단’ 꾸렸다…이종석 전 헌재소장 누구",
-      "source_url": "https://n.news.naver.com/article/025/0003572332?ntype=RANKING",
-      "source_name": "[폴백] 스포츠 랭킹",
-      "related_names": [
-        "조희대"
-      ],
-      "template": "인맥",
-      "score": 6.0,
-      "dup_check": {
-        "is_duplicate": false,
-        "status": "통과",
-        "matched_title": "",
-        "matched_views": 0,
-        "reason": ""
-      },
-      "table": {
-        "headers": [
-          "이름",
-          "분류",
-          "이슈 내용",
-          "현재 상황"
-        ]
-      },
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "\"설현까지 이럴 줄은...\" 올해 팬들 분노 터진 스타 TOP10",
+      "title": "\"올해 대체 무슨 일이\" 팬들 충격 받은 스타 TOP10",
       "angle_type": "논란·사건",
       "article_count": 2,
-      "source_article": "“차라리 걸그룹 하지” 발연기 논란 ‘설현’, 왜 하필 여기에 ‘망연자실’…예전 그가 아니다?",
-      "source_url": "https://m.entertain.naver.com/article/112/0003815713",
+      "source_article": "이동국 중1 딸들, 美서 돌아왔다…공항서 눈물의 재회 \"이산가족 상봉 수준\"",
+      "source_url": "https://m.entertain.naver.com/article/076/0004474928",
       "source_name": "엔터 많이 본 뉴스",
       "related_names": [
-        "설현",
-        "차라리",
-        "걸그룹",
-        "하지",
-        "발연기"
+        "이동국",
+        "딸들",
+        "돌아왔",
+        "공항서",
+        "눈물의"
       ],
       "template": "논란 집합",
-      "score": 5.4,
+      "score": 6.3,
       "dup_check": {
         "is_duplicate": false,
         "status": "통과",
@@ -1519,14 +820,138 @@
       "channel": "정보주는하마"
     },
     {
-      "title": "\"안내\" 관련 화제 스타 TOP10",
-      "angle_type": "👤 안내",
+      "title": "\"미스코 결혼설?\" 미스코 연애사 총정리",
+      "angle_type": "👤 미스코",
       "article_count": 3,
-      "source_article": "[필독] 뉴스저작물 인용 관련 유의사항 및 가이드 안내",
-      "source_url": "https://mlbpark.donga.com/mp/b.php?p=1&b=notice&id=202508070000001926",
-      "source_name": "MLB파크 불펜",
+      "source_article": "우지원, 첫째 미스코리아 진→둘째 한예종 합격 경사..\"자랑스러워\"",
+      "source_url": "https://m.entertain.naver.com/article/108/0003495257",
+      "source_name": "엔터 많이 본 뉴스",
       "related_names": [
-        "안내"
+        "미스코"
+      ],
+      "template": "결혼 화제",
+      "score": 6.3,
+      "dup_check": {
+        "is_duplicate": false,
+        "status": "통과",
+        "matched_title": "",
+        "matched_views": 0,
+        "reason": ""
+      },
+      "table": {
+        "headers": [
+          "이름",
+          "배우자",
+          "결혼 시점",
+          "화제 포인트"
+        ]
+      },
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "\"리아 결혼설?\" 리아 연애사 총정리",
+      "angle_type": "👤 리아",
+      "article_count": 3,
+      "source_article": "우지원, 첫째 미스코리아 진→둘째 한예종 합격 경사..\"자랑스러워\"",
+      "source_url": "https://m.entertain.naver.com/article/108/0003495257",
+      "source_name": "엔터 많이 본 뉴스",
+      "related_names": [
+        "리아"
+      ],
+      "template": "결혼 화제",
+      "score": 6.3,
+      "dup_check": {
+        "is_duplicate": false,
+        "status": "통과",
+        "matched_title": "",
+        "matched_views": 0,
+        "reason": ""
+      },
+      "table": {
+        "headers": [
+          "이름",
+          "배우자",
+          "결혼 시점",
+          "화제 포인트"
+        ]
+      },
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "\"죽을 고비 넘기고 돌아왔다\" 투병 이겨낸 스타 TOP10",
+      "angle_type": "투병·건강",
+      "article_count": 2,
+      "source_article": "'코피 수술→수액 투혼' 차주영, 하정우♥차정원 결혼식 '시선 강탈'",
+      "source_url": "https://m.entertain.naver.com/article/076/0004475036",
+      "source_name": "엔터 많이 본 뉴스",
+      "related_names": [
+        "수술",
+        "코피",
+        "수액",
+        "투혼",
+        "차주영"
+      ],
+      "template": "투병 극복",
+      "score": 6.2,
+      "dup_check": {
+        "is_duplicate": false,
+        "status": "통과",
+        "matched_title": "",
+        "matched_views": 0,
+        "reason": ""
+      },
+      "table": {
+        "headers": [
+          "이름",
+          "투병 질환",
+          "공백기",
+          "복귀 작품"
+        ]
+      },
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "\"그때 그 사람, 지금은?\" 근황 궁금한 스타 TOP10",
+      "angle_type": "복귀·근황",
+      "article_count": 2,
+      "source_article": "정년 60세→65세로 연장하면?...한은 \"근로자·은퇴자 모두 여력 확대, 국가 부담도 줄어\"",
+      "source_url": "https://n.news.naver.com/article/437/0000525480?ntype=RANKING",
+      "source_name": "[폴백] 스포츠 랭킹",
+      "related_names": [
+        "정년",
+        "세로",
+        "연장하",
+        "한은",
+        "근로자"
+      ],
+      "template": "장기 공백 복귀",
+      "score": 6.1,
+      "dup_check": {
+        "is_duplicate": false,
+        "status": "통과",
+        "matched_title": "",
+        "matched_views": 0,
+        "reason": ""
+      },
+      "table": {
+        "headers": [
+          "이름",
+          "공백 기간",
+          "공백 사유",
+          "복귀 작품"
+        ]
+      },
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "\"임명\" 관련 화제 스타 TOP10",
+      "angle_type": "👤 임명",
+      "article_count": 3,
+      "source_article": "李, 범여권 반대에도 한준호 임명… 헌재 ‘조희대 탄핵’ 심판 본격화",
+      "source_url": "https://n.news.naver.com/article/022/0004182917?ntype=RANKING",
+      "source_name": "[폴백] 스포츠 랭킹",
+      "related_names": [
+        "임명"
       ],
       "template": "인맥",
       "score": 6.0,
@@ -1545,64 +970,109 @@
           "현재 상황"
         ]
       },
-      "channel": "초구딱"
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "\"출신 결혼설?\" 출신 연애사 총정리",
+      "angle_type": "👤 출신",
+      "article_count": 3,
+      "source_article": "아이돌 출신 커플 탄생? 김종현♥이현주 열애설 일파만파…같은 식기·커플 잠옷까지",
+      "source_url": "https://m.entertain.naver.com/article/468/0001287545",
+      "source_name": "엔터 많이 본 뉴스",
+      "related_names": [
+        "출신"
+      ],
+      "template": "결혼 화제",
+      "score": 5.7,
+      "dup_check": {
+        "is_duplicate": false,
+        "status": "통과",
+        "matched_title": "",
+        "matched_views": 0,
+        "reason": ""
+      },
+      "table": {
+        "headers": [
+          "이름",
+          "배우자",
+          "결혼 시점",
+          "화제 포인트"
+        ]
+      },
+      "channel": "정보주는하마"
     }
   ],
   "keyword_freq": [
     [
+      "만원",
+      6
+    ],
+    [
       "결혼식",
-      7
-    ],
-    [
-      "하정우",
-      7
-    ],
-    [
-      "한준호",
-      7
-    ],
-    [
-      "차정원",
       5
     ],
     [
-      "강유정",
+      "한준호",
+      5
+    ],
+    [
+      "하정우",
       4
     ],
     [
-      "탄핵",
-      4
-    ],
-    [
-      "범죄도시",
+      "지예은",
       3
     ],
     [
-      "현장",
+      "출신",
       3
     ],
     [
-      "업로드",
+      "미스코리아",
       3
     ],
     [
-      "임명안",
+      "임명",
       3
     ],
     [
-      "재가",
-      3
+      "결별",
+      2
     ],
     [
-      "경찰",
-      3
+      "사람",
+      2
     ],
     [
-      "내년",
+      "염정아",
       2
     ],
     [
       "결혼",
+      2
+    ],
+    [
+      "이다해",
+      2
+    ],
+    [
+      "세븐",
+      2
+    ],
+    [
+      "수술",
+      2
+    ],
+    [
+      "차정원",
+      2
+    ],
+    [
+      "우지원",
+      2
+    ],
+    [
+      "한예종",
       2
     ],
     [
@@ -1610,89 +1080,73 @@
       2
     ],
     [
-      "일파만파",
-      2
-    ],
-    [
-      "삼가달라",
-      2
-    ],
-    [
-      "설현",
-      2
-    ],
-    [
-      "지예은",
-      2
-    ],
-    [
-      "만원",
+      "둘째",
       2
     ]
   ],
   "name_freq": [
     [
       "결혼식",
-      8
+      6
     ],
     [
-      "하정우",
-      7
+      "만원",
+      6
     ],
     [
       "한준호",
-      7
-    ],
-    [
-      "차정원",
       5
     ],
     [
-      "강유정",
+      "하정우",
       4
     ],
     [
-      "탄핵",
-      4
-    ],
-    [
-      "범죄도",
+      "지예은",
       3
     ],
     [
-      "현장",
+      "출신",
       3
     ],
     [
-      "업로드",
+      "미스코",
       3
     ],
     [
-      "임명안",
+      "리아",
       3
     ],
     [
-      "재가",
+      "임명",
       3
     ],
     [
-      "경찰",
-      3
+      "결별",
+      2
     ],
     [
-      "조희대",
-      3
+      "사람",
+      2
     ],
     [
-      "내년",
+      "염정아",
       2
     ],
     [
       "결혼",
       2
+    ],
+    [
+      "이다해",
+      2
+    ],
+    [
+      "세븐",
+      2
     ]
   ],
-  "total_topics_generated": 16,
-  "valid_topics": 16,
+  "total_topics_generated": 13,
+  "valid_topics": 13,
   "excluded_duplicates": 0
 }
