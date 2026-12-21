@@ -1,16 +1,17 @@
 {
-  "scan_time": "2026-12-21 21:20:21",
+  "scan_time": "2026-12-21 23:27:02",
   "scanner_version": "v4.0",
   "source_stats": {
     "엔터 많이 본 뉴스": 30,
     "엔터 5분 랭킹": 0,
-    "스포츠 많이 본 뉴스": 20,
+    "스포츠 많이 본 뉴스": 0,
     "스포츠 5분 랭킹": 0,
+    "[폴백] 스포츠 랭킹": 30,
     "DC 연예인 갤러리": 0,
     "DC 국내야구 갤러리": 0,
     "MLB파크 불펜": 0
   },
-  "total_articles": 50,
+  "total_articles": 60,
   "articles": [
     {
       "title": "결별 소식 가득했던 2026년…한지민♥최정훈→이광수♥이선빈까지 여전히 '핑크빛'",
@@ -283,206 +284,329 @@
       "channel": "정보주는하마"
     },
     {
-      "title": "김민재(30세, 맨체스터 유나이티드), 韓 역대 16호 프리미어리거 가능할까...\"아스널-토트넘도 관심\"→\"뮌헨은 계약 연장 고려\"",
-      "url": "",
-      "source": "스포츠 많이 본 뉴스",
+      "title": "'하정우 결혼식 답례품' 편의점에?…'5만원대 가성비' 샴페인 마셔보니",
+      "url": "https://n.news.naver.com/article/018/0006428814?ntype=RANKING",
+      "source": "[폴백] 스포츠 랭킹",
       "category": "스포츠",
-      "views": 548859,
+      "views": 0,
       "rank": 1,
       "channel": "정보주는하마"
     },
     {
-      "title": "양민혁 충격의 공식발표! '병역특례 효과 없나' 또또 명단 제외 치욕…일본인 2명은 나란히 골 폭발→베스테를로도 3-2 승리",
-      "url": "",
-      "source": "스포츠 많이 본 뉴스",
+      "title": "고대생 햄버거가 ‘민주주의 매수’?…알고 보니 계엄 때도 간식 후원",
+      "url": "https://n.news.naver.com/article/018/0006428956?ntype=RANKING",
+      "source": "[폴백] 스포츠 랭킹",
       "category": "스포츠",
-      "views": 238596,
+      "views": 0,
       "rank": 2,
       "channel": "정보주는하마"
     },
     {
-      "title": "'이런 외국인 사령탑 있었나' 모레노 감독, 한국에 너무 진심이다! 전쟁기념관 깜짝 방문→코치진과 함께 '주먹 불끈'",
-      "url": "",
-      "source": "스포츠 많이 본 뉴스",
+      "title": "\"28억에 산 건물이 450억\"…서장훈, 홍대 빌딩도 내놨다",
+      "url": "https://n.news.naver.com/article/018/0006428977?ntype=RANKING",
+      "source": "[폴백] 스포츠 랭킹",
       "category": "스포츠",
-      "views": 202053,
+      "views": 0,
       "rank": 3,
-      "channel": "초구딱"
+      "channel": "정보주는하마"
     },
     {
-      "title": "두산 미쳤다! FA 박동원 4년 50억원 전격 영입 \"두산에서 나를 정말 필요로 한다는 진심 느꼈다... 비록 LG 떠나지만\"",
-      "url": "",
-      "source": "스포츠 많이 본 뉴스",
+      "title": "“98%에 속지 마라” 김어준에 고대생 임영웅이 한 말",
+      "url": "https://n.news.naver.com/article/018/0006428931?ntype=RANKING",
+      "source": "[폴백] 스포츠 랭킹",
       "category": "스포츠",
-      "views": 186963,
+      "views": 0,
       "rank": 4,
-      "channel": "초구딱"
+      "channel": "정보주는하마"
     },
     {
-      "title": "\"나중에 갚으면 될 줄 알았다\" 중학교 여자배구부 지도자의 충격 만행! 학부모 돈 300만 원 횡령→생활비·외식비로 쓰고 거짓말까지…日 발칵!",
-      "url": "",
-      "source": "스포츠 많이 본 뉴스",
+      "title": "‘“모금함 뒤에 상자 있어요”…열어보니 5700만원, 벌써 10년째",
+      "url": "https://n.news.naver.com/article/018/0006428958?ntype=RANKING",
+      "source": "[폴백] 스포츠 랭킹",
       "category": "스포츠",
-      "views": 174428,
+      "views": 0,
       "rank": 5,
       "channel": "정보주는하마"
     },
     {
-      "title": "'충격 이적' 울컥한 동생, 형은 KIA 차기 주전 응원했다…\"내가 나가야 좋죠, 이제 후배들 밥 네가 사라\"",
-      "url": "",
-      "source": "스포츠 많이 본 뉴스",
+      "title": "\"월 100만원 줄게\"…'골프 와이프' 제안한 남자의 최후",
+      "url": "https://n.news.naver.com/article/015/0005368308?ntype=RANKING",
+      "source": "[폴백] 스포츠 랭킹",
       "category": "스포츠",
-      "views": 149516,
+      "views": 0,
       "rank": 6,
       "channel": "정보주는하마"
     },
     {
-      "title": "KIA, 김호령에 대체 얼마 제시했길래?…'최형우·박찬호 악몽' 또 후회 말아야",
-      "url": "",
-      "source": "스포츠 많이 본 뉴스",
+      "title": "\"코스피 내년 4200까지 밀릴 수도…주식 늘릴 시점은 '이때'\"",
+      "url": "https://n.news.naver.com/article/015/0005368318?ntype=RANKING",
+      "source": "[폴백] 스포츠 랭킹",
       "category": "스포츠",
-      "views": 144698,
+      "views": 0,
       "rank": 7,
-      "channel": "초구딱"
+      "channel": "정보주는하마"
     },
     {
-      "title": "금요일 밤, KIA에게 주어졌던 겨우 5시간…상도의 사라진 FA, ‘원클럽맨’ 데려가는 구단의 자세",
-      "url": "",
-      "source": "스포츠 많이 본 뉴스",
+      "title": "\"새벽배송 포기 못해\" 쿠팡 고집했는데…네이버 칼 빼들었다",
+      "url": "https://n.news.naver.com/article/015/0005368309?ntype=RANKING",
+      "source": "[폴백] 스포츠 랭킹",
       "category": "스포츠",
-      "views": 141822,
+      "views": 0,
       "rank": 8,
-      "channel": "초구딱"
+      "channel": "정보주는하마"
     },
     {
-      "title": "'3년 14억 쾅' FA 배정대, 사인 앤드 트레이드로 두산 유니폼 입는다…김기연·천현재 KT행",
-      "url": "",
-      "source": "스포츠 많이 본 뉴스",
+      "title": "매달 300명씩 떠나던 '이 도시'…조 단위 돈 몰리더니 '반전'",
+      "url": "https://n.news.naver.com/article/015/0005368310?ntype=RANKING",
+      "source": "[폴백] 스포츠 랭킹",
       "category": "스포츠",
-      "views": 137537,
+      "views": 0,
       "rank": 9,
-      "channel": "초구딱"
+      "channel": "정보주는하마"
     },
     {
-      "title": "\"라면 한 그릇에 5만3000원이라니\" 실화냐, 미국 진출 2년차 현실적 고충 토로, \"햄버거는 되도록 안 먹어\"",
-      "url": "",
-      "source": "스포츠 많이 본 뉴스",
+      "title": "\"현대차가 돌아왔다\"…이재용 GV90·아틀라스 쌍끌이 주가 폭발",
+      "url": "https://n.news.naver.com/article/015/0005368280?ntype=RANKING",
+      "source": "[폴백] 스포츠 랭킹",
       "category": "스포츠",
-      "views": 133477,
+      "views": 0,
       "rank": 10,
       "channel": "정보주는하마"
     },
     {
-      "title": "\"선수 50명 방출되는 것 보고…\" 왜 한국야구까지 체크하나, 악마의 에이전트가 '구단 최고위직' 거절한 이유",
-      "url": "",
-      "source": "스포츠 많이 본 뉴스",
+      "title": "미 하원서 반도체 수출 통제 법안 가결…트럼프에 송부",
+      "url": "https://n.news.naver.com/article/008/0005458539?ntype=RANKING",
+      "source": "[폴백] 스포츠 랭킹",
       "category": "스포츠",
-      "views": 131549,
+      "views": 0,
       "rank": 11,
-      "channel": "초구딱"
+      "channel": "정보주는하마"
     },
     {
-      "title": "韓日 사로잡은 미녀 배구선수…해맑은 출근길→전 세트 투입, 팀 3대0 승리 기여 '맹활약'",
-      "url": "",
-      "source": "스포츠 많이 본 뉴스",
+      "title": "\"남편 수술비 없어\" 눈물 흘린 아내 반전…딸도 알고 있던 '불륜'",
+      "url": "https://n.news.naver.com/article/008/0005458537?ntype=RANKING",
+      "source": "[폴백] 스포츠 랭킹",
       "category": "스포츠",
-      "views": 125266,
+      "views": 0,
       "rank": 12,
       "channel": "정보주는하마"
     },
     {
-      "title": "프로야구팀도 없는데 5만 석 돔구장?...체육계는 왜 침묵하나",
-      "url": "",
-      "source": "스포츠 많이 본 뉴스",
+      "title": "13개월 딸 살해하고도 징역 7년...또 살인 저지른 뒤에야 '무기징역'",
+      "url": "https://n.news.naver.com/article/008/0005458519?ntype=RANKING",
+      "source": "[폴백] 스포츠 랭킹",
       "category": "스포츠",
-      "views": 122496,
+      "views": 0,
       "rank": 13,
       "channel": "정보주는하마"
     },
     {
-      "title": "허벅지 위로 원피스 올라가 난리 났던 그 종목…논란의 女 스포츠, 올림픽 정식 채택 초대박 보인다! 호주서 인기 폭발→2032 브리즈번서 첫선 기대",
-      "url": "",
-      "source": "스포츠 많이 본 뉴스",
+      "title": "\"아빠 잘 부탁드려요\"…회사 회식서 선물 돌린 초2 딸",
+      "url": "https://n.news.naver.com/article/008/0005458496?ntype=RANKING",
+      "source": "[폴백] 스포츠 랭킹",
       "category": "스포츠",
-      "views": 119118,
+      "views": 0,
       "rank": 14,
       "channel": "정보주는하마"
     },
     {
-      "title": "김호령 FA 계약 믿기 힘든 2가지 사실…55억 초대박, 그것도 꼴찌팀의 지갑을 열었다",
-      "url": "",
-      "source": "스포츠 많이 본 뉴스",
+      "title": "GD가 탄 '사이버트럭' 안 팔리더니...\"중고차 1억 훌쩍\" 깜짝 인기",
+      "url": "https://n.news.naver.com/article/008/0005458526?ntype=RANKING",
+      "source": "[폴백] 스포츠 랭킹",
       "category": "스포츠",
-      "views": 102640,
+      "views": 0,
       "rank": 15,
-      "channel": "초구딱"
+      "channel": "정보주는하마"
     },
     {
-      "title": "\"2억에 AV 제안 쇄도\" 폭로하더니…\"외도하면 남자친구가 '날 마구 때려도 된다'고 했다\" 日 미녀 격투기 스타, 눈물 '펑펑'→남친 폭행 인정+'황당 해명'",
-      "url": "",
-      "source": "스포츠 많이 본 뉴스",
+      "title": "온탕·냉탕 오가는 날씨...성탄절 밤부터 강력 한파·서해안 눈",
+      "url": "https://n.news.naver.com/article/052/0002450084?ntype=RANKING",
+      "source": "[폴백] 스포츠 랭킹",
       "category": "스포츠",
-      "views": 102171,
+      "views": 0,
       "rank": 16,
       "channel": "정보주는하마"
     },
     {
-      "title": "'308억' 구자욱 충격 이적, 삼성 16년 원클럽맨 드디어 전한 진심…\"많이 고마웠다 자욱아, 늘 평온한 시간 기다리길\"",
-      "url": "",
-      "source": "스포츠 많이 본 뉴스",
+      "title": "\"바지·속옷 벗기고 추행도\"...가해 병사들 경찰 수사",
+      "url": "https://n.news.naver.com/article/052/0002450106?ntype=RANKING",
+      "source": "[폴백] 스포츠 랭킹",
       "category": "스포츠",
-      "views": 93661,
+      "views": 0,
       "rank": 17,
-      "channel": "초구딱"
+      "channel": "정보주는하마"
     },
     {
-      "title": "“오늘 만나기로 약속했는데, 어제 두산과 계약했다더라\" 박동원 놓친 LG, \"다른 포수 영입 없다\"",
-      "url": "",
-      "source": "스포츠 많이 본 뉴스",
+      "title": "미국 전문가 \"미국, 한국 핵잠 의지 없어...동맹도 '구독제'로 인식\"",
+      "url": "https://n.news.naver.com/article/052/0002450112?ntype=RANKING",
+      "source": "[폴백] 스포츠 랭킹",
       "category": "스포츠",
-      "views": 91145,
+      "views": 0,
       "rank": 18,
-      "channel": "초구딱"
+      "channel": "정보주는하마"
     },
     {
-      "title": "롯데 도대체 왜 조용한가 → 발상을 뒤집은 새 수뇌부, 딱 1년만 더 기다려볼까",
-      "url": "",
-      "source": "스포츠 많이 본 뉴스",
+      "title": "중앙대 이어 연세대도 '대법원장 탄핵 규탄' 결의",
+      "url": "https://n.news.naver.com/article/052/0002450120?ntype=RANKING",
+      "source": "[폴백] 스포츠 랭킹",
       "category": "스포츠",
-      "views": 88030,
+      "views": 0,
       "rank": 19,
-      "channel": "초구딱"
+      "channel": "정보주는하마"
     },
     {
-      "title": "\"2부 강등되면 은퇴하겠습니다\" 18년 만에 일본 복귀…'강등권' 나가사키 잔류에 선수 생활 걸었다",
-      "url": "",
-      "source": "스포츠 많이 본 뉴스",
+      "title": "얼음 대신 물만 가득...강원 겨울 축제 개막 '불안'",
+      "url": "https://n.news.naver.com/article/052/0002450086?ntype=RANKING",
+      "source": "[폴백] 스포츠 랭킹",
       "category": "스포츠",
-      "views": 82610,
+      "views": 0,
       "rank": 20,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "이 대통령 모교 중앙대, 학생총회서 ‘대법원장 탄핵 규탄’ 결의안 가결",
+      "url": "https://n.news.naver.com/article/009/0005780967?ntype=RANKING",
+      "source": "[폴백] 스포츠 랭킹",
+      "category": "스포츠",
+      "views": 0,
+      "rank": 21,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "“도로위 아반떼만 봐도 화가 납니다”…그룹주ETF 흥행수익 따로갔다",
+      "url": "https://n.news.naver.com/article/009/0005780978?ntype=RANKING",
+      "source": "[폴백] 스포츠 랭킹",
+      "category": "스포츠",
+      "views": 0,
+      "rank": 22,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "“온 나라가 뒤집어진 사태에 대통령 비겁한 침묵”…靑 앞서 뭉친 두 야당",
+      "url": "https://n.news.naver.com/article/009/0005780568?ntype=RANKING",
+      "source": "[폴백] 스포츠 랭킹",
+      "category": "스포츠",
+      "views": 0,
+      "rank": 23,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "“우와, 죽이네”…‘한국차 최초 2억원대’ 제네시스 GV90, 역대급 존재감 뽐냈다",
+      "url": "https://n.news.naver.com/article/009/0005780981?ntype=RANKING",
+      "source": "[폴백] 스포츠 랭킹",
+      "category": "스포츠",
+      "views": 0,
+      "rank": 24,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "“아버지 다시 일어서길”…김동성 아들, 법원에 자필 확인서 냈다",
+      "url": "https://n.news.naver.com/article/009/0005780628?ntype=RANKING",
+      "source": "[폴백] 스포츠 랭킹",
+      "category": "스포츠",
+      "views": 0,
+      "rank": 25,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "“의원님, 인턴·직원과 성관계 안됩니다”…대놓고 ‘금지령’ 내린 이 나라, 무슨 일?",
+      "url": "https://n.news.naver.com/article/081/0003710991?ntype=RANKING",
+      "source": "[폴백] 스포츠 랭킹",
+      "category": "스포츠",
+      "views": 0,
+      "rank": 26,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "지드래곤도 탔는데 안 팔려…“내년 단종” 소식에 벌어진 일",
+      "url": "https://n.news.naver.com/article/081/0003710985?ntype=RANKING",
+      "source": "[폴백] 스포츠 랭킹",
+      "category": "스포츠",
+      "views": 0,
+      "rank": 27,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "존 리 “코스피 1만 넘어 5만도 가능…주식 팔아야 할 타이밍은”",
+      "url": "https://n.news.naver.com/article/081/0003711104?ntype=RANKING",
+      "source": "[폴백] 스포츠 랭킹",
+      "category": "스포츠",
+      "views": 0,
+      "rank": 28,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "“옷 벗고 춤춰” “팬티 내리고 성행위 강요”… 남양주 군부대 가혹행위 피해자 최소 6명",
+      "url": "https://n.news.naver.com/article/081/0003711112?ntype=RANKING",
+      "source": "[폴백] 스포츠 랭킹",
+      "category": "스포츠",
+      "views": 0,
+      "rank": 29,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "“파란불에 건넜는데”…고3 여학생, 우회전 레미콘에 치여 사망",
+      "url": "https://n.news.naver.com/article/081/0003710986?ntype=RANKING",
+      "source": "[폴백] 스포츠 랭킹",
+      "category": "스포츠",
+      "views": 0,
+      "rank": 30,
       "channel": "정보주는하마"
     }
   ],
   "channels": {
     "정보주는하마": {
-      "article_count": 40,
+      "article_count": 60,
       "topics": [
         {
-          "title": "\"논란의까지 이럴 줄은...\" 올해 팬들 분노 터진 스타 TOP10",
+          "title": "\"숨은 부자였다고?\" 연예인 자산 서열 TOP10",
+          "angle_type": "자산·몸값",
+          "article_count": 5,
+          "source_article": "\"제작진에겐 '40억 이상' 갚았다더니…\" 이혜영, 이상민 빚 폭로 뒤 '엇갈린 진술' 파장",
+          "source_url": "https://m.entertain.naver.com/article/117/0004134573",
+          "source_name": "엔터 많이 본 뉴스",
+          "related_names": [
+            "제작진",
+            "에겐",
+            "갚았다",
+            "더니",
+            "이혜영"
+          ],
+          "template": "자산 서열",
+          "score": 8.4,
+          "dup_check": {
+            "is_duplicate": false,
+            "status": "통과",
+            "matched_title": "",
+            "matched_views": 0,
+            "reason": ""
+          },
+          "table": {
+            "headers": [
+              "이름",
+              "주요 수입원",
+              "추정 자산",
+              "자산 특이점"
+            ]
+          },
+          "channel": "정보주는하마"
+        },
+        {
+          "title": "\"올해 대체 무슨 일이\" 팬들 충격 받은 스타 TOP10",
           "angle_type": "논란·사건",
-          "article_count": 6,
+          "article_count": 4,
           "source_article": "전청조와 똑같이 생긴 쌍둥이 동생 전창조 누구?..\"사기 수법 중 하나\"",
           "source_url": "https://m.entertain.naver.com/article/076/0004476669",
           "source_name": "엔터 많이 본 뉴스",
           "related_names": [
-            "논란의",
-            "눈물",
-            "더니",
             "전청조",
-            "똑같이"
+            "똑같이",
+            "생긴",
+            "쌍둥이",
+            "동생"
           ],
           "template": "논란 집합",
-          "score": 7.5,
+          "score": 7.0,
           "dup_check": {
             "is_duplicate": false,
             "status": "통과",
@@ -501,21 +625,21 @@
           "channel": "정보주는하마"
         },
         {
-          "title": "\"이 둘이 가족이라고?\" 놀라운 연예계 혈연 TOP10",
+          "title": "\"김동성이랑 형제였다고?\" 놀라운 연예계 가족 TOP10",
           "angle_type": "가족·혈연",
-          "article_count": 6,
+          "article_count": 9,
           "source_article": "'♥김태희' 비, 훌쩍 큰 딸과 홍콩 포착..185cm 父 어깨까지 자랐네",
           "source_url": "https://m.entertain.naver.com/article/076/0004476816",
           "source_name": "엔터 많이 본 뉴스",
           "related_names": [
+            "김동성",
+            "개월",
+            "눈물",
             "김태희",
-            "훌쩍",
-            "딸과",
-            "홍콩",
-            "포착"
+            "훌쩍"
           ],
           "template": "동갑내기",
-          "score": 7.1,
+          "score": 6.8,
           "dup_check": {
             "is_duplicate": false,
             "status": "통과",
@@ -536,7 +660,7 @@
         {
           "title": "\"결혼 결혼 상대가 누구?\" 화제의 결혼 발표 스타 TOP10",
           "angle_type": "결혼·이혼",
-          "article_count": 7,
+          "article_count": 8,
           "source_article": "연예계 결혼 소식 또 나왔다…오늘(20일) 품절녀 대열 합류, 주인공은 '무한도전 주모' 심정은",
           "source_url": "https://m.entertain.naver.com/article/312/0000789713",
           "source_name": "엔터 많이 본 뉴스",
@@ -562,39 +686,6 @@
               "배우자",
               "결혼 시점",
               "화제 포인트"
-            ]
-          },
-          "channel": "정보주는하마"
-        },
-        {
-          "title": "\"승리, 역대급 기록?\" 스포츠 레전드 기록 TOP10",
-          "angle_type": "스포츠",
-          "article_count": 3,
-          "source_article": "양민혁 충격의 공식발표! '병역특례 효과 없나' 또또 명단 제외 치욕…일본인 2명은 나란히 골 폭발→베스테를로도 3-2 승리",
-          "source_url": "",
-          "source_name": "스포츠 많이 본 뉴스",
-          "related_names": [
-            "승리",
-            "양민혁",
-            "충격의",
-            "공식발",
-            "병역특"
-          ],
-          "template": "스포츠 기록",
-          "score": 6.8,
-          "dup_check": {
-            "is_duplicate": false,
-            "status": "통과",
-            "matched_title": "",
-            "matched_views": 0,
-            "reason": ""
-          },
-          "table": {
-            "headers": [
-              "선수",
-              "소속팀",
-              "기록 내용",
-              "기록 가치"
             ]
           },
           "channel": "정보주는하마"
@@ -629,20 +720,16 @@
           "channel": "정보주는하마"
         },
         {
-          "title": "\"더니, 자산이 이 정도였다고?\" 연예인 숨은 자산 서열 TOP10",
-          "angle_type": "자산·몸값",
-          "article_count": 2,
-          "source_article": "\"2억에 AV 제안 쇄도\" 폭로하더니…\"외도하면 남자친구가 '날 마구 때려도 된다'고 했다\" 日 미녀 격투기 스타, 눈물 '펑펑'→남친 폭행 인정+'황당 해명'",
-          "source_url": "",
-          "source_name": "스포츠 많이 본 뉴스",
+          "title": "\"만원\" 관련 화제 스타 TOP10",
+          "angle_type": "👤 만원",
+          "article_count": 5,
+          "source_article": "양세찬, 인생을 어떻게 살았길래…'런닝맨' 제작진 \"55만원 순금 케이크 선물\"",
+          "source_url": "https://m.entertain.naver.com/article/312/0000789769",
+          "source_name": "엔터 많이 본 뉴스",
           "related_names": [
-            "더니",
-            "제작진",
-            "에겐",
-            "갚았다",
-            "이혜영"
+            "만원"
           ],
-          "template": "자산 서열",
+          "template": "인맥",
           "score": 6.5,
           "dup_check": {
             "is_duplicate": false,
@@ -654,9 +741,71 @@
           "table": {
             "headers": [
               "이름",
-              "주요 수입원",
-              "추정 자산",
-              "자산 특이점"
+              "분류",
+              "이슈 내용",
+              "현재 상황"
+            ]
+          },
+          "channel": "정보주는하마"
+        },
+        {
+          "title": "\"알고, 대체 무슨 일이?\" 알고 관련 이슈 총정리",
+          "angle_type": "👤 알고",
+          "article_count": 3,
+          "source_article": "박경혜, 논란의 성북구집 알고 보니 월세 61만 원 \"집주인이 하자 보수해줘\"",
+          "source_url": "https://m.entertain.naver.com/article/076/0004476766",
+          "source_name": "엔터 많이 본 뉴스",
+          "related_names": [
+            "알고"
+          ],
+          "template": "논란 집합",
+          "score": 6.5,
+          "dup_check": {
+            "is_duplicate": false,
+            "status": "통과",
+            "matched_title": "",
+            "matched_views": 0,
+            "reason": ""
+          },
+          "table": {
+            "headers": [
+              "이름",
+              "소속·직업",
+              "논란 내용",
+              "현재 상황"
+            ]
+          },
+          "channel": "정보주는하마"
+        },
+        {
+          "title": "\"죽을 고비 넘기고 돌아왔다\" 투병 이겨낸 스타 TOP10",
+          "angle_type": "투병·건강",
+          "article_count": 3,
+          "source_article": "'혈액암 완치' 허지웅, 흰머리 가득한 근황 공개…환갑잔치서 \"오래 살자\" 눈물",
+          "source_url": "https://m.entertain.naver.com/article/213/0001412465",
+          "source_name": "엔터 많이 본 뉴스",
+          "related_names": [
+            "눈물",
+            "혈액암",
+            "완치",
+            "허지웅",
+            "흰머리"
+          ],
+          "template": "투병 극복",
+          "score": 6.3,
+          "dup_check": {
+            "is_duplicate": false,
+            "status": "통과",
+            "matched_title": "",
+            "matched_views": 0,
+            "reason": ""
+          },
+          "table": {
+            "headers": [
+              "이름",
+              "투병 질환",
+              "공백기",
+              "복귀 작품"
             ]
           },
           "channel": "정보주는하마"
@@ -691,17 +840,17 @@
           "channel": "정보주는하마"
         },
         {
-          "title": "\"만원\" 관련 화제 스타 TOP10",
-          "angle_type": "👤 만원",
+          "title": "\"깜짝 결혼설?\" 깜짝 연애사 총정리",
+          "angle_type": "👤 깜짝",
           "article_count": 3,
-          "source_article": "양세찬, 인생을 어떻게 살았길래…'런닝맨' 제작진 \"55만원 순금 케이크 선물\"",
-          "source_url": "https://m.entertain.naver.com/article/312/0000789769",
+          "source_article": "이현이, '♥남편' S전자 부장이지만…228만원 고가 트리에 깜짝 \"오너먼트 뺀 가격\" (워킹맘이현이)",
+          "source_url": "https://m.entertain.naver.com/article/311/0002091448",
           "source_name": "엔터 많이 본 뉴스",
           "related_names": [
-            "만원"
+            "깜짝"
           ],
-          "template": "인맥",
-          "score": 6.0,
+          "template": "결혼 화제",
+          "score": 6.3,
           "dup_check": {
             "is_duplicate": false,
             "status": "통과",
@@ -712,29 +861,25 @@
           "table": {
             "headers": [
               "이름",
-              "분류",
-              "이슈 내용",
-              "현재 상황"
+              "배우자",
+              "결혼 시점",
+              "화제 포인트"
             ]
           },
           "channel": "정보주는하마"
         },
         {
-          "title": "\"그때 그 사람, 지금은?\" 근황 궁금한 스타 TOP10",
-          "angle_type": "복귀·근황",
-          "article_count": 2,
-          "source_article": "'혈액암 완치' 허지웅, 흰머리 가득한 근황 공개…환갑잔치서 \"오래 살자\" 눈물",
-          "source_url": "https://m.entertain.naver.com/article/213/0001412465",
+          "title": "\"내년 결혼설?\" 내년 연애사 총정리",
+          "angle_type": "👤 내년",
+          "article_count": 3,
+          "source_article": "'아빠되는' 허경환, 미모의 ♥예비신부와 내년 상반기 결혼..\"최근 상견례\"(종합)",
+          "source_url": "https://m.entertain.naver.com/article/109/0005655854",
           "source_name": "엔터 많이 본 뉴스",
           "related_names": [
-            "혈액암",
-            "완치",
-            "허지웅",
-            "흰머리",
-            "가득한"
+            "내년"
           ],
-          "template": "장기 공백 복귀",
-          "score": 5.8,
+          "template": "결혼 화제",
+          "score": 6.3,
           "dup_check": {
             "is_duplicate": false,
             "status": "통과",
@@ -745,9 +890,9 @@
           "table": {
             "headers": [
               "이름",
-              "공백 기간",
-              "공백 사유",
-              "복귀 작품"
+              "배우자",
+              "결혼 시점",
+              "화제 포인트"
             ]
           },
           "channel": "정보주는하마"
@@ -759,15 +904,27 @@
           6
         ],
         [
+          "만원",
+          5
+        ],
+        [
           "허경환",
           5
         ],
         [
-          "만원",
+          "눈물",
           3
         ],
         [
-          "눈물",
+          "깜짝",
+          3
+        ],
+        [
+          "알고",
+          3
+        ],
+        [
+          "내년",
           3
         ],
         [
@@ -775,7 +932,7 @@
           2
         ],
         [
-          "베드신",
+          "너무",
           2
         ],
         [
@@ -783,11 +940,11 @@
           2
         ],
         [
-          "너무",
+          "베드신",
           2
         ],
         [
-          "장나라",
+          "선물",
           2
         ],
         [
@@ -795,7 +952,23 @@
           2
         ],
         [
-          "깜짝",
+          "장나라",
+          2
+        ],
+        [
+          "훌쩍",
+          2
+        ],
+        [
+          "김동성",
+          2
+        ],
+        [
+          "개월",
+          2
+        ],
+        [
+          "남편",
           2
         ],
         [
@@ -805,34 +978,6 @@
         [
           "임신",
           2
-        ],
-        [
-          "동생",
-          2
-        ],
-        [
-          "좋아",
-          2
-        ],
-        [
-          "논란의",
-          2
-        ],
-        [
-          "원이",
-          2
-        ],
-        [
-          "리센느",
-          2
-        ],
-        [
-          "혼전임신",
-          2
-        ],
-        [
-          "알았다",
-          2
         ]
       ],
       "name_freq": [
@@ -841,23 +986,35 @@
           6
         ],
         [
-          "허경환",
+          "만원",
           5
         ],
         [
-          "만원",
-          3
+          "허경환",
+          5
         ],
         [
           "눈물",
           3
         ],
         [
-          "더니",
+          "깜짝",
+          3
+        ],
+        [
+          "알고",
+          3
+        ],
+        [
+          "내년",
           3
         ],
         [
           "소식",
+          2
+        ],
+        [
+          "너무",
           2
         ],
         [
@@ -869,7 +1026,7 @@
           2
         ],
         [
-          "너무",
+          "선물",
           2
         ],
         [
@@ -877,264 +1034,95 @@
           2
         ],
         [
-          "장나라",
-          2
-        ],
-        [
           "시청률",
           2
         ],
         [
-          "깜짝",
-          2
-        ],
-        [
-          "얼굴",
-          2
-        ],
-        [
-          "임신",
+          "장나라",
           2
         ]
       ],
       "angle_scores": [
         [
           "자산·몸값",
-          2
+          5
         ],
         [
           "논란·사건",
-          6
+          4
         ],
         [
           "결혼·이혼",
-          7
+          8
         ],
         [
-          "복귀·근황",
-          2
-        ],
-        [
-          "스포츠",
+          "투병·건강",
           3
         ],
         [
           "가족·혈연",
-          6
+          9
         ]
       ]
     },
     "초구딱": {
-      "article_count": 10,
-      "topics": [
-        {
-          "title": "\"두산, 자산이 이 정도였다고?\" 연예인 숨은 자산 서열 TOP10",
-          "angle_type": "자산·몸값",
-          "article_count": 4,
-          "source_article": "두산 미쳤다! FA 박동원 4년 50억원 전격 영입 \"두산에서 나를 정말 필요로 한다는 진심 느꼈다... 비록 LG 떠나지만\"",
-          "source_url": "",
-          "source_name": "스포츠 많이 본 뉴스",
-          "related_names": [
-            "두산",
-            "진심",
-            "미쳤다",
-            "박동원",
-            "억원"
-          ],
-          "template": "자산 서열",
-          "score": 7.0,
-          "dup_check": {
-            "is_duplicate": false,
-            "status": "통과",
-            "matched_title": "",
-            "matched_views": 0,
-            "reason": ""
-          },
-          "table": {
-            "headers": [
-              "이름",
-              "주요 수입원",
-              "추정 자산",
-              "자산 특이점"
-            ]
-          },
-          "channel": "초구딱"
-        },
-        {
-          "title": "\"두산, 역대급 기록?\" 스포츠 레전드 기록 TOP10",
-          "angle_type": "스포츠",
-          "article_count": 6,
-          "source_article": "'이런 외국인 사령탑 있었나' 모레노 감독, 한국에 너무 진심이다! 전쟁기념관 깜짝 방문→코치진과 함께 '주먹 불끈'",
-          "source_url": "",
-          "source_name": "스포츠 많이 본 뉴스",
-          "related_names": [
-            "두산",
-            "이런",
-            "외국인",
-            "사령탑",
-            "있었나"
-          ],
-          "template": "스포츠 기록",
-          "score": 6.8,
-          "dup_check": {
-            "is_duplicate": false,
-            "status": "통과",
-            "matched_title": "",
-            "matched_views": 0,
-            "reason": ""
-          },
-          "table": {
-            "headers": [
-              "선수",
-              "소속팀",
-              "기록 내용",
-              "기록 가치"
-            ]
-          },
-          "channel": "초구딱"
-        }
-      ],
-      "keyword_freq": [
-        [
-          "두산",
-          2
-        ],
-        [
-          "영입",
-          2
-        ],
-        [
-          "진심",
-          2
-        ],
-        [
-          "박동원",
-          2
-        ],
-        [
-          "시간",
-          2
-        ],
-        [
-          "원클럽맨",
-          2
-        ],
-        [
-          "외국인",
-          1
-        ],
-        [
-          "깜짝",
-          1
-        ],
-        [
-          "사령탑",
-          1
-        ],
-        [
-          "진심이다",
-          1
-        ],
-        [
-          "감독",
-          1
-        ],
-        [
-          "주먹",
-          1
-        ],
-        [
-          "모레노",
-          1
-        ],
-        [
-          "이런",
-          1
-        ],
-        [
-          "방문",
-          1
-        ],
-        [
-          "불끈",
-          1
-        ],
-        [
-          "있었나",
-          1
-        ],
-        [
-          "코치진과",
-          1
-        ],
-        [
-          "한국에",
-          1
-        ],
-        [
-          "전쟁기념관",
-          1
-        ]
-      ],
-      "name_freq": [
-        [
-          "두산",
-          2
-        ],
-        [
-          "진심",
-          2
-        ],
-        [
-          "박동원",
-          2
-        ],
-        [
-          "영입",
-          2
-        ],
-        [
-          "김호령",
-          2
-        ],
-        [
-          "시간",
-          2
-        ],
-        [
-          "원클럽",
-          2
-        ]
-      ],
-      "angle_scores": [
-        [
-          "자산·몸값",
-          4
-        ],
-        [
-          "스포츠",
-          6
-        ]
-      ]
+      "article_count": 0,
+      "topics": [],
+      "keyword_freq": [],
+      "name_freq": [],
+      "angle_scores": []
     }
   },
   "topics": [
     {
-      "title": "\"논란의까지 이럴 줄은...\" 올해 팬들 분노 터진 스타 TOP10",
+      "title": "\"숨은 부자였다고?\" 연예인 자산 서열 TOP10",
+      "angle_type": "자산·몸값",
+      "article_count": 5,
+      "source_article": "\"제작진에겐 '40억 이상' 갚았다더니…\" 이혜영, 이상민 빚 폭로 뒤 '엇갈린 진술' 파장",
+      "source_url": "https://m.entertain.naver.com/article/117/0004134573",
+      "source_name": "엔터 많이 본 뉴스",
+      "related_names": [
+        "제작진",
+        "에겐",
+        "갚았다",
+        "더니",
+        "이혜영"
+      ],
+      "template": "자산 서열",
+      "score": 8.4,
+      "dup_check": {
+        "is_duplicate": false,
+        "status": "통과",
+        "matched_title": "",
+        "matched_views": 0,
+        "reason": ""
+      },
+      "table": {
+        "headers": [
+          "이름",
+          "주요 수입원",
+          "추정 자산",
+          "자산 특이점"
+        ]
+      },
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "\"올해 대체 무슨 일이\" 팬들 충격 받은 스타 TOP10",
       "angle_type": "논란·사건",
-      "article_count": 6,
+      "article_count": 4,
       "source_article": "전청조와 똑같이 생긴 쌍둥이 동생 전창조 누구?..\"사기 수법 중 하나\"",
       "source_url": "https://m.entertain.naver.com/article/076/0004476669",
       "source_name": "엔터 많이 본 뉴스",
       "related_names": [
-        "논란의",
-        "눈물",
-        "더니",
         "전청조",
-        "똑같이"
+        "똑같이",
+        "생긴",
+        "쌍둥이",
+        "동생"
       ],
       "template": "논란 집합",
-      "score": 7.5,
+      "score": 7.0,
       "dup_check": {
         "is_duplicate": false,
         "status": "통과",
@@ -1153,21 +1141,21 @@
       "channel": "정보주는하마"
     },
     {
-      "title": "\"이 둘이 가족이라고?\" 놀라운 연예계 혈연 TOP10",
+      "title": "\"김동성이랑 형제였다고?\" 놀라운 연예계 가족 TOP10",
       "angle_type": "가족·혈연",
-      "article_count": 6,
+      "article_count": 9,
       "source_article": "'♥김태희' 비, 훌쩍 큰 딸과 홍콩 포착..185cm 父 어깨까지 자랐네",
       "source_url": "https://m.entertain.naver.com/article/076/0004476816",
       "source_name": "엔터 많이 본 뉴스",
       "related_names": [
+        "김동성",
+        "개월",
+        "눈물",
         "김태희",
-        "훌쩍",
-        "딸과",
-        "홍콩",
-        "포착"
+        "훌쩍"
       ],
       "template": "동갑내기",
-      "score": 7.1,
+      "score": 6.8,
       "dup_check": {
         "is_duplicate": false,
         "status": "통과",
@@ -1188,7 +1176,7 @@
     {
       "title": "\"결혼 결혼 상대가 누구?\" 화제의 결혼 발표 스타 TOP10",
       "angle_type": "결혼·이혼",
-      "article_count": 7,
+      "article_count": 8,
       "source_article": "연예계 결혼 소식 또 나왔다…오늘(20일) 품절녀 대열 합류, 주인공은 '무한도전 주모' 심정은",
       "source_url": "https://m.entertain.naver.com/article/312/0000789713",
       "source_name": "엔터 많이 본 뉴스",
@@ -1214,39 +1202,6 @@
           "배우자",
           "결혼 시점",
           "화제 포인트"
-        ]
-      },
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "\"승리, 역대급 기록?\" 스포츠 레전드 기록 TOP10",
-      "angle_type": "스포츠",
-      "article_count": 3,
-      "source_article": "양민혁 충격의 공식발표! '병역특례 효과 없나' 또또 명단 제외 치욕…일본인 2명은 나란히 골 폭발→베스테를로도 3-2 승리",
-      "source_url": "",
-      "source_name": "스포츠 많이 본 뉴스",
-      "related_names": [
-        "승리",
-        "양민혁",
-        "충격의",
-        "공식발",
-        "병역특"
-      ],
-      "template": "스포츠 기록",
-      "score": 6.8,
-      "dup_check": {
-        "is_duplicate": false,
-        "status": "통과",
-        "matched_title": "",
-        "matched_views": 0,
-        "reason": ""
-      },
-      "table": {
-        "headers": [
-          "선수",
-          "소속팀",
-          "기록 내용",
-          "기록 가치"
         ]
       },
       "channel": "정보주는하마"
@@ -1281,20 +1236,16 @@
       "channel": "정보주는하마"
     },
     {
-      "title": "\"더니, 자산이 이 정도였다고?\" 연예인 숨은 자산 서열 TOP10",
-      "angle_type": "자산·몸값",
-      "article_count": 2,
-      "source_article": "\"2억에 AV 제안 쇄도\" 폭로하더니…\"외도하면 남자친구가 '날 마구 때려도 된다'고 했다\" 日 미녀 격투기 스타, 눈물 '펑펑'→남친 폭행 인정+'황당 해명'",
-      "source_url": "",
-      "source_name": "스포츠 많이 본 뉴스",
+      "title": "\"만원\" 관련 화제 스타 TOP10",
+      "angle_type": "👤 만원",
+      "article_count": 5,
+      "source_article": "양세찬, 인생을 어떻게 살았길래…'런닝맨' 제작진 \"55만원 순금 케이크 선물\"",
+      "source_url": "https://m.entertain.naver.com/article/312/0000789769",
+      "source_name": "엔터 많이 본 뉴스",
       "related_names": [
-        "더니",
-        "제작진",
-        "에겐",
-        "갚았다",
-        "이혜영"
+        "만원"
       ],
-      "template": "자산 서열",
+      "template": "인맥",
       "score": 6.5,
       "dup_check": {
         "is_duplicate": false,
@@ -1306,9 +1257,71 @@
       "table": {
         "headers": [
           "이름",
-          "주요 수입원",
-          "추정 자산",
-          "자산 특이점"
+          "분류",
+          "이슈 내용",
+          "현재 상황"
+        ]
+      },
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "\"알고, 대체 무슨 일이?\" 알고 관련 이슈 총정리",
+      "angle_type": "👤 알고",
+      "article_count": 3,
+      "source_article": "박경혜, 논란의 성북구집 알고 보니 월세 61만 원 \"집주인이 하자 보수해줘\"",
+      "source_url": "https://m.entertain.naver.com/article/076/0004476766",
+      "source_name": "엔터 많이 본 뉴스",
+      "related_names": [
+        "알고"
+      ],
+      "template": "논란 집합",
+      "score": 6.5,
+      "dup_check": {
+        "is_duplicate": false,
+        "status": "통과",
+        "matched_title": "",
+        "matched_views": 0,
+        "reason": ""
+      },
+      "table": {
+        "headers": [
+          "이름",
+          "소속·직업",
+          "논란 내용",
+          "현재 상황"
+        ]
+      },
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "\"죽을 고비 넘기고 돌아왔다\" 투병 이겨낸 스타 TOP10",
+      "angle_type": "투병·건강",
+      "article_count": 3,
+      "source_article": "'혈액암 완치' 허지웅, 흰머리 가득한 근황 공개…환갑잔치서 \"오래 살자\" 눈물",
+      "source_url": "https://m.entertain.naver.com/article/213/0001412465",
+      "source_name": "엔터 많이 본 뉴스",
+      "related_names": [
+        "눈물",
+        "혈액암",
+        "완치",
+        "허지웅",
+        "흰머리"
+      ],
+      "template": "투병 극복",
+      "score": 6.3,
+      "dup_check": {
+        "is_duplicate": false,
+        "status": "통과",
+        "matched_title": "",
+        "matched_views": 0,
+        "reason": ""
+      },
+      "table": {
+        "headers": [
+          "이름",
+          "투병 질환",
+          "공백기",
+          "복귀 작품"
         ]
       },
       "channel": "정보주는하마"
@@ -1343,17 +1356,17 @@
       "channel": "정보주는하마"
     },
     {
-      "title": "\"만원\" 관련 화제 스타 TOP10",
-      "angle_type": "👤 만원",
+      "title": "\"깜짝 결혼설?\" 깜짝 연애사 총정리",
+      "angle_type": "👤 깜짝",
       "article_count": 3,
-      "source_article": "양세찬, 인생을 어떻게 살았길래…'런닝맨' 제작진 \"55만원 순금 케이크 선물\"",
-      "source_url": "https://m.entertain.naver.com/article/312/0000789769",
+      "source_article": "이현이, '♥남편' S전자 부장이지만…228만원 고가 트리에 깜짝 \"오너먼트 뺀 가격\" (워킹맘이현이)",
+      "source_url": "https://m.entertain.naver.com/article/311/0002091448",
       "source_name": "엔터 많이 본 뉴스",
       "related_names": [
-        "만원"
+        "깜짝"
       ],
-      "template": "인맥",
-      "score": 6.0,
+      "template": "결혼 화제",
+      "score": 6.3,
       "dup_check": {
         "is_duplicate": false,
         "status": "통과",
@@ -1364,29 +1377,25 @@
       "table": {
         "headers": [
           "이름",
-          "분류",
-          "이슈 내용",
-          "현재 상황"
+          "배우자",
+          "결혼 시점",
+          "화제 포인트"
         ]
       },
       "channel": "정보주는하마"
     },
     {
-      "title": "\"그때 그 사람, 지금은?\" 근황 궁금한 스타 TOP10",
-      "angle_type": "복귀·근황",
-      "article_count": 2,
-      "source_article": "'혈액암 완치' 허지웅, 흰머리 가득한 근황 공개…환갑잔치서 \"오래 살자\" 눈물",
-      "source_url": "https://m.entertain.naver.com/article/213/0001412465",
+      "title": "\"내년 결혼설?\" 내년 연애사 총정리",
+      "angle_type": "👤 내년",
+      "article_count": 3,
+      "source_article": "'아빠되는' 허경환, 미모의 ♥예비신부와 내년 상반기 결혼..\"최근 상견례\"(종합)",
+      "source_url": "https://m.entertain.naver.com/article/109/0005655854",
       "source_name": "엔터 많이 본 뉴스",
       "related_names": [
-        "혈액암",
-        "완치",
-        "허지웅",
-        "흰머리",
-        "가득한"
+        "내년"
       ],
-      "template": "장기 공백 복귀",
-      "score": 5.8,
+      "template": "결혼 화제",
+      "score": 6.3,
       "dup_check": {
         "is_duplicate": false,
         "status": "통과",
@@ -1397,97 +1406,64 @@
       "table": {
         "headers": [
           "이름",
-          "공백 기간",
-          "공백 사유",
-          "복귀 작품"
+          "배우자",
+          "결혼 시점",
+          "화제 포인트"
         ]
       },
       "channel": "정보주는하마"
-    },
-    {
-      "title": "\"두산, 자산이 이 정도였다고?\" 연예인 숨은 자산 서열 TOP10",
-      "angle_type": "자산·몸값",
-      "article_count": 4,
-      "source_article": "두산 미쳤다! FA 박동원 4년 50억원 전격 영입 \"두산에서 나를 정말 필요로 한다는 진심 느꼈다... 비록 LG 떠나지만\"",
-      "source_url": "",
-      "source_name": "스포츠 많이 본 뉴스",
-      "related_names": [
-        "두산",
-        "진심",
-        "미쳤다",
-        "박동원",
-        "억원"
-      ],
-      "template": "자산 서열",
-      "score": 7.0,
-      "dup_check": {
-        "is_duplicate": false,
-        "status": "통과",
-        "matched_title": "",
-        "matched_views": 0,
-        "reason": ""
-      },
-      "table": {
-        "headers": [
-          "이름",
-          "주요 수입원",
-          "추정 자산",
-          "자산 특이점"
-        ]
-      },
-      "channel": "초구딱"
-    },
-    {
-      "title": "\"두산, 역대급 기록?\" 스포츠 레전드 기록 TOP10",
-      "angle_type": "스포츠",
-      "article_count": 6,
-      "source_article": "'이런 외국인 사령탑 있었나' 모레노 감독, 한국에 너무 진심이다! 전쟁기념관 깜짝 방문→코치진과 함께 '주먹 불끈'",
-      "source_url": "",
-      "source_name": "스포츠 많이 본 뉴스",
-      "related_names": [
-        "두산",
-        "이런",
-        "외국인",
-        "사령탑",
-        "있었나"
-      ],
-      "template": "스포츠 기록",
-      "score": 6.8,
-      "dup_check": {
-        "is_duplicate": false,
-        "status": "통과",
-        "matched_title": "",
-        "matched_views": 0,
-        "reason": ""
-      },
-      "table": {
-        "headers": [
-          "선수",
-          "소속팀",
-          "기록 내용",
-          "기록 가치"
-        ]
-      },
-      "channel": "초구딱"
     }
   ],
   "all_topics": [
     {
-      "title": "\"논란의까지 이럴 줄은...\" 올해 팬들 분노 터진 스타 TOP10",
+      "title": "\"숨은 부자였다고?\" 연예인 자산 서열 TOP10",
+      "angle_type": "자산·몸값",
+      "article_count": 5,
+      "source_article": "\"제작진에겐 '40억 이상' 갚았다더니…\" 이혜영, 이상민 빚 폭로 뒤 '엇갈린 진술' 파장",
+      "source_url": "https://m.entertain.naver.com/article/117/0004134573",
+      "source_name": "엔터 많이 본 뉴스",
+      "related_names": [
+        "제작진",
+        "에겐",
+        "갚았다",
+        "더니",
+        "이혜영"
+      ],
+      "template": "자산 서열",
+      "score": 8.4,
+      "dup_check": {
+        "is_duplicate": false,
+        "status": "통과",
+        "matched_title": "",
+        "matched_views": 0,
+        "reason": ""
+      },
+      "table": {
+        "headers": [
+          "이름",
+          "주요 수입원",
+          "추정 자산",
+          "자산 특이점"
+        ]
+      },
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "\"올해 대체 무슨 일이\" 팬들 충격 받은 스타 TOP10",
       "angle_type": "논란·사건",
-      "article_count": 6,
+      "article_count": 4,
       "source_article": "전청조와 똑같이 생긴 쌍둥이 동생 전창조 누구?..\"사기 수법 중 하나\"",
       "source_url": "https://m.entertain.naver.com/article/076/0004476669",
       "source_name": "엔터 많이 본 뉴스",
       "related_names": [
-        "논란의",
-        "눈물",
-        "더니",
         "전청조",
-        "똑같이"
+        "똑같이",
+        "생긴",
+        "쌍둥이",
+        "동생"
       ],
       "template": "논란 집합",
-      "score": 7.5,
+      "score": 7.0,
       "dup_check": {
         "is_duplicate": false,
         "status": "통과",
@@ -1506,21 +1482,21 @@
       "channel": "정보주는하마"
     },
     {
-      "title": "\"이 둘이 가족이라고?\" 놀라운 연예계 혈연 TOP10",
+      "title": "\"김동성이랑 형제였다고?\" 놀라운 연예계 가족 TOP10",
       "angle_type": "가족·혈연",
-      "article_count": 6,
+      "article_count": 9,
       "source_article": "'♥김태희' 비, 훌쩍 큰 딸과 홍콩 포착..185cm 父 어깨까지 자랐네",
       "source_url": "https://m.entertain.naver.com/article/076/0004476816",
       "source_name": "엔터 많이 본 뉴스",
       "related_names": [
+        "김동성",
+        "개월",
+        "눈물",
         "김태희",
-        "훌쩍",
-        "딸과",
-        "홍콩",
-        "포착"
+        "훌쩍"
       ],
       "template": "동갑내기",
-      "score": 7.1,
+      "score": 6.8,
       "dup_check": {
         "is_duplicate": false,
         "status": "통과",
@@ -1541,7 +1517,7 @@
     {
       "title": "\"결혼 결혼 상대가 누구?\" 화제의 결혼 발표 스타 TOP10",
       "angle_type": "결혼·이혼",
-      "article_count": 7,
+      "article_count": 8,
       "source_article": "연예계 결혼 소식 또 나왔다…오늘(20일) 품절녀 대열 합류, 주인공은 '무한도전 주모' 심정은",
       "source_url": "https://m.entertain.naver.com/article/312/0000789713",
       "source_name": "엔터 많이 본 뉴스",
@@ -1567,39 +1543,6 @@
           "배우자",
           "결혼 시점",
           "화제 포인트"
-        ]
-      },
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "\"승리, 역대급 기록?\" 스포츠 레전드 기록 TOP10",
-      "angle_type": "스포츠",
-      "article_count": 3,
-      "source_article": "양민혁 충격의 공식발표! '병역특례 효과 없나' 또또 명단 제외 치욕…일본인 2명은 나란히 골 폭발→베스테를로도 3-2 승리",
-      "source_url": "",
-      "source_name": "스포츠 많이 본 뉴스",
-      "related_names": [
-        "승리",
-        "양민혁",
-        "충격의",
-        "공식발",
-        "병역특"
-      ],
-      "template": "스포츠 기록",
-      "score": 6.8,
-      "dup_check": {
-        "is_duplicate": false,
-        "status": "통과",
-        "matched_title": "",
-        "matched_views": 0,
-        "reason": ""
-      },
-      "table": {
-        "headers": [
-          "선수",
-          "소속팀",
-          "기록 내용",
-          "기록 가치"
         ]
       },
       "channel": "정보주는하마"
@@ -1634,20 +1577,16 @@
       "channel": "정보주는하마"
     },
     {
-      "title": "\"더니, 자산이 이 정도였다고?\" 연예인 숨은 자산 서열 TOP10",
-      "angle_type": "자산·몸값",
-      "article_count": 2,
-      "source_article": "\"2억에 AV 제안 쇄도\" 폭로하더니…\"외도하면 남자친구가 '날 마구 때려도 된다'고 했다\" 日 미녀 격투기 스타, 눈물 '펑펑'→남친 폭행 인정+'황당 해명'",
-      "source_url": "",
-      "source_name": "스포츠 많이 본 뉴스",
+      "title": "\"만원\" 관련 화제 스타 TOP10",
+      "angle_type": "👤 만원",
+      "article_count": 5,
+      "source_article": "양세찬, 인생을 어떻게 살았길래…'런닝맨' 제작진 \"55만원 순금 케이크 선물\"",
+      "source_url": "https://m.entertain.naver.com/article/312/0000789769",
+      "source_name": "엔터 많이 본 뉴스",
       "related_names": [
-        "더니",
-        "제작진",
-        "에겐",
-        "갚았다",
-        "이혜영"
+        "만원"
       ],
-      "template": "자산 서열",
+      "template": "인맥",
       "score": 6.5,
       "dup_check": {
         "is_duplicate": false,
@@ -1659,9 +1598,71 @@
       "table": {
         "headers": [
           "이름",
-          "주요 수입원",
-          "추정 자산",
-          "자산 특이점"
+          "분류",
+          "이슈 내용",
+          "현재 상황"
+        ]
+      },
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "\"알고, 대체 무슨 일이?\" 알고 관련 이슈 총정리",
+      "angle_type": "👤 알고",
+      "article_count": 3,
+      "source_article": "박경혜, 논란의 성북구집 알고 보니 월세 61만 원 \"집주인이 하자 보수해줘\"",
+      "source_url": "https://m.entertain.naver.com/article/076/0004476766",
+      "source_name": "엔터 많이 본 뉴스",
+      "related_names": [
+        "알고"
+      ],
+      "template": "논란 집합",
+      "score": 6.5,
+      "dup_check": {
+        "is_duplicate": false,
+        "status": "통과",
+        "matched_title": "",
+        "matched_views": 0,
+        "reason": ""
+      },
+      "table": {
+        "headers": [
+          "이름",
+          "소속·직업",
+          "논란 내용",
+          "현재 상황"
+        ]
+      },
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "\"죽을 고비 넘기고 돌아왔다\" 투병 이겨낸 스타 TOP10",
+      "angle_type": "투병·건강",
+      "article_count": 3,
+      "source_article": "'혈액암 완치' 허지웅, 흰머리 가득한 근황 공개…환갑잔치서 \"오래 살자\" 눈물",
+      "source_url": "https://m.entertain.naver.com/article/213/0001412465",
+      "source_name": "엔터 많이 본 뉴스",
+      "related_names": [
+        "눈물",
+        "혈액암",
+        "완치",
+        "허지웅",
+        "흰머리"
+      ],
+      "template": "투병 극복",
+      "score": 6.3,
+      "dup_check": {
+        "is_duplicate": false,
+        "status": "통과",
+        "matched_title": "",
+        "matched_views": 0,
+        "reason": ""
+      },
+      "table": {
+        "headers": [
+          "이름",
+          "투병 질환",
+          "공백기",
+          "복귀 작품"
         ]
       },
       "channel": "정보주는하마"
@@ -1696,17 +1697,17 @@
       "channel": "정보주는하마"
     },
     {
-      "title": "\"만원\" 관련 화제 스타 TOP10",
-      "angle_type": "👤 만원",
+      "title": "\"깜짝 결혼설?\" 깜짝 연애사 총정리",
+      "angle_type": "👤 깜짝",
       "article_count": 3,
-      "source_article": "양세찬, 인생을 어떻게 살았길래…'런닝맨' 제작진 \"55만원 순금 케이크 선물\"",
-      "source_url": "https://m.entertain.naver.com/article/312/0000789769",
+      "source_article": "이현이, '♥남편' S전자 부장이지만…228만원 고가 트리에 깜짝 \"오너먼트 뺀 가격\" (워킹맘이현이)",
+      "source_url": "https://m.entertain.naver.com/article/311/0002091448",
       "source_name": "엔터 많이 본 뉴스",
       "related_names": [
-        "만원"
+        "깜짝"
       ],
-      "template": "인맥",
-      "score": 6.0,
+      "template": "결혼 화제",
+      "score": 6.3,
       "dup_check": {
         "is_duplicate": false,
         "status": "통과",
@@ -1717,29 +1718,25 @@
       "table": {
         "headers": [
           "이름",
-          "분류",
-          "이슈 내용",
-          "현재 상황"
+          "배우자",
+          "결혼 시점",
+          "화제 포인트"
         ]
       },
       "channel": "정보주는하마"
     },
     {
-      "title": "\"그때 그 사람, 지금은?\" 근황 궁금한 스타 TOP10",
-      "angle_type": "복귀·근황",
-      "article_count": 2,
-      "source_article": "'혈액암 완치' 허지웅, 흰머리 가득한 근황 공개…환갑잔치서 \"오래 살자\" 눈물",
-      "source_url": "https://m.entertain.naver.com/article/213/0001412465",
+      "title": "\"내년 결혼설?\" 내년 연애사 총정리",
+      "angle_type": "👤 내년",
+      "article_count": 3,
+      "source_article": "'아빠되는' 허경환, 미모의 ♥예비신부와 내년 상반기 결혼..\"최근 상견례\"(종합)",
+      "source_url": "https://m.entertain.naver.com/article/109/0005655854",
       "source_name": "엔터 많이 본 뉴스",
       "related_names": [
-        "혈액암",
-        "완치",
-        "허지웅",
-        "흰머리",
-        "가득한"
+        "내년"
       ],
-      "template": "장기 공백 복귀",
-      "score": 5.8,
+      "template": "결혼 화제",
+      "score": 6.3,
       "dup_check": {
         "is_duplicate": false,
         "status": "통과",
@@ -1750,78 +1747,12 @@
       "table": {
         "headers": [
           "이름",
-          "공백 기간",
-          "공백 사유",
-          "복귀 작품"
+          "배우자",
+          "결혼 시점",
+          "화제 포인트"
         ]
       },
       "channel": "정보주는하마"
-    },
-    {
-      "title": "\"두산, 자산이 이 정도였다고?\" 연예인 숨은 자산 서열 TOP10",
-      "angle_type": "자산·몸값",
-      "article_count": 4,
-      "source_article": "두산 미쳤다! FA 박동원 4년 50억원 전격 영입 \"두산에서 나를 정말 필요로 한다는 진심 느꼈다... 비록 LG 떠나지만\"",
-      "source_url": "",
-      "source_name": "스포츠 많이 본 뉴스",
-      "related_names": [
-        "두산",
-        "진심",
-        "미쳤다",
-        "박동원",
-        "억원"
-      ],
-      "template": "자산 서열",
-      "score": 7.0,
-      "dup_check": {
-        "is_duplicate": false,
-        "status": "통과",
-        "matched_title": "",
-        "matched_views": 0,
-        "reason": ""
-      },
-      "table": {
-        "headers": [
-          "이름",
-          "주요 수입원",
-          "추정 자산",
-          "자산 특이점"
-        ]
-      },
-      "channel": "초구딱"
-    },
-    {
-      "title": "\"두산, 역대급 기록?\" 스포츠 레전드 기록 TOP10",
-      "angle_type": "스포츠",
-      "article_count": 6,
-      "source_article": "'이런 외국인 사령탑 있었나' 모레노 감독, 한국에 너무 진심이다! 전쟁기념관 깜짝 방문→코치진과 함께 '주먹 불끈'",
-      "source_url": "",
-      "source_name": "스포츠 많이 본 뉴스",
-      "related_names": [
-        "두산",
-        "이런",
-        "외국인",
-        "사령탑",
-        "있었나"
-      ],
-      "template": "스포츠 기록",
-      "score": 6.8,
-      "dup_check": {
-        "is_duplicate": false,
-        "status": "통과",
-        "matched_title": "",
-        "matched_views": 0,
-        "reason": ""
-      },
-      "table": {
-        "headers": [
-          "선수",
-          "소속팀",
-          "기록 내용",
-          "기록 가치"
-        ]
-      },
-      "channel": "초구딱"
     }
   ],
   "keyword_freq": [
@@ -1830,15 +1761,27 @@
       6
     ],
     [
+      "만원",
+      5
+    ],
+    [
       "허경환",
       5
     ],
     [
-      "만원",
+      "눈물",
       3
     ],
     [
-      "눈물",
+      "깜짝",
+      3
+    ],
+    [
+      "알고",
+      3
+    ],
+    [
+      "내년",
       3
     ],
     [
@@ -1846,7 +1789,7 @@
       2
     ],
     [
-      "베드신",
+      "너무",
       2
     ],
     [
@@ -1854,11 +1797,11 @@
       2
     ],
     [
-      "너무",
+      "베드신",
       2
     ],
     [
-      "장나라",
+      "선물",
       2
     ],
     [
@@ -1866,7 +1809,23 @@
       2
     ],
     [
-      "깜짝",
+      "장나라",
+      2
+    ],
+    [
+      "훌쩍",
+      2
+    ],
+    [
+      "김동성",
+      2
+    ],
+    [
+      "개월",
+      2
+    ],
+    [
+      "남편",
       2
     ],
     [
@@ -1875,34 +1834,6 @@
     ],
     [
       "임신",
-      2
-    ],
-    [
-      "동생",
-      2
-    ],
-    [
-      "좋아",
-      2
-    ],
-    [
-      "논란의",
-      2
-    ],
-    [
-      "원이",
-      2
-    ],
-    [
-      "리센느",
-      2
-    ],
-    [
-      "혼전임신",
-      2
-    ],
-    [
-      "알았다",
       2
     ]
   ],
@@ -1912,23 +1843,35 @@
       6
     ],
     [
-      "허경환",
+      "만원",
       5
     ],
     [
-      "만원",
-      3
+      "허경환",
+      5
     ],
     [
       "눈물",
       3
     ],
     [
-      "더니",
+      "깜짝",
+      3
+    ],
+    [
+      "알고",
+      3
+    ],
+    [
+      "내년",
       3
     ],
     [
       "소식",
+      2
+    ],
+    [
+      "너무",
       2
     ],
     [
@@ -1940,7 +1883,7 @@
       2
     ],
     [
-      "너무",
+      "선물",
       2
     ],
     [
@@ -1948,23 +1891,11 @@
       2
     ],
     [
-      "장나라",
-      2
-    ],
-    [
       "시청률",
       2
     ],
     [
-      "깜짝",
-      2
-    ],
-    [
-      "얼굴",
-      2
-    ],
-    [
-      "임신",
+      "장나라",
       2
     ]
   ],
