@@ -1,88 +1,42 @@
 {
-  "scan_time": "2026-12-22 19:42:26",
+  "scan_time": "2026-12-22 21:48:18",
   "scanner_version": "v4.0",
   "source_stats": {
     "엔터 많이 본 뉴스": 30,
     "엔터 5분 랭킹": 0,
-    "스포츠 많이 본 뉴스": 0,
+    "스포츠 많이 본 뉴스": 20,
     "스포츠 5분 랭킹": 0,
-    "[폴백] 스포츠 랭킹": 30,
     "DC 연예인 갤러리": 0,
     "DC 국내야구 갤러리": 0,
     "MLB파크 불펜": 30
   },
-  "total_articles": 90,
+  "total_articles": 80,
   "articles": [
     {
-      "title": "55세 이혜영, 한동안 이상민과 공개 언쟁 벌이더니…40억 해명 대신 공개한 생일 선물",
-      "url": "https://m.entertain.naver.com/article/312/0000790043",
+      "title": "블랙핑크 제니, 연습 영상 올렸다가 날벼락…\"몸매 관리 좀\" 도 넘은 악플",
+      "url": "https://m.entertain.naver.com/article/117/0004134842",
       "source": "엔터 많이 본 뉴스",
       "category": "연예",
-      "views": 61877,
+      "views": 552508,
       "rank": 1,
       "channel": "정보주는하마"
     },
     {
-      "title": "'생활고 고백' 가희, 댄스학원마저 폐업..배윤정도 \"진짜 고생했다\"",
-      "url": "https://m.entertain.naver.com/article/076/0004477161",
+      "title": "\"나만 몰랐어?\" 허경환 결혼+임신 측근 다 알았다?..알고보니 '떡밥' 한 가득",
+      "url": "https://m.entertain.naver.com/article/109/0005655868",
       "source": "엔터 많이 본 뉴스",
       "category": "연예",
-      "views": 47231,
+      "views": 522640,
       "rank": 2,
       "channel": "정보주는하마"
     },
     {
-      "title": "에일리X최시훈, 이혼한 진짜 이유는…\"사랑이 식었다\" 서로 앞날 응원은 한다 ('리스펙트')",
-      "url": "https://m.entertain.naver.com/article/312/0000790086",
+      "title": "박유천 맞아? 확 줄어든 머리숱에 '팔 가득 문신'…충격의 일본 근황",
+      "url": "https://m.entertain.naver.com/article/076/0004477071",
       "source": "엔터 많이 본 뉴스",
       "category": "연예",
-      "views": 44626,
+      "views": 442057,
       "rank": 3,
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "\"서로 사랑 안해, 놀라울 정도로 평화롭고 합리적\" 에일리·최시훈 이혼, 지인 증언 나왔다",
-      "url": "https://m.entertain.naver.com/article/477/0000644802",
-      "source": "엔터 많이 본 뉴스",
-      "category": "연예",
-      "views": 32371,
-      "rank": 4,
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "허경환, 깜짝 결혼 후폭풍…\"'미우새'는 연기였어?\" 1달 전 母발언까지 도마",
-      "url": "https://m.entertain.naver.com/article/477/0000644777",
-      "source": "엔터 많이 본 뉴스",
-      "category": "연예",
-      "views": 21490,
-      "rank": 5,
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "\"축하할 일일수도\"…에일리, 이혼 발표 직전  의미심장 예고",
-      "url": "https://m.entertain.naver.com/article/477/0000644790",
-      "source": "엔터 많이 본 뉴스",
-      "category": "연예",
-      "views": 21012,
-      "rank": 6,
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "“남편도 직업 있다” 에일리, 최시훈 감쌌는데…결국 파경에 싸늘한 댓글창",
-      "url": "https://m.entertain.naver.com/article/468/0001289383",
-      "source": "엔터 많이 본 뉴스",
-      "category": "연예",
-      "views": 14577,
-      "rank": 7,
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "타블로, ♥강혜정과 각방 생활 고백…딸 하루마저 못 견뎠다 (타블로)",
-      "url": "https://m.entertain.naver.com/article/311/0002092018",
-      "source": "엔터 많이 본 뉴스",
-      "category": "연예",
-      "views": 12297,
-      "rank": 8,
       "channel": "정보주는하마"
     },
     {
@@ -90,62 +44,71 @@
       "url": "https://m.entertain.naver.com/article/108/0003496980",
       "source": "엔터 많이 본 뉴스",
       "category": "연예",
-      "views": 11881,
+      "views": 423102,
+      "rank": 4,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "'생활고 고백' 가희, 댄스학원마저 폐업..배윤정도 \"진짜 고생했다\"",
+      "url": "https://m.entertain.naver.com/article/076/0004477161",
+      "source": "엔터 많이 본 뉴스",
+      "category": "연예",
+      "views": 344621,
+      "rank": 5,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "'혈액암 완치' 허지웅, 흰머리 가득한 근황 공개…환갑잔치서 \"오래 살자\" 눈물",
+      "url": "https://m.entertain.naver.com/article/213/0001412465",
+      "source": "엔터 많이 본 뉴스",
+      "category": "연예",
+      "views": 323492,
+      "rank": 6,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "정대세♥명서현, 셋째 임신 발표 한 달 만에 유산 비보 \"잘 가..내 아가\"",
+      "url": "https://m.entertain.naver.com/article/076/0004477006",
+      "source": "엔터 많이 본 뉴스",
+      "category": "연예",
+      "views": 305805,
+      "rank": 7,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "55세 이혜영, 한동안 이상민과 공개 언쟁 벌이더니…40억 해명 대신 공개한 생일 선물",
+      "url": "https://m.entertain.naver.com/article/312/0000790043",
+      "source": "엔터 많이 본 뉴스",
+      "category": "연예",
+      "views": 270739,
+      "rank": 8,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "‘에일리와 이혼’ 최시훈 “강남 다이닝바 사업 정리했다… MCN 콘텐츠 제작은 계속”",
+      "url": "https://m.entertain.naver.com/article/241/0003547889",
+      "source": "엔터 많이 본 뉴스",
+      "category": "연예",
+      "views": 234965,
       "rank": 9,
       "channel": "정보주는하마"
     },
     {
-      "title": "윤은혜, 지일주 결혼식서 세련된 하객 패션… \"예쁜 두 사람 축하해\"",
-      "url": "https://m.entertain.naver.com/article/421/0009359906",
+      "title": "장나라 빠지니 시청률 터졌다…JTBC 기대작인데, 매회 널뛰는 성적 ('신의구슬')",
+      "url": "https://m.entertain.naver.com/article/312/0000789807",
       "source": "엔터 많이 본 뉴스",
       "category": "연예",
-      "views": 11161,
+      "views": 224966,
       "rank": 10,
       "channel": "정보주는하마"
     },
     {
-      "title": "주지훈, 간 건강 의심→안색 논란 의식했나…한 달 만에 밝아진 얼굴로 '핑계고' 시상식 참석",
-      "url": "https://m.entertain.naver.com/article/312/0000790034",
+      "title": "“이미 수개월 전 끝났다” 충격적 이혼 전말…‘에일리-최시훈’ 파경",
+      "url": "https://m.entertain.naver.com/article/112/0003816249",
       "source": "엔터 많이 본 뉴스",
       "category": "연예",
-      "views": 10492,
+      "views": 177592,
       "rank": 11,
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "제니, 억지 뱃살 논란…다른 각도에서 보니 달랐다",
-      "url": "https://m.entertain.naver.com/article/117/0004135246",
-      "source": "엔터 많이 본 뉴스",
-      "category": "연예",
-      "views": 10344,
-      "rank": 12,
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "'차경은♥' 이유진, 초호화 결혼식 전부 공개…협찬 알아봤다더니→스케일에 입이 '떡'",
-      "url": "https://m.entertain.naver.com/article/213/0001412661",
-      "source": "엔터 많이 본 뉴스",
-      "category": "연예",
-      "views": 9984,
-      "rank": 13,
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "가희·권은비·노홍철, 줄줄이 폐업…'이름값'만으로 쉽지 않은 사업",
-      "url": "https://m.entertain.naver.com/article/117/0004135230",
-      "source": "엔터 많이 본 뉴스",
-      "category": "연예",
-      "views": 9512,
-      "rank": 14,
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "'암 투병' 전이경, 항암 치료 여파로 결국 자리 비운다..\"한 달간 없을 예정\"",
-      "url": "https://m.entertain.naver.com/article/076/0004477194",
-      "source": "엔터 많이 본 뉴스",
-      "category": "연예",
-      "views": 8822,
-      "rank": 15,
       "channel": "정보주는하마"
     },
     {
@@ -153,418 +116,265 @@
       "url": "https://m.entertain.naver.com/article/468/0001289222",
       "source": "엔터 많이 본 뉴스",
       "category": "연예",
-      "views": 7544,
-      "rank": 16,
+      "views": 172055,
+      "rank": 12,
       "channel": "정보주는하마"
     },
     {
-      "title": "42살 구혜선 맞아? 달라진 얼굴에 성형의혹 일축 \"밥 많이 먹어 살쪄\"",
-      "url": "https://m.entertain.naver.com/article/109/0005656076",
+      "title": "김재우♥조유리, 생후 2주만 子 떠나보낸 뒤 \"비자발적 딩크 부부\"",
+      "url": "https://m.entertain.naver.com/article/076/0004477065",
       "source": "엔터 많이 본 뉴스",
       "category": "연예",
-      "views": 7191,
-      "rank": 17,
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "유진박, 제천 떡갈비집에서 지내는 근황…27만원짜리 바이올린 연주 (또모)",
-      "url": "https://m.entertain.naver.com/article/609/0001199209",
-      "source": "엔터 많이 본 뉴스",
-      "category": "연예",
-      "views": 7055,
-      "rank": 18,
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "정은지 맞아? 못 알아볼 뻔..성숙미 물씬 근황 '한상진과 포착'",
-      "url": "https://m.entertain.naver.com/article/109/0005656023",
-      "source": "엔터 많이 본 뉴스",
-      "category": "연예",
-      "views": 6174,
-      "rank": 19,
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "연예계 열애설 또 불거졌나…송해나, 데프콘 이어 2살 연상 감독과도 열애 의심 \"같은 냄새일까 봐\" ('짠한형')",
-      "url": "https://m.entertain.naver.com/article/312/0000790055",
-      "source": "엔터 많이 본 뉴스",
-      "category": "연예",
-      "views": 6130,
-      "rank": 20,
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "'최시훈과 파경' 에일리, 쿨병 도졌나..이혼보다 충격적인 이중적 태도",
-      "url": "https://m.entertain.naver.com/article/109/0005656309",
-      "source": "엔터 많이 본 뉴스",
-      "category": "연예",
-      "views": 6039,
-      "rank": 21,
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "발레로 일상 찾은 원현주, 욕설 글 올린 양홍원…이혼 후 한 달 달랐다",
-      "url": "https://m.entertain.naver.com/article/410/0001150997",
-      "source": "엔터 많이 본 뉴스",
-      "category": "연예",
-      "views": 5650,
-      "rank": 22,
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "허경환, 예비 신부 향해 \"그동안 마음고생 많았을 것, 내가 잘하겠다\" 공개 고백 ('철파엠')",
-      "url": "https://m.entertain.naver.com/article/445/0000500071",
-      "source": "엔터 많이 본 뉴스",
-      "category": "연예",
-      "views": 5237,
-      "rank": 23,
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "에일리·최시훈, '이혼' 징후 있었다..신혼집 떠나 별거→'첫만남' 식당도 '폐업'",
-      "url": "https://m.entertain.naver.com/article/109/0005656268",
-      "source": "엔터 많이 본 뉴스",
-      "category": "연예",
-      "views": 5214,
-      "rank": 24,
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "\"이혼할 때도 사랑했다\"던 LJ, 전처 이선정 공개 저격…\"자기 무덤 파\"",
-      "url": "https://m.entertain.naver.com/article/311/0002091958",
-      "source": "엔터 많이 본 뉴스",
-      "category": "연예",
-      "views": 4682,
-      "rank": 25,
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "'61세' 오은영, 무려 19kg 감량…몰라보게 달라진 모습에 김성은도 '깜짝'",
-      "url": "https://m.entertain.naver.com/article/213/0001412609",
-      "source": "엔터 많이 본 뉴스",
-      "category": "연예",
-      "views": 4651,
-      "rank": 26,
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "에일리·최시훈, 실제 이혼 배경은…\"더 이상 사랑하지 않는다고 느껴\"",
-      "url": "https://m.entertain.naver.com/article/445/0000500256",
-      "source": "엔터 많이 본 뉴스",
-      "category": "연예",
-      "views": 4610,
-      "rank": 27,
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "\"차은우로 돈 벌기 불가능\"…전역 한 달 남았는데, 소속사마저 '비관적 전망'",
-      "url": "https://m.entertain.naver.com/article/076/0004477366",
-      "source": "엔터 많이 본 뉴스",
-      "category": "연예",
-      "views": 4432,
-      "rank": 28,
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "쌈디, 초2 조카 채채 위해 결심했다…\"19금 가사, 이번 앨범까지만\"",
-      "url": "https://m.entertain.naver.com/article/117/0004135117",
-      "source": "엔터 많이 본 뉴스",
-      "category": "연예",
-      "views": 4207,
-      "rank": 29,
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "그땐 최시훈에게 ‘우리 에일리 잘 부탁해요’…이혼한 이젠 에일리가 최시훈을 부탁하네",
-      "url": "https://m.entertain.naver.com/article/410/0001150996",
-      "source": "엔터 많이 본 뉴스",
-      "category": "연예",
-      "views": 4196,
-      "rank": 30,
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "4인 가족이면 연간 960만원 받는다…내년부터 매달 20만원 주는 지역 어디길래",
-      "url": "https://n.news.naver.com/article/014/0005623188?ntype=RANKING",
-      "source": "[폴백] 스포츠 랭킹",
-      "category": "스포츠",
-      "views": 0,
-      "rank": 1,
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "충남 서천 동쪽서 규모 4.2 추정 지진",
-      "url": "https://n.news.naver.com/article/014/0005623349?ntype=RANKING",
-      "source": "[폴백] 스포츠 랭킹",
-      "category": "스포츠",
-      "views": 0,
-      "rank": 2,
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "\"통장에 그 나이 먹고 1억은 넘게 있냐?\"…20세 제네시스 차주의 막말",
-      "url": "https://n.news.naver.com/article/014/0005623158?ntype=RANKING",
-      "source": "[폴백] 스포츠 랭킹",
-      "category": "스포츠",
-      "views": 0,
-      "rank": 3,
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "코스피 5000대인데 \"5만도 간다\"…존리 대표가 내건 조건은",
-      "url": "https://n.news.naver.com/article/014/0005623107?ntype=RANKING",
-      "source": "[폴백] 스포츠 랭킹",
-      "category": "스포츠",
-      "views": 0,
-      "rank": 4,
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "수십만 원짜리 '역노화 영양제', 알고 보니 1만원대 화장품 성분과 같은 성분",
-      "url": "https://n.news.naver.com/article/014/0005623308?ntype=RANKING",
-      "source": "[폴백] 스포츠 랭킹",
-      "category": "스포츠",
-      "views": 0,
-      "rank": 5,
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "“안성탕면에 이것 넣으면 꿀맛”…대만서 난리난 레시피",
-      "url": "https://n.news.naver.com/article/016/0002740507?ntype=RANKING",
-      "source": "[폴백] 스포츠 랭킹",
-      "category": "스포츠",
-      "views": 0,
-      "rank": 6,
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "‘삼전닉스’ 대신 이걸 살걸…‘몸값 200조’ 현대차그룹의 질주",
-      "url": "https://n.news.naver.com/article/016/0002740544?ntype=RANKING",
-      "source": "[폴백] 스포츠 랭킹",
-      "category": "스포츠",
-      "views": 0,
-      "rank": 7,
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "‘한국 피자스쿨 얼마나 맛있길래’…“영국에 제발 1호점” 눈물 쏟은 밴드",
-      "url": "https://n.news.naver.com/article/016/0002740547?ntype=RANKING",
-      "source": "[폴백] 스포츠 랭킹",
-      "category": "스포츠",
-      "views": 0,
-      "rank": 8,
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "20년 친구, 내 아내에 “여보”라 부르다 발각…초3 아들까지 불륜 목격했다",
-      "url": "https://n.news.naver.com/article/016/0002740497?ntype=RANKING",
-      "source": "[폴백] 스포츠 랭킹",
-      "category": "스포츠",
-      "views": 0,
-      "rank": 9,
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "‘기름비빔밥’ 중국인 경악한 韓 중국집 볶음밥, 왜 맛 없어졌을까",
-      "url": "https://n.news.naver.com/article/016/0002740562?ntype=RANKING",
-      "source": "[폴백] 스포츠 랭킹",
-      "category": "스포츠",
-      "views": 0,
-      "rank": 10,
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "기상청 \"충남 서천 동쪽서 규모 4.2 지진 발생\"",
-      "url": "https://n.news.naver.com/article/001/0016515295?ntype=RANKING",
-      "source": "[폴백] 스포츠 랭킹",
-      "category": "스포츠",
-      "views": 0,
-      "rank": 11,
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "기상청 \"충남 서천 동쪽 지진 규모 3.6으로 하향조정\"",
-      "url": "https://n.news.naver.com/article/001/0016515302?ntype=RANKING",
-      "source": "[폴백] 스포츠 랭킹",
-      "category": "스포츠",
-      "views": 0,
+      "views": 146570,
       "rank": 13,
       "channel": "정보주는하마"
     },
     {
-      "title": "한국 다시 앞선 일본…\"작년 1인당 GDP 6달러 차로 역전\"",
-      "url": "https://n.news.naver.com/article/001/0016515260?ntype=RANKING",
-      "source": "[폴백] 스포츠 랭킹",
-      "category": "스포츠",
-      "views": 0,
+      "title": "에일리·최시훈, 결혼 2년 4개월만 이혼",
+      "url": "https://m.entertain.naver.com/article/465/0000021845",
+      "source": "엔터 많이 본 뉴스",
+      "category": "연예",
+      "views": 142992,
       "rank": 14,
       "channel": "정보주는하마"
     },
     {
-      "title": "10대 때 잠옷 차림으로 실종 여성 3년 10개월 만에 부산서 찾아",
-      "url": "https://n.news.naver.com/article/001/0016514327?ntype=RANKING",
-      "source": "[폴백] 스포츠 랭킹",
-      "category": "스포츠",
-      "views": 0,
+      "title": "허경환 母는 춤추겠는데 이병헌은 어쩌나…이민정 축가 약속에 웬 셋째 돌잔치",
+      "url": "https://m.entertain.naver.com/article/410/0001150894",
+      "source": "엔터 많이 본 뉴스",
+      "category": "연예",
+      "views": 142346,
       "rank": 15,
       "channel": "정보주는하마"
     },
     {
-      "title": "충남 서천 동쪽 9km서 규모 3.6 지진 “모두 느낄 정도”",
-      "url": "https://n.news.naver.com/article/029/0003065913?ntype=RANKING",
-      "source": "[폴백] 스포츠 랭킹",
-      "category": "스포츠",
-      "views": 0,
+      "title": "영화계 큰 별 졌다…'에일리언' 랜스 헨릭슨, 향년 86세 별세",
+      "url": "https://m.entertain.naver.com/article/213/0001412577",
+      "source": "엔터 많이 본 뉴스",
+      "category": "연예",
+      "views": 142148,
       "rank": 16,
       "channel": "정보주는하마"
     },
     {
-      "title": "민주, ‘이재명 환송심’ 판사·대법관들 탄핵심판정 불러내…조희대 측 “증인 위헌”",
-      "url": "https://n.news.naver.com/article/029/0003065910?ntype=RANKING",
-      "source": "[폴백] 스포츠 랭킹",
-      "category": "스포츠",
-      "views": 0,
+      "title": "이지혜, '딸 특혜 논란'에 리센느와 합동 무대 취소 \"8세 딸 악플 노출 안 돼\"",
+      "url": "https://m.entertain.naver.com/article/076/0004477104",
+      "source": "엔터 많이 본 뉴스",
+      "category": "연예",
+      "views": 117423,
       "rank": 17,
       "channel": "정보주는하마"
     },
     {
-      "title": "서강대도 10년만 학총서 ‘曺 탄핵소추 규탄’ 결의…찬성 91%",
-      "url": "https://n.news.naver.com/article/029/0003065911?ntype=RANKING",
-      "source": "[폴백] 스포츠 랭킹",
-      "category": "스포츠",
-      "views": 0,
+      "title": "\"너무 티 난다\"...톱모델 고소현, 결국 공개열애 인정 \"남친이 응원해줬다\" ('짠한형')",
+      "url": "https://m.entertain.naver.com/article/076/0004477127",
+      "source": "엔터 많이 본 뉴스",
+      "category": "연예",
+      "views": 115901,
       "rank": 18,
       "channel": "정보주는하마"
     },
     {
-      "title": "말 많던 ‘북향민’, 정동영 퇴임 즉시 뺐다…남북하나재단 ‘북한이탈주민’ 사용",
-      "url": "https://n.news.naver.com/article/029/0003065901?ntype=RANKING",
-      "source": "[폴백] 스포츠 랭킹",
-      "category": "스포츠",
-      "views": 0,
+      "title": "유연석, 대상 후보서 제외됐다…작품 흥행에도 고배, 소지섭→김지원 '4파전' ('SBS연기대상')",
+      "url": "https://m.entertain.naver.com/article/312/0000789947",
+      "source": "엔터 많이 본 뉴스",
+      "category": "연예",
+      "views": 107209,
       "rank": 19,
       "channel": "정보주는하마"
     },
     {
-      "title": "대통령 파면사유 겨눈 한동훈…“李 ‘공소취소’ 말고 曺 ‘탄핵취소’하라”",
-      "url": "https://n.news.naver.com/article/029/0003065905?ntype=RANKING",
-      "source": "[폴백] 스포츠 랭킹",
-      "category": "스포츠",
-      "views": 0,
+      "title": "\"내가 올 자리 아냐\"…최시훈, '에일리와 이혼' 3개월 전 발언 '주목'",
+      "url": "https://m.entertain.naver.com/article/445/0000500128",
+      "source": "엔터 많이 본 뉴스",
+      "category": "연예",
+      "views": 106922,
       "rank": 20,
       "channel": "정보주는하마"
     },
     {
-      "title": "\"학생총회요? 안 갔습니다\"... '탄핵 시국' 달아오른 대학가, 또 다른 목소리들",
-      "url": "https://n.news.naver.com/article/469/0000972846?ntype=RANKING",
-      "source": "[폴백] 스포츠 랭킹",
-      "category": "스포츠",
-      "views": 0,
+      "title": "“통짜 허리” “이젠 뱃살까지” 제니·지수 몸매 어떻길래 ‘이 난리’",
+      "url": "https://m.entertain.naver.com/article/112/0003816227",
+      "source": "엔터 많이 본 뉴스",
+      "category": "연예",
+      "views": 102514,
       "rank": 21,
       "channel": "정보주는하마"
     },
     {
-      "title": "고려대 대자보, 30분 만에 세 번째 훼손… 이번엔 '학생총회 비판' 글이었다",
-      "url": "https://n.news.naver.com/article/469/0000973004?ntype=RANKING",
-      "source": "[폴백] 스포츠 랭킹",
-      "category": "스포츠",
-      "views": 0,
+      "title": "\"배우자 복 없다→100% 이혼\"…에일리·최시훈 파경에 역술가 '점사' 재조명",
+      "url": "https://m.entertain.naver.com/article/213/0001412592",
+      "source": "엔터 많이 본 뉴스",
+      "category": "연예",
+      "views": 102212,
       "rank": 22,
       "channel": "정보주는하마"
     },
     {
-      "title": "\"나라 망신 제대로\"… 日신주쿠 횡단보도서 단체 춤춘 한국인들",
-      "url": "https://n.news.naver.com/article/469/0000973011?ntype=RANKING",
-      "source": "[폴백] 스포츠 랭킹",
-      "category": "스포츠",
-      "views": 0,
+      "title": "'에일리와 이혼' 최시훈, 1년 전엔 \"미친 사람인가\"…이제야 재조명",
+      "url": "https://m.entertain.naver.com/article/477/0000644770",
+      "source": "엔터 많이 본 뉴스",
+      "category": "연예",
+      "views": 96736,
       "rank": 23,
       "channel": "정보주는하마"
     },
     {
-      "title": "서울대·서강대 학생총회서 ‘曺 탄핵소추 규탄' 가결… 엿새간 9개 대학 2.2만명 모였다",
-      "url": "https://n.news.naver.com/article/469/0000973051?ntype=RANKING",
-      "source": "[폴백] 스포츠 랭킹",
-      "category": "스포츠",
-      "views": 0,
+      "title": "하정우♥차정원 결혼식 ‘민폐 하객’ 고현정, 드레스 덕이 아니었네…바지 입어도 미스코리아 34번",
+      "url": "https://m.entertain.naver.com/article/410/0001150872",
+      "source": "엔터 많이 본 뉴스",
+      "category": "연예",
+      "views": 92886,
       "rank": 24,
       "channel": "정보주는하마"
     },
     {
-      "title": "싸늘한 청년 민심에 비상 걸린 與… 대학생 비판부터 탄핵 철회론까지",
-      "url": "https://n.news.naver.com/article/469/0000973042?ntype=RANKING",
-      "source": "[폴백] 스포츠 랭킹",
-      "category": "스포츠",
-      "views": 0,
+      "title": "삭발까지 감행했던 ‘어린 방민자’, 머리 기르니 송혜교 판박이 됐네…이하늬도 “숙녀 됐네” 감탄",
+      "url": "https://m.entertain.naver.com/article/112/0003816243",
+      "source": "엔터 많이 본 뉴스",
+      "category": "연예",
+      "views": 91317,
       "rank": 25,
       "channel": "정보주는하마"
     },
     {
-      "title": "“집 통째로 흔들려”…충남 서천 동쪽서 규모 3.6 지진 발생",
-      "url": "https://n.news.naver.com/article/025/0003574512?ntype=RANKING",
-      "source": "[폴백] 스포츠 랭킹",
-      "category": "스포츠",
-      "views": 0,
+      "title": "\"쇼윈도 부부, 연기였나\" 최시훈-에일리, 이혼 전 방송에선 사이좋은 척? 댓글 '폭발'",
+      "url": "https://m.entertain.naver.com/article/117/0004135104",
+      "source": "엔터 많이 본 뉴스",
+      "category": "연예",
+      "views": 86632,
       "rank": 26,
       "channel": "정보주는하마"
     },
     {
-      "title": "개미는 안샀고, 상위 1% 쟁였다…폭락장에도 189% 번 종목",
-      "url": "https://n.news.naver.com/article/025/0003574477?ntype=RANKING",
-      "source": "[폴백] 스포츠 랭킹",
-      "category": "스포츠",
-      "views": 0,
+      "title": "\"에일리에게 귀책사유\" 측근 주장에..소속사 \"들은 바 없어\"→최시훈도 \"누구 잘못 아냐\"",
+      "url": "https://m.entertain.naver.com/article/076/0004477191",
+      "source": "엔터 많이 본 뉴스",
+      "category": "연예",
+      "views": 83748,
       "rank": 27,
       "channel": "정보주는하마"
     },
     {
-      "title": "“까마득한 후배가…혼내주자” 중앙대에 항의 전화한 李지지자들",
-      "url": "https://n.news.naver.com/article/025/0003574480?ntype=RANKING",
-      "source": "[폴백] 스포츠 랭킹",
-      "category": "스포츠",
-      "views": 0,
+      "title": "허경환, 깜짝 결혼 후폭풍…\"'미우새'는 연기였어?\" 1달 전 母발언까지 도마",
+      "url": "https://m.entertain.naver.com/article/477/0000644777",
+      "source": "엔터 많이 본 뉴스",
+      "category": "연예",
+      "views": 81850,
       "rank": 28,
       "channel": "정보주는하마"
     },
     {
-      "title": "서울대 학생총회서 ‘曺 탄핵 규탄’ 결의안 가결…찬성률 95.9%",
-      "url": "https://n.news.naver.com/article/025/0003574531?ntype=RANKING",
-      "source": "[폴백] 스포츠 랭킹",
-      "category": "스포츠",
-      "views": 0,
+      "title": "설운도 아들 일냈다...첫 회부터 시청률 1위→유튜브 영상 조회수 1000만 돌파한 韓예능 ('미스트롯4')",
+      "url": "https://m.entertain.naver.com/article/213/0001412617",
+      "source": "엔터 많이 본 뉴스",
+      "category": "연예",
+      "views": 80377,
       "rank": 29,
       "channel": "정보주는하마"
     },
     {
-      "title": "-40도 북극 한기 내려온다…성탄절 연휴, 올겨울 최강 한파",
-      "url": "https://n.news.naver.com/article/025/0003574371?ntype=RANKING",
-      "source": "[폴백] 스포츠 랭킹",
-      "category": "스포츠",
-      "views": 0,
+      "title": "\"서로 사랑 안해, 놀라울 정도로 평화롭고 합리적\" 에일리·최시훈 이혼, 지인 증언 나왔다",
+      "url": "https://m.entertain.naver.com/article/477/0000644802",
+      "source": "엔터 많이 본 뉴스",
+      "category": "연예",
+      "views": 79909,
       "rank": 30,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "'히샬리송 전격 합의' 초대박! 오현규 '韓 16호 프리미어리거 탄생' 청신호…매각이 결정적 영향 미칠까",
+      "url": "",
+      "source": "스포츠 많이 본 뉴스",
+      "category": "스포츠",
+      "views": 610761,
+      "rank": 1,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "김민재(30, 맨체스터 유나이티드), 韓 16호 프리미어리거 탄생으로 강등 위기서 구원할까…\"1월 이적시장 430억 영입 고려\"",
+      "url": "",
+      "source": "스포츠 많이 본 뉴스",
+      "category": "스포츠",
+      "views": 208080,
+      "rank": 5,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "KIA 재계약 거절한 이유, 드디어 밝혀졌다 \"카스트로 자리 뺏기 싫었어\"",
+      "url": "",
+      "source": "스포츠 많이 본 뉴스",
+      "category": "스포츠",
+      "views": 193144,
+      "rank": 6,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "구자욱, 에이전트 없이 ‘비강남권 대장급 아파트’ 한 채 '꿀꺽'…김호령도 '나 홀로 협상'으로 지방 신축 아파트 사수",
+      "url": "",
+      "source": "스포츠 많이 본 뉴스",
+      "category": "스포츠",
+      "views": 157214,
+      "rank": 7,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "깜짝 '공식발표' 연봉 233% 상승 초대박! 이게 말이 되나요…\"리그에서 연봉 인상률 가장 높은 선수\" 대만 출신 최고 유망주 대우 '이 정도'",
+      "url": "",
+      "source": "스포츠 많이 본 뉴스",
+      "category": "스포츠",
+      "views": 138101,
+      "rank": 10,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "“결국 옷 벗었다는 소리 듣기 싫었다” 日 리듬체조 전국 1위→걸그룹 데뷔→파격 수영복 화보까지…부모님 반대에도 6개월 고민 끝에 결심한 이유",
+      "url": "",
+      "source": "스포츠 많이 본 뉴스",
+      "category": "스포츠",
+      "views": 126780,
+      "rank": 11,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "맨유, 90년 만에 리그 꼴찌→2부리그 강등 사실상 확정…포체티노는 절망 \"재앙이다\"",
+      "url": "",
+      "source": "스포츠 많이 본 뉴스",
+      "category": "스포츠",
+      "views": 120294,
+      "rank": 14,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "\"너무 아름다워서 감동했다\" 日 열도 사로잡은 18세 한국 피겨 스타…일본 안방서 금메달 따더니 일상 사진까지 화제 \"어느새 이렇게 성장한 거야?\"",
+      "url": "",
+      "source": "스포츠 많이 본 뉴스",
+      "category": "스포츠",
+      "views": 96471,
+      "rank": 16,
       "channel": "정보주는하마"
     }
   ],
   "channels": {
     "정보주는하마": {
-      "article_count": 59,
+      "article_count": 38,
       "topics": [
         {
-          "title": "\"에일리 결혼 상대가 누구?\" 화제의 결혼 발표 스타 TOP10",
-          "angle_type": "결혼·이혼",
-          "article_count": 15,
-          "source_article": "에일리X최시훈, 이혼한 진짜 이유는…\"사랑이 식었다\" 서로 앞날 응원은 한다 ('리스펙트')",
-          "source_url": "https://m.entertain.naver.com/article/312/0000790086",
+          "title": "\"연봉, 자산이 이 정도였다고?\" 연예인 숨은 자산 서열 TOP10",
+          "angle_type": "자산·몸값",
+          "article_count": 3,
+          "source_article": "55세 이혜영, 한동안 이상민과 공개 언쟁 벌이더니…40억 해명 대신 공개한 생일 선물",
+          "source_url": "https://m.entertain.naver.com/article/312/0000790043",
           "source_name": "엔터 많이 본 뉴스",
           "related_names": [
-            "에일리",
-            "최시훈",
-            "이혼",
-            "이혼한",
-            "서로"
+            "연봉",
+            "이혜영",
+            "한동안",
+            "이상민",
+            "언쟁"
           ],
-          "template": "결혼 화제",
-          "score": 7.1,
+          "template": "자산 서열",
+          "score": 7.4,
           "dup_check": {
             "is_duplicate": false,
             "status": "통과",
@@ -575,9 +385,9 @@
           "table": {
             "headers": [
               "이름",
-              "배우자",
-              "결혼 시점",
-              "화제 포인트"
+              "주요 수입원",
+              "추정 자산",
+              "자산 특이점"
             ]
           },
           "channel": "정보주는하마"
@@ -585,9 +395,9 @@
         {
           "title": "\"최시훈 결혼설?\" 최시훈 연애사 총정리",
           "angle_type": "👤 최시훈",
-          "article_count": 8,
-          "source_article": "에일리X최시훈, 이혼한 진짜 이유는…\"사랑이 식었다\" 서로 앞날 응원은 한다 ('리스펙트')",
-          "source_url": "https://m.entertain.naver.com/article/312/0000790086",
+          "article_count": 10,
+          "source_article": "에일리, 최시훈과 '이혼 시그널' 있었다..신혼집 나와 새 거처 물색",
+          "source_url": "https://m.entertain.naver.com/article/108/0003496980",
           "source_name": "엔터 많이 본 뉴스",
           "related_names": [
             "최시훈"
@@ -614,9 +424,9 @@
         {
           "title": "\"이혼 결혼설?\" 이혼 연애사 총정리",
           "angle_type": "👤 이혼",
-          "article_count": 6,
-          "source_article": "\"서로 사랑 안해, 놀라울 정도로 평화롭고 합리적\" 에일리·최시훈 이혼, 지인 증언 나왔다",
-          "source_url": "https://m.entertain.naver.com/article/477/0000644802",
+          "article_count": 9,
+          "source_article": "에일리, 최시훈과 '이혼 시그널' 있었다..신혼집 나와 새 거처 물색",
+          "source_url": "https://m.entertain.naver.com/article/108/0003496980",
           "source_name": "엔터 많이 본 뉴스",
           "related_names": [
             "이혼"
@@ -641,21 +451,21 @@
           "channel": "정보주는하마"
         },
         {
-          "title": "\"대신, 자산이 이 정도였다고?\" 연예인 숨은 자산 서열 TOP10",
-          "angle_type": "자산·몸값",
-          "article_count": 3,
-          "source_article": "55세 이혜영, 한동안 이상민과 공개 언쟁 벌이더니…40억 해명 대신 공개한 생일 선물",
-          "source_url": "https://m.entertain.naver.com/article/312/0000790043",
+          "title": "\"에일리 결혼 상대가 누구?\" 화제의 결혼 발표 스타 TOP10",
+          "angle_type": "결혼·이혼",
+          "article_count": 15,
+          "source_article": "\"나만 몰랐어?\" 허경환 결혼+임신 측근 다 알았다?..알고보니 '떡밥' 한 가득",
+          "source_url": "https://m.entertain.naver.com/article/109/0005655868",
           "source_name": "엔터 많이 본 뉴스",
           "related_names": [
-            "대신",
-            "이혜영",
-            "한동안",
-            "이상민",
-            "언쟁"
+            "에일리",
+            "최시훈",
+            "이혼",
+            "결혼",
+            "허경환"
           ],
-          "template": "자산 서열",
-          "score": 6.9,
+          "template": "결혼 화제",
+          "score": 6.8,
           "dup_check": {
             "is_duplicate": false,
             "status": "통과",
@@ -666,158 +476,9 @@
           "table": {
             "headers": [
               "이름",
-              "주요 수입원",
-              "추정 자산",
-              "자산 특이점"
-            ]
-          },
-          "channel": "정보주는하마"
-        },
-        {
-          "title": "\"올해 대체 무슨 일이\" 팬들 충격 받은 스타 TOP10",
-          "angle_type": "논란·사건",
-          "article_count": 2,
-          "source_article": "주지훈, 간 건강 의심→안색 논란 의식했나…한 달 만에 밝아진 얼굴로 '핑계고' 시상식 참석",
-          "source_url": "https://m.entertain.naver.com/article/312/0000790034",
-          "source_name": "엔터 많이 본 뉴스",
-          "related_names": [
-            "주지훈",
-            "건강",
-            "의심",
-            "안색",
-            "의식했"
-          ],
-          "template": "논란 집합",
-          "score": 6.5,
-          "dup_check": {
-            "is_duplicate": false,
-            "status": "통과",
-            "matched_title": "",
-            "matched_views": 0,
-            "reason": ""
-          },
-          "table": {
-            "headers": [
-              "이름",
-              "소속·직업",
-              "논란 내용",
-              "현재 상황"
-            ]
-          },
-          "channel": "정보주는하마"
-        },
-        {
-          "title": "\"충남\" 관련 화제 스타 TOP10",
-          "angle_type": "👤 충남",
-          "article_count": 5,
-          "source_article": "충남 서천 동쪽서 규모 4.2 추정 지진",
-          "source_url": "https://n.news.naver.com/article/014/0005623349?ntype=RANKING",
-          "source_name": "[폴백] 스포츠 랭킹",
-          "related_names": [
-            "충남"
-          ],
-          "template": "인맥",
-          "score": 6.5,
-          "dup_check": {
-            "is_duplicate": false,
-            "status": "통과",
-            "matched_title": "",
-            "matched_views": 0,
-            "reason": ""
-          },
-          "table": {
-            "headers": [
-              "이름",
-              "분류",
-              "이슈 내용",
-              "현재 상황"
-            ]
-          },
-          "channel": "정보주는하마"
-        },
-        {
-          "title": "\"서천\" 관련 화제 스타 TOP10",
-          "angle_type": "👤 서천",
-          "article_count": 5,
-          "source_article": "충남 서천 동쪽서 규모 4.2 추정 지진",
-          "source_url": "https://n.news.naver.com/article/014/0005623349?ntype=RANKING",
-          "source_name": "[폴백] 스포츠 랭킹",
-          "related_names": [
-            "서천"
-          ],
-          "template": "인맥",
-          "score": 6.5,
-          "dup_check": {
-            "is_duplicate": false,
-            "status": "통과",
-            "matched_title": "",
-            "matched_views": 0,
-            "reason": ""
-          },
-          "table": {
-            "headers": [
-              "이름",
-              "분류",
-              "이슈 내용",
-              "현재 상황"
-            ]
-          },
-          "channel": "정보주는하마"
-        },
-        {
-          "title": "\"규모\" 관련 화제 스타 TOP10",
-          "angle_type": "👤 규모",
-          "article_count": 5,
-          "source_article": "충남 서천 동쪽서 규모 4.2 추정 지진",
-          "source_url": "https://n.news.naver.com/article/014/0005623349?ntype=RANKING",
-          "source_name": "[폴백] 스포츠 랭킹",
-          "related_names": [
-            "규모"
-          ],
-          "template": "인맥",
-          "score": 6.5,
-          "dup_check": {
-            "is_duplicate": false,
-            "status": "통과",
-            "matched_title": "",
-            "matched_views": 0,
-            "reason": ""
-          },
-          "table": {
-            "headers": [
-              "이름",
-              "분류",
-              "이슈 내용",
-              "현재 상황"
-            ]
-          },
-          "channel": "정보주는하마"
-        },
-        {
-          "title": "\"지진\" 관련 화제 스타 TOP10",
-          "angle_type": "👤 지진",
-          "article_count": 5,
-          "source_article": "충남 서천 동쪽서 규모 4.2 추정 지진",
-          "source_url": "https://n.news.naver.com/article/014/0005623349?ntype=RANKING",
-          "source_name": "[폴백] 스포츠 랭킹",
-          "related_names": [
-            "지진"
-          ],
-          "template": "인맥",
-          "score": 6.5,
-          "dup_check": {
-            "is_duplicate": false,
-            "status": "통과",
-            "matched_title": "",
-            "matched_views": 0,
-            "reason": ""
-          },
-          "table": {
-            "headers": [
-              "이름",
-              "분류",
-              "이슈 내용",
-              "현재 상황"
+              "배우자",
+              "결혼 시점",
+              "화제 포인트"
             ]
           },
           "channel": "정보주는하마"
@@ -825,16 +486,16 @@
         {
           "title": "\"근황, 지금 뭐 하고 있을까?\" 근황 궁금한 스타 TOP10",
           "angle_type": "복귀·근황",
-          "article_count": 3,
-          "source_article": "유진박, 제천 떡갈비집에서 지내는 근황…27만원짜리 바이올린 연주 (또모)",
-          "source_url": "https://m.entertain.naver.com/article/609/0001199209",
+          "article_count": 2,
+          "source_article": "박유천 맞아? 확 줄어든 머리숱에 '팔 가득 문신'…충격의 일본 근황",
+          "source_url": "https://m.entertain.naver.com/article/076/0004477071",
           "source_name": "엔터 많이 본 뉴스",
           "related_names": [
             "근황",
-            "유진박",
-            "제천",
-            "떡갈비",
-            "집에서"
+            "박유천",
+            "맞아",
+            "줄어든",
+            "머리숱"
           ],
           "template": "장기 공백 복귀",
           "score": 6.3,
@@ -856,47 +517,14 @@
           "channel": "정보주는하마"
         },
         {
-          "title": "\"타블로이랑 형제였다고?\" 놀라운 연예계 가족 TOP10",
-          "angle_type": "가족·혈연",
+          "title": "\"허경환 결혼설?\" 허경환 연애사 총정리",
+          "angle_type": "👤 허경환",
           "article_count": 3,
-          "source_article": "타블로, ♥강혜정과 각방 생활 고백…딸 하루마저 못 견뎠다 (타블로)",
-          "source_url": "https://m.entertain.naver.com/article/311/0002092018",
+          "source_article": "\"나만 몰랐어?\" 허경환 결혼+임신 측근 다 알았다?..알고보니 '떡밥' 한 가득",
+          "source_url": "https://m.entertain.naver.com/article/109/0005655868",
           "source_name": "엔터 많이 본 뉴스",
           "related_names": [
-            "타블로",
-            "만원",
-            "강혜정",
-            "각방",
-            "고백"
-          ],
-          "template": "동갑내기",
-          "score": 6.3,
-          "dup_check": {
-            "is_duplicate": false,
-            "status": "통과",
-            "matched_title": "",
-            "matched_views": 0,
-            "reason": ""
-          },
-          "table": {
-            "headers": [
-              "이름",
-              "나이",
-              "대표작",
-              "현재 활동"
-            ]
-          },
-          "channel": "정보주는하마"
-        },
-        {
-          "title": "\"폐업 결혼설?\" 폐업 연애사 총정리",
-          "angle_type": "👤 폐업",
-          "article_count": 3,
-          "source_article": "'생활고 고백' 가희, 댄스학원마저 폐업..배윤정도 \"진짜 고생했다\"",
-          "source_url": "https://m.entertain.naver.com/article/076/0004477161",
-          "source_name": "엔터 많이 본 뉴스",
-          "related_names": [
-            "폐업"
+            "허경환"
           ],
           "template": "결혼 화제",
           "score": 6.3,
@@ -918,16 +546,20 @@
           "channel": "정보주는하마"
         },
         {
-          "title": "\"학생총\" 관련 화제 스타 TOP10",
-          "angle_type": "👤 학생총",
-          "article_count": 4,
-          "source_article": "\"학생총회요? 안 갔습니다\"... '탄핵 시국' 달아오른 대학가, 또 다른 목소리들",
-          "source_url": "https://n.news.naver.com/article/469/0000972846?ntype=RANKING",
-          "source_name": "[폴백] 스포츠 랭킹",
+          "title": "\"이 둘이 가족이라고?\" 놀라운 연예계 혈연 TOP10",
+          "angle_type": "가족·혈연",
+          "article_count": 3,
+          "source_article": "“결국 옷 벗었다는 소리 듣기 싫었다” 日 리듬체조 전국 1위→걸그룹 데뷔→파격 수영복 화보까지…부모님 반대에도 6개월 고민 끝에 결심한 이유",
+          "source_url": "",
+          "source_name": "스포츠 많이 본 뉴스",
           "related_names": [
-            "학생총"
+            "이지혜",
+            "특혜",
+            "리센느",
+            "합동",
+            "무대"
           ],
-          "template": "인맥",
+          "template": "동갑내기",
           "score": 6.0,
           "dup_check": {
             "is_duplicate": false,
@@ -939,25 +571,29 @@
           "table": {
             "headers": [
               "이름",
-              "분류",
-              "이슈 내용",
-              "현재 상황"
+              "나이",
+              "대표작",
+              "현재 활동"
             ]
           },
           "channel": "정보주는하마"
         },
         {
-          "title": "\"고백\" 관련 화제 스타 TOP10",
-          "angle_type": "👤 고백",
-          "article_count": 3,
-          "source_article": "'생활고 고백' 가희, 댄스학원마저 폐업..배윤정도 \"진짜 고생했다\"",
-          "source_url": "https://m.entertain.naver.com/article/076/0004477161",
+          "title": "\"죽을 고비 넘기고 돌아왔다\" 투병 이겨낸 스타 TOP10",
+          "angle_type": "투병·건강",
+          "article_count": 2,
+          "source_article": "'혈액암 완치' 허지웅, 흰머리 가득한 근황 공개…환갑잔치서 \"오래 살자\" 눈물",
+          "source_url": "https://m.entertain.naver.com/article/213/0001412465",
           "source_name": "엔터 많이 본 뉴스",
           "related_names": [
-            "고백"
+            "혈액암",
+            "완치",
+            "허지웅",
+            "흰머리",
+            "가득한"
           ],
-          "template": "인맥",
-          "score": 6.0,
+          "template": "투병 극복",
+          "score": 5.8,
           "dup_check": {
             "is_duplicate": false,
             "status": "통과",
@@ -968,96 +604,9 @@
           "table": {
             "headers": [
               "이름",
-              "분류",
-              "이슈 내용",
-              "현재 상황"
-            ]
-          },
-          "channel": "정보주는하마"
-        },
-        {
-          "title": "\"동쪽서\" 관련 화제 스타 TOP10",
-          "angle_type": "👤 동쪽서",
-          "article_count": 3,
-          "source_article": "충남 서천 동쪽서 규모 4.2 추정 지진",
-          "source_url": "https://n.news.naver.com/article/014/0005623349?ntype=RANKING",
-          "source_name": "[폴백] 스포츠 랭킹",
-          "related_names": [
-            "동쪽서"
-          ],
-          "template": "인맥",
-          "score": 6.0,
-          "dup_check": {
-            "is_duplicate": false,
-            "status": "통과",
-            "matched_title": "",
-            "matched_views": 0,
-            "reason": ""
-          },
-          "table": {
-            "headers": [
-              "이름",
-              "분류",
-              "이슈 내용",
-              "현재 상황"
-            ]
-          },
-          "channel": "정보주는하마"
-        },
-        {
-          "title": "\"규탄\" 관련 화제 스타 TOP10",
-          "angle_type": "👤 규탄",
-          "article_count": 3,
-          "source_article": "서강대도 10년만 학총서 ‘曺 탄핵소추 규탄’ 결의…찬성 91%",
-          "source_url": "https://n.news.naver.com/article/029/0003065911?ntype=RANKING",
-          "source_name": "[폴백] 스포츠 랭킹",
-          "related_names": [
-            "규탄"
-          ],
-          "template": "인맥",
-          "score": 6.0,
-          "dup_check": {
-            "is_duplicate": false,
-            "status": "통과",
-            "matched_title": "",
-            "matched_views": 0,
-            "reason": ""
-          },
-          "table": {
-            "headers": [
-              "이름",
-              "분류",
-              "이슈 내용",
-              "현재 상황"
-            ]
-          },
-          "channel": "정보주는하마"
-        },
-        {
-          "title": "\"탄핵\" 관련 화제 스타 TOP10",
-          "angle_type": "👤 탄핵",
-          "article_count": 3,
-          "source_article": "\"학생총회요? 안 갔습니다\"... '탄핵 시국' 달아오른 대학가, 또 다른 목소리들",
-          "source_url": "https://n.news.naver.com/article/469/0000972846?ntype=RANKING",
-          "source_name": "[폴백] 스포츠 랭킹",
-          "related_names": [
-            "탄핵"
-          ],
-          "template": "인맥",
-          "score": 6.0,
-          "dup_check": {
-            "is_duplicate": false,
-            "status": "통과",
-            "matched_title": "",
-            "matched_views": 0,
-            "reason": ""
-          },
-          "table": {
-            "headers": [
-              "이름",
-              "분류",
-              "이슈 내용",
-              "현재 상황"
+              "투병 질환",
+              "공백기",
+              "복귀 작품"
             ]
           },
           "channel": "정보주는하마"
@@ -1065,145 +614,145 @@
       ],
       "keyword_freq": [
         [
-          "에일리",
-          10
-        ],
-        [
           "이혼",
-          6
-        ],
-        [
-          "최시훈",
-          5
-        ],
-        [
-          "충남",
-          5
-        ],
-        [
-          "서천",
-          5
-        ],
-        [
-          "규모",
-          5
-        ],
-        [
-          "지진",
-          5
-        ],
-        [
-          "폐업",
-          3
-        ],
-        [
-          "고백",
-          3
-        ],
-        [
-          "동쪽서",
-          3
-        ],
-        [
-          "규탄",
-          3
-        ],
-        [
-          "탄핵",
-          3
-        ],
-        [
-          "대신",
-          2
-        ],
-        [
-          "가희",
-          2
-        ],
-        [
-          "진짜",
-          2
-        ],
-        [
-          "이혼한",
-          2
-        ],
-        [
-          "서로",
-          2
-        ],
-        [
-          "허경환",
-          2
-        ],
-        [
-          "깜짝",
-          2
-        ],
-        [
-          "싸늘한",
-          2
-        ]
-      ],
-      "name_freq": [
-        [
-          "에일리",
-          10
+          9
         ],
         [
           "최시훈",
           8
         ],
         [
-          "이혼",
-          6
+          "에일리",
+          7
         ],
         [
-          "충남",
-          5
-        ],
-        [
-          "서천",
-          5
-        ],
-        [
-          "규모",
-          5
-        ],
-        [
-          "지진",
-          5
-        ],
-        [
-          "학생총",
-          4
-        ],
-        [
-          "폐업",
+          "허경환",
           3
         ],
         [
-          "고백",
+          "결혼",
           3
         ],
         [
-          "동쪽서",
+          "에일리와",
           3
         ],
         [
-          "규탄",
-          3
-        ],
-        [
-          "탄핵",
-          3
-        ],
-        [
-          "대신",
+          "제니",
           2
         ],
         [
-          "가희",
+          "악플",
+          2
+        ],
+        [
+          "몸매",
+          2
+        ],
+        [
+          "가득",
+          2
+        ],
+        [
+          "임신",
+          2
+        ],
+        [
+          "측근",
+          2
+        ],
+        [
+          "근황",
+          2
+        ],
+        [
+          "일본",
+          2
+        ],
+        [
+          "오래",
+          2
+        ],
+        [
+          "셋째",
+          2
+        ],
+        [
+          "시청률",
+          2
+        ],
+        [
+          "부부",
+          2
+        ],
+        [
+          "너무",
+          2
+        ],
+        [
+          "자리",
+          2
+        ]
+      ],
+      "name_freq": [
+        [
+          "에일리",
+          12
+        ],
+        [
+          "최시훈",
+          10
+        ],
+        [
+          "이혼",
+          9
+        ],
+        [
+          "허경환",
+          3
+        ],
+        [
+          "결혼",
+          3
+        ],
+        [
+          "제니",
+          2
+        ],
+        [
+          "악플",
+          2
+        ],
+        [
+          "몸매",
+          2
+        ],
+        [
+          "가득",
+          2
+        ],
+        [
+          "임신",
+          2
+        ],
+        [
+          "측근",
+          2
+        ],
+        [
+          "근황",
+          2
+        ],
+        [
+          "일본",
+          2
+        ],
+        [
+          "오래",
+          2
+        ],
+        [
+          "셋째",
           2
         ]
       ],
@@ -1213,16 +762,16 @@
           3
         ],
         [
-          "논란·사건",
-          2
-        ],
-        [
           "결혼·이혼",
           15
         ],
         [
           "복귀·근황",
-          3
+          2
+        ],
+        [
+          "투병·건강",
+          2
         ],
         [
           "가족·혈연",
@@ -1231,24 +780,57 @@
       ]
     },
     "초구딱": {
-      "article_count": 31,
+      "article_count": 42,
       "topics": [
         {
-          "title": "\"이 기록은 못 깬다\" 역대급 스포츠 기록 TOP10",
-          "angle_type": "스포츠",
-          "article_count": 2,
-          "source_article": "경상도 야구팀 영구결번 선수들 정치성향",
-          "source_url": "https://mlbpark.donga.com/mp/b.php?id=202612230120766497&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
-          "source_name": "MLB파크 불펜",
+          "title": "\"포수, 자산이 이 정도였다고?\" 연예인 숨은 자산 서열 TOP10",
+          "angle_type": "자산·몸값",
+          "article_count": 3,
+          "source_article": "‘KIA 이 포수 왜 버렸나’ 논란! 10억 혜자 FA 건재한데…왜 트레이드로 포수 콕 집어 데려왔나 “1군 경험+타격 높은 평가”",
+          "source_url": "",
+          "source_name": "스포츠 많이 본 뉴스",
           "related_names": [
-            "선수명",
-            "바로가",
-            "박동원",
-            "배정대",
-            "두산행"
+            "포수",
+            "버렸나",
+            "혜자",
+            "건재한",
+            "트레이"
+          ],
+          "template": "자산 서열",
+          "score": 7.5,
+          "dup_check": {
+            "is_duplicate": false,
+            "status": "통과",
+            "matched_title": "",
+            "matched_views": 0,
+            "reason": ""
+          },
+          "table": {
+            "headers": [
+              "이름",
+              "주요 수입원",
+              "추정 자산",
+              "자산 특이점"
+            ]
+          },
+          "channel": "초구딱"
+        },
+        {
+          "title": "\"트레이, 역대급 기록?\" 스포츠 레전드 기록 TOP10",
+          "angle_type": "스포츠",
+          "article_count": 9,
+          "source_article": "전격 퇴출 '공식발표'…20대 女 가슴 만진 GK 코치, 계약해지 확정→日 구단 공식사과 \"깊이 사죄드린다\"",
+          "source_url": "",
+          "source_name": "스포츠 많이 본 뉴스",
+          "related_names": [
+            "트레이",
+            "포수",
+            "전격",
+            "공식발",
+            "기회"
           ],
           "template": "스포츠 기록",
-          "score": 6.3,
+          "score": 6.8,
           "dup_check": {
             "is_duplicate": false,
             "status": "통과",
@@ -1267,14 +849,105 @@
           "channel": "초구딱"
         },
         {
-          "title": "\"말머리\" 관련 화제 스타 TOP10",
-          "angle_type": "👤 말머리",
+          "title": "\"박동원 자산이 얼마?\" 박동원급 자산가 스타 TOP10",
+          "angle_type": "👤 박동원",
           "article_count": 3,
-          "source_article": "정치 말머리 위반 처리 및 향후 진행 예정 사항 (23.06.19 시행)",
-          "source_url": "https://mlbpark.donga.com/mp/b.php?p=1&b=notice&id=202306190000001281",
-          "source_name": "MLB파크 불펜",
+          "source_article": "'본의 아니게' LG 오퍼 공개해버린 박동원 자필 편지 \"2년 뒤 은퇴 생각하기보다... 팬들께 죄송\"",
+          "source_url": "",
+          "source_name": "스포츠 많이 본 뉴스",
           "related_names": [
-            "말머리"
+            "박동원"
+          ],
+          "template": "자산 서열",
+          "score": 6.8,
+          "dup_check": {
+            "is_duplicate": false,
+            "status": "통과",
+            "matched_title": "",
+            "matched_views": 0,
+            "reason": ""
+          },
+          "table": {
+            "headers": [
+              "이름",
+              "주요 수입원",
+              "추정 자산",
+              "자산 특이점"
+            ]
+          },
+          "channel": "초구딱"
+        },
+        {
+          "title": "\"포수까지 이럴 줄은...\" 올해 팬들 분노 터진 스타 TOP10",
+          "angle_type": "논란·사건",
+          "article_count": 2,
+          "source_article": "‘KIA 이 포수 왜 버렸나’ 논란! 10억 혜자 FA 건재한데…왜 트레이드로 포수 콕 집어 데려왔나 “1군 경험+타격 높은 평가”",
+          "source_url": "",
+          "source_name": "스포츠 많이 본 뉴스",
+          "related_names": [
+            "포수",
+            "버렸나",
+            "혜자",
+            "건재한",
+            "트레이"
+          ],
+          "template": "논란 집합",
+          "score": 6.5,
+          "dup_check": {
+            "is_duplicate": false,
+            "status": "통과",
+            "matched_title": "",
+            "matched_views": 0,
+            "reason": ""
+          },
+          "table": {
+            "headers": [
+              "이름",
+              "소속·직업",
+              "논란 내용",
+              "현재 상황"
+            ]
+          },
+          "channel": "초구딱"
+        },
+        {
+          "title": "\"전격\" 관련 화제 스타 TOP10",
+          "angle_type": "👤 전격",
+          "article_count": 3,
+          "source_article": "전격 퇴출 '공식발표'…20대 女 가슴 만진 GK 코치, 계약해지 확정→日 구단 공식사과 \"깊이 사죄드린다\"",
+          "source_url": "",
+          "source_name": "스포츠 많이 본 뉴스",
+          "related_names": [
+            "전격"
+          ],
+          "template": "인맥",
+          "score": 6.0,
+          "dup_check": {
+            "is_duplicate": false,
+            "status": "통과",
+            "matched_title": "",
+            "matched_views": 0,
+            "reason": ""
+          },
+          "table": {
+            "headers": [
+              "이름",
+              "분류",
+              "이슈 내용",
+              "현재 상황"
+            ]
+          },
+          "channel": "초구딱"
+        },
+        {
+          "title": "\"공식발\" 관련 화제 스타 TOP10",
+          "angle_type": "👤 공식발",
+          "article_count": 3,
+          "source_article": "전격 퇴출 '공식발표'…20대 女 가슴 만진 GK 코치, 계약해지 확정→日 구단 공식사과 \"깊이 사죄드린다\"",
+          "source_url": "",
+          "source_name": "스포츠 많이 본 뉴스",
+          "related_names": [
+            "공식발"
           ],
           "template": "인맥",
           "score": 6.0,
@@ -1327,11 +1000,39 @@
       ],
       "keyword_freq": [
         [
+          "전격",
+          3
+        ],
+        [
+          "공식발표",
+          3
+        ],
+        [
+          "박동원",
+          3
+        ],
+        [
           "안내",
           3
         ],
         [
-          "말머리",
+          "구단",
+          2
+        ],
+        [
+          "기회",
+          2
+        ],
+        [
+          "트레이드",
+          2
+        ],
+        [
+          "높은",
+          2
+        ],
+        [
+          "포수",
           2
         ],
         [
@@ -1339,82 +1040,86 @@
           2
         ],
         [
-          "최시훈",
+          "코치",
           1
         ],
         [
-          "에일리",
+          "퇴출",
           1
         ],
         [
-          "이혼",
+          "가슴",
           1
         ],
         [
-          "파경",
+          "깊이",
           1
         ],
         [
-          "마무리",
+          "확정",
           1
         ],
         [
-          "절차",
+          "계약해지",
           1
         ],
         [
-          "위반",
+          "공식사과",
           1
         ],
         [
-          "시행",
+          "만진",
           1
         ],
         [
-          "향후",
+          "사죄드린다",
           1
         ],
         [
-          "처리",
-          1
-        ],
-        [
-          "사항",
-          1
-        ],
-        [
-          "가이드",
-          1
-        ],
-        [
-          "유의사항",
-          1
-        ],
-        [
-          "필독",
-          1
-        ],
-        [
-          "인용",
-          1
-        ],
-        [
-          "뉴스저작물",
-          1
-        ],
-        [
-          "장애",
+          "출전",
           1
         ]
       ],
       "name_freq": [
         [
-          "말머리",
+          "전격",
+          3
+        ],
+        [
+          "공식발",
+          3
+        ],
+        [
+          "트레이",
+          3
+        ],
+        [
+          "박동원",
           3
         ],
         [
           "안내",
           3
+        ],
+        [
+          "구단",
+          2
+        ],
+        [
+          "기회",
+          2
+        ],
+        [
+          "높은",
+          2
+        ],
+        [
+          "포수",
+          2
+        ],
+        [
+          "연예인",
+          2
         ],
         [
           "조치",
@@ -1423,29 +1128,37 @@
       ],
       "angle_scores": [
         [
-          "스포츠",
+          "자산·몸값",
+          3
+        ],
+        [
+          "논란·사건",
           2
+        ],
+        [
+          "스포츠",
+          9
         ]
       ]
     }
   },
   "topics": [
     {
-      "title": "\"에일리 결혼 상대가 누구?\" 화제의 결혼 발표 스타 TOP10",
-      "angle_type": "결혼·이혼",
-      "article_count": 15,
-      "source_article": "에일리X최시훈, 이혼한 진짜 이유는…\"사랑이 식었다\" 서로 앞날 응원은 한다 ('리스펙트')",
-      "source_url": "https://m.entertain.naver.com/article/312/0000790086",
+      "title": "\"연봉, 자산이 이 정도였다고?\" 연예인 숨은 자산 서열 TOP10",
+      "angle_type": "자산·몸값",
+      "article_count": 3,
+      "source_article": "55세 이혜영, 한동안 이상민과 공개 언쟁 벌이더니…40억 해명 대신 공개한 생일 선물",
+      "source_url": "https://m.entertain.naver.com/article/312/0000790043",
       "source_name": "엔터 많이 본 뉴스",
       "related_names": [
-        "에일리",
-        "최시훈",
-        "이혼",
-        "이혼한",
-        "서로"
+        "연봉",
+        "이혜영",
+        "한동안",
+        "이상민",
+        "언쟁"
       ],
-      "template": "결혼 화제",
-      "score": 7.1,
+      "template": "자산 서열",
+      "score": 7.4,
       "dup_check": {
         "is_duplicate": false,
         "status": "통과",
@@ -1456,9 +1169,9 @@
       "table": {
         "headers": [
           "이름",
-          "배우자",
-          "결혼 시점",
-          "화제 포인트"
+          "주요 수입원",
+          "추정 자산",
+          "자산 특이점"
         ]
       },
       "channel": "정보주는하마"
@@ -1466,9 +1179,9 @@
     {
       "title": "\"최시훈 결혼설?\" 최시훈 연애사 총정리",
       "angle_type": "👤 최시훈",
-      "article_count": 8,
-      "source_article": "에일리X최시훈, 이혼한 진짜 이유는…\"사랑이 식었다\" 서로 앞날 응원은 한다 ('리스펙트')",
-      "source_url": "https://m.entertain.naver.com/article/312/0000790086",
+      "article_count": 10,
+      "source_article": "에일리, 최시훈과 '이혼 시그널' 있었다..신혼집 나와 새 거처 물색",
+      "source_url": "https://m.entertain.naver.com/article/108/0003496980",
       "source_name": "엔터 많이 본 뉴스",
       "related_names": [
         "최시훈"
@@ -1495,9 +1208,9 @@
     {
       "title": "\"이혼 결혼설?\" 이혼 연애사 총정리",
       "angle_type": "👤 이혼",
-      "article_count": 6,
-      "source_article": "\"서로 사랑 안해, 놀라울 정도로 평화롭고 합리적\" 에일리·최시훈 이혼, 지인 증언 나왔다",
-      "source_url": "https://m.entertain.naver.com/article/477/0000644802",
+      "article_count": 9,
+      "source_article": "에일리, 최시훈과 '이혼 시그널' 있었다..신혼집 나와 새 거처 물색",
+      "source_url": "https://m.entertain.naver.com/article/108/0003496980",
       "source_name": "엔터 많이 본 뉴스",
       "related_names": [
         "이혼"
@@ -1522,21 +1235,21 @@
       "channel": "정보주는하마"
     },
     {
-      "title": "\"대신, 자산이 이 정도였다고?\" 연예인 숨은 자산 서열 TOP10",
-      "angle_type": "자산·몸값",
-      "article_count": 3,
-      "source_article": "55세 이혜영, 한동안 이상민과 공개 언쟁 벌이더니…40억 해명 대신 공개한 생일 선물",
-      "source_url": "https://m.entertain.naver.com/article/312/0000790043",
+      "title": "\"에일리 결혼 상대가 누구?\" 화제의 결혼 발표 스타 TOP10",
+      "angle_type": "결혼·이혼",
+      "article_count": 15,
+      "source_article": "\"나만 몰랐어?\" 허경환 결혼+임신 측근 다 알았다?..알고보니 '떡밥' 한 가득",
+      "source_url": "https://m.entertain.naver.com/article/109/0005655868",
       "source_name": "엔터 많이 본 뉴스",
       "related_names": [
-        "대신",
-        "이혜영",
-        "한동안",
-        "이상민",
-        "언쟁"
+        "에일리",
+        "최시훈",
+        "이혼",
+        "결혼",
+        "허경환"
       ],
-      "template": "자산 서열",
-      "score": 6.9,
+      "template": "결혼 화제",
+      "score": 6.8,
       "dup_check": {
         "is_duplicate": false,
         "status": "통과",
@@ -1547,158 +1260,9 @@
       "table": {
         "headers": [
           "이름",
-          "주요 수입원",
-          "추정 자산",
-          "자산 특이점"
-        ]
-      },
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "\"올해 대체 무슨 일이\" 팬들 충격 받은 스타 TOP10",
-      "angle_type": "논란·사건",
-      "article_count": 2,
-      "source_article": "주지훈, 간 건강 의심→안색 논란 의식했나…한 달 만에 밝아진 얼굴로 '핑계고' 시상식 참석",
-      "source_url": "https://m.entertain.naver.com/article/312/0000790034",
-      "source_name": "엔터 많이 본 뉴스",
-      "related_names": [
-        "주지훈",
-        "건강",
-        "의심",
-        "안색",
-        "의식했"
-      ],
-      "template": "논란 집합",
-      "score": 6.5,
-      "dup_check": {
-        "is_duplicate": false,
-        "status": "통과",
-        "matched_title": "",
-        "matched_views": 0,
-        "reason": ""
-      },
-      "table": {
-        "headers": [
-          "이름",
-          "소속·직업",
-          "논란 내용",
-          "현재 상황"
-        ]
-      },
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "\"충남\" 관련 화제 스타 TOP10",
-      "angle_type": "👤 충남",
-      "article_count": 5,
-      "source_article": "충남 서천 동쪽서 규모 4.2 추정 지진",
-      "source_url": "https://n.news.naver.com/article/014/0005623349?ntype=RANKING",
-      "source_name": "[폴백] 스포츠 랭킹",
-      "related_names": [
-        "충남"
-      ],
-      "template": "인맥",
-      "score": 6.5,
-      "dup_check": {
-        "is_duplicate": false,
-        "status": "통과",
-        "matched_title": "",
-        "matched_views": 0,
-        "reason": ""
-      },
-      "table": {
-        "headers": [
-          "이름",
-          "분류",
-          "이슈 내용",
-          "현재 상황"
-        ]
-      },
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "\"서천\" 관련 화제 스타 TOP10",
-      "angle_type": "👤 서천",
-      "article_count": 5,
-      "source_article": "충남 서천 동쪽서 규모 4.2 추정 지진",
-      "source_url": "https://n.news.naver.com/article/014/0005623349?ntype=RANKING",
-      "source_name": "[폴백] 스포츠 랭킹",
-      "related_names": [
-        "서천"
-      ],
-      "template": "인맥",
-      "score": 6.5,
-      "dup_check": {
-        "is_duplicate": false,
-        "status": "통과",
-        "matched_title": "",
-        "matched_views": 0,
-        "reason": ""
-      },
-      "table": {
-        "headers": [
-          "이름",
-          "분류",
-          "이슈 내용",
-          "현재 상황"
-        ]
-      },
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "\"규모\" 관련 화제 스타 TOP10",
-      "angle_type": "👤 규모",
-      "article_count": 5,
-      "source_article": "충남 서천 동쪽서 규모 4.2 추정 지진",
-      "source_url": "https://n.news.naver.com/article/014/0005623349?ntype=RANKING",
-      "source_name": "[폴백] 스포츠 랭킹",
-      "related_names": [
-        "규모"
-      ],
-      "template": "인맥",
-      "score": 6.5,
-      "dup_check": {
-        "is_duplicate": false,
-        "status": "통과",
-        "matched_title": "",
-        "matched_views": 0,
-        "reason": ""
-      },
-      "table": {
-        "headers": [
-          "이름",
-          "분류",
-          "이슈 내용",
-          "현재 상황"
-        ]
-      },
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "\"지진\" 관련 화제 스타 TOP10",
-      "angle_type": "👤 지진",
-      "article_count": 5,
-      "source_article": "충남 서천 동쪽서 규모 4.2 추정 지진",
-      "source_url": "https://n.news.naver.com/article/014/0005623349?ntype=RANKING",
-      "source_name": "[폴백] 스포츠 랭킹",
-      "related_names": [
-        "지진"
-      ],
-      "template": "인맥",
-      "score": 6.5,
-      "dup_check": {
-        "is_duplicate": false,
-        "status": "통과",
-        "matched_title": "",
-        "matched_views": 0,
-        "reason": ""
-      },
-      "table": {
-        "headers": [
-          "이름",
-          "분류",
-          "이슈 내용",
-          "현재 상황"
+          "배우자",
+          "결혼 시점",
+          "화제 포인트"
         ]
       },
       "channel": "정보주는하마"
@@ -1706,16 +1270,16 @@
     {
       "title": "\"근황, 지금 뭐 하고 있을까?\" 근황 궁금한 스타 TOP10",
       "angle_type": "복귀·근황",
-      "article_count": 3,
-      "source_article": "유진박, 제천 떡갈비집에서 지내는 근황…27만원짜리 바이올린 연주 (또모)",
-      "source_url": "https://m.entertain.naver.com/article/609/0001199209",
+      "article_count": 2,
+      "source_article": "박유천 맞아? 확 줄어든 머리숱에 '팔 가득 문신'…충격의 일본 근황",
+      "source_url": "https://m.entertain.naver.com/article/076/0004477071",
       "source_name": "엔터 많이 본 뉴스",
       "related_names": [
         "근황",
-        "유진박",
-        "제천",
-        "떡갈비",
-        "집에서"
+        "박유천",
+        "맞아",
+        "줄어든",
+        "머리숱"
       ],
       "template": "장기 공백 복귀",
       "score": 6.3,
@@ -1737,47 +1301,14 @@
       "channel": "정보주는하마"
     },
     {
-      "title": "\"타블로이랑 형제였다고?\" 놀라운 연예계 가족 TOP10",
-      "angle_type": "가족·혈연",
+      "title": "\"허경환 결혼설?\" 허경환 연애사 총정리",
+      "angle_type": "👤 허경환",
       "article_count": 3,
-      "source_article": "타블로, ♥강혜정과 각방 생활 고백…딸 하루마저 못 견뎠다 (타블로)",
-      "source_url": "https://m.entertain.naver.com/article/311/0002092018",
+      "source_article": "\"나만 몰랐어?\" 허경환 결혼+임신 측근 다 알았다?..알고보니 '떡밥' 한 가득",
+      "source_url": "https://m.entertain.naver.com/article/109/0005655868",
       "source_name": "엔터 많이 본 뉴스",
       "related_names": [
-        "타블로",
-        "만원",
-        "강혜정",
-        "각방",
-        "고백"
-      ],
-      "template": "동갑내기",
-      "score": 6.3,
-      "dup_check": {
-        "is_duplicate": false,
-        "status": "통과",
-        "matched_title": "",
-        "matched_views": 0,
-        "reason": ""
-      },
-      "table": {
-        "headers": [
-          "이름",
-          "나이",
-          "대표작",
-          "현재 활동"
-        ]
-      },
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "\"폐업 결혼설?\" 폐업 연애사 총정리",
-      "angle_type": "👤 폐업",
-      "article_count": 3,
-      "source_article": "'생활고 고백' 가희, 댄스학원마저 폐업..배윤정도 \"진짜 고생했다\"",
-      "source_url": "https://m.entertain.naver.com/article/076/0004477161",
-      "source_name": "엔터 많이 본 뉴스",
-      "related_names": [
-        "폐업"
+        "허경환"
       ],
       "template": "결혼 화제",
       "score": 6.3,
@@ -1799,16 +1330,20 @@
       "channel": "정보주는하마"
     },
     {
-      "title": "\"학생총\" 관련 화제 스타 TOP10",
-      "angle_type": "👤 학생총",
-      "article_count": 4,
-      "source_article": "\"학생총회요? 안 갔습니다\"... '탄핵 시국' 달아오른 대학가, 또 다른 목소리들",
-      "source_url": "https://n.news.naver.com/article/469/0000972846?ntype=RANKING",
-      "source_name": "[폴백] 스포츠 랭킹",
+      "title": "\"이 둘이 가족이라고?\" 놀라운 연예계 혈연 TOP10",
+      "angle_type": "가족·혈연",
+      "article_count": 3,
+      "source_article": "“결국 옷 벗었다는 소리 듣기 싫었다” 日 리듬체조 전국 1위→걸그룹 데뷔→파격 수영복 화보까지…부모님 반대에도 6개월 고민 끝에 결심한 이유",
+      "source_url": "",
+      "source_name": "스포츠 많이 본 뉴스",
       "related_names": [
-        "학생총"
+        "이지혜",
+        "특혜",
+        "리센느",
+        "합동",
+        "무대"
       ],
-      "template": "인맥",
+      "template": "동갑내기",
       "score": 6.0,
       "dup_check": {
         "is_duplicate": false,
@@ -1820,25 +1355,29 @@
       "table": {
         "headers": [
           "이름",
-          "분류",
-          "이슈 내용",
-          "현재 상황"
+          "나이",
+          "대표작",
+          "현재 활동"
         ]
       },
       "channel": "정보주는하마"
     },
     {
-      "title": "\"고백\" 관련 화제 스타 TOP10",
-      "angle_type": "👤 고백",
-      "article_count": 3,
-      "source_article": "'생활고 고백' 가희, 댄스학원마저 폐업..배윤정도 \"진짜 고생했다\"",
-      "source_url": "https://m.entertain.naver.com/article/076/0004477161",
+      "title": "\"죽을 고비 넘기고 돌아왔다\" 투병 이겨낸 스타 TOP10",
+      "angle_type": "투병·건강",
+      "article_count": 2,
+      "source_article": "'혈액암 완치' 허지웅, 흰머리 가득한 근황 공개…환갑잔치서 \"오래 살자\" 눈물",
+      "source_url": "https://m.entertain.naver.com/article/213/0001412465",
       "source_name": "엔터 많이 본 뉴스",
       "related_names": [
-        "고백"
+        "혈액암",
+        "완치",
+        "허지웅",
+        "흰머리",
+        "가득한"
       ],
-      "template": "인맥",
-      "score": 6.0,
+      "template": "투병 극복",
+      "score": 5.8,
       "dup_check": {
         "is_duplicate": false,
         "status": "통과",
@@ -1849,96 +1388,9 @@
       "table": {
         "headers": [
           "이름",
-          "분류",
-          "이슈 내용",
-          "현재 상황"
-        ]
-      },
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "\"동쪽서\" 관련 화제 스타 TOP10",
-      "angle_type": "👤 동쪽서",
-      "article_count": 3,
-      "source_article": "충남 서천 동쪽서 규모 4.2 추정 지진",
-      "source_url": "https://n.news.naver.com/article/014/0005623349?ntype=RANKING",
-      "source_name": "[폴백] 스포츠 랭킹",
-      "related_names": [
-        "동쪽서"
-      ],
-      "template": "인맥",
-      "score": 6.0,
-      "dup_check": {
-        "is_duplicate": false,
-        "status": "통과",
-        "matched_title": "",
-        "matched_views": 0,
-        "reason": ""
-      },
-      "table": {
-        "headers": [
-          "이름",
-          "분류",
-          "이슈 내용",
-          "현재 상황"
-        ]
-      },
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "\"규탄\" 관련 화제 스타 TOP10",
-      "angle_type": "👤 규탄",
-      "article_count": 3,
-      "source_article": "서강대도 10년만 학총서 ‘曺 탄핵소추 규탄’ 결의…찬성 91%",
-      "source_url": "https://n.news.naver.com/article/029/0003065911?ntype=RANKING",
-      "source_name": "[폴백] 스포츠 랭킹",
-      "related_names": [
-        "규탄"
-      ],
-      "template": "인맥",
-      "score": 6.0,
-      "dup_check": {
-        "is_duplicate": false,
-        "status": "통과",
-        "matched_title": "",
-        "matched_views": 0,
-        "reason": ""
-      },
-      "table": {
-        "headers": [
-          "이름",
-          "분류",
-          "이슈 내용",
-          "현재 상황"
-        ]
-      },
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "\"탄핵\" 관련 화제 스타 TOP10",
-      "angle_type": "👤 탄핵",
-      "article_count": 3,
-      "source_article": "\"학생총회요? 안 갔습니다\"... '탄핵 시국' 달아오른 대학가, 또 다른 목소리들",
-      "source_url": "https://n.news.naver.com/article/469/0000972846?ntype=RANKING",
-      "source_name": "[폴백] 스포츠 랭킹",
-      "related_names": [
-        "탄핵"
-      ],
-      "template": "인맥",
-      "score": 6.0,
-      "dup_check": {
-        "is_duplicate": false,
-        "status": "통과",
-        "matched_title": "",
-        "matched_views": 0,
-        "reason": ""
-      },
-      "table": {
-        "headers": [
-          "이름",
-          "분류",
-          "이슈 내용",
-          "현재 상황"
+          "투병 질환",
+          "공백기",
+          "복귀 작품"
         ]
       },
       "channel": "정보주는하마"
@@ -1946,21 +1398,21 @@
   ],
   "all_topics": [
     {
-      "title": "\"에일리 결혼 상대가 누구?\" 화제의 결혼 발표 스타 TOP10",
-      "angle_type": "결혼·이혼",
-      "article_count": 15,
-      "source_article": "에일리X최시훈, 이혼한 진짜 이유는…\"사랑이 식었다\" 서로 앞날 응원은 한다 ('리스펙트')",
-      "source_url": "https://m.entertain.naver.com/article/312/0000790086",
+      "title": "\"연봉, 자산이 이 정도였다고?\" 연예인 숨은 자산 서열 TOP10",
+      "angle_type": "자산·몸값",
+      "article_count": 3,
+      "source_article": "55세 이혜영, 한동안 이상민과 공개 언쟁 벌이더니…40억 해명 대신 공개한 생일 선물",
+      "source_url": "https://m.entertain.naver.com/article/312/0000790043",
       "source_name": "엔터 많이 본 뉴스",
       "related_names": [
-        "에일리",
-        "최시훈",
-        "이혼",
-        "이혼한",
-        "서로"
+        "연봉",
+        "이혜영",
+        "한동안",
+        "이상민",
+        "언쟁"
       ],
-      "template": "결혼 화제",
-      "score": 7.1,
+      "template": "자산 서열",
+      "score": 7.4,
       "dup_check": {
         "is_duplicate": false,
         "status": "통과",
@@ -1971,9 +1423,9 @@
       "table": {
         "headers": [
           "이름",
-          "배우자",
-          "결혼 시점",
-          "화제 포인트"
+          "주요 수입원",
+          "추정 자산",
+          "자산 특이점"
         ]
       },
       "channel": "정보주는하마"
@@ -1981,9 +1433,9 @@
     {
       "title": "\"최시훈 결혼설?\" 최시훈 연애사 총정리",
       "angle_type": "👤 최시훈",
-      "article_count": 8,
-      "source_article": "에일리X최시훈, 이혼한 진짜 이유는…\"사랑이 식었다\" 서로 앞날 응원은 한다 ('리스펙트')",
-      "source_url": "https://m.entertain.naver.com/article/312/0000790086",
+      "article_count": 10,
+      "source_article": "에일리, 최시훈과 '이혼 시그널' 있었다..신혼집 나와 새 거처 물색",
+      "source_url": "https://m.entertain.naver.com/article/108/0003496980",
       "source_name": "엔터 많이 본 뉴스",
       "related_names": [
         "최시훈"
@@ -2010,9 +1462,9 @@
     {
       "title": "\"이혼 결혼설?\" 이혼 연애사 총정리",
       "angle_type": "👤 이혼",
-      "article_count": 6,
-      "source_article": "\"서로 사랑 안해, 놀라울 정도로 평화롭고 합리적\" 에일리·최시훈 이혼, 지인 증언 나왔다",
-      "source_url": "https://m.entertain.naver.com/article/477/0000644802",
+      "article_count": 9,
+      "source_article": "에일리, 최시훈과 '이혼 시그널' 있었다..신혼집 나와 새 거처 물색",
+      "source_url": "https://m.entertain.naver.com/article/108/0003496980",
       "source_name": "엔터 많이 본 뉴스",
       "related_names": [
         "이혼"
@@ -2037,21 +1489,21 @@
       "channel": "정보주는하마"
     },
     {
-      "title": "\"대신, 자산이 이 정도였다고?\" 연예인 숨은 자산 서열 TOP10",
-      "angle_type": "자산·몸값",
-      "article_count": 3,
-      "source_article": "55세 이혜영, 한동안 이상민과 공개 언쟁 벌이더니…40억 해명 대신 공개한 생일 선물",
-      "source_url": "https://m.entertain.naver.com/article/312/0000790043",
+      "title": "\"에일리 결혼 상대가 누구?\" 화제의 결혼 발표 스타 TOP10",
+      "angle_type": "결혼·이혼",
+      "article_count": 15,
+      "source_article": "\"나만 몰랐어?\" 허경환 결혼+임신 측근 다 알았다?..알고보니 '떡밥' 한 가득",
+      "source_url": "https://m.entertain.naver.com/article/109/0005655868",
       "source_name": "엔터 많이 본 뉴스",
       "related_names": [
-        "대신",
-        "이혜영",
-        "한동안",
-        "이상민",
-        "언쟁"
+        "에일리",
+        "최시훈",
+        "이혼",
+        "결혼",
+        "허경환"
       ],
-      "template": "자산 서열",
-      "score": 6.9,
+      "template": "결혼 화제",
+      "score": 6.8,
       "dup_check": {
         "is_duplicate": false,
         "status": "통과",
@@ -2062,158 +1514,9 @@
       "table": {
         "headers": [
           "이름",
-          "주요 수입원",
-          "추정 자산",
-          "자산 특이점"
-        ]
-      },
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "\"올해 대체 무슨 일이\" 팬들 충격 받은 스타 TOP10",
-      "angle_type": "논란·사건",
-      "article_count": 2,
-      "source_article": "주지훈, 간 건강 의심→안색 논란 의식했나…한 달 만에 밝아진 얼굴로 '핑계고' 시상식 참석",
-      "source_url": "https://m.entertain.naver.com/article/312/0000790034",
-      "source_name": "엔터 많이 본 뉴스",
-      "related_names": [
-        "주지훈",
-        "건강",
-        "의심",
-        "안색",
-        "의식했"
-      ],
-      "template": "논란 집합",
-      "score": 6.5,
-      "dup_check": {
-        "is_duplicate": false,
-        "status": "통과",
-        "matched_title": "",
-        "matched_views": 0,
-        "reason": ""
-      },
-      "table": {
-        "headers": [
-          "이름",
-          "소속·직업",
-          "논란 내용",
-          "현재 상황"
-        ]
-      },
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "\"충남\" 관련 화제 스타 TOP10",
-      "angle_type": "👤 충남",
-      "article_count": 5,
-      "source_article": "충남 서천 동쪽서 규모 4.2 추정 지진",
-      "source_url": "https://n.news.naver.com/article/014/0005623349?ntype=RANKING",
-      "source_name": "[폴백] 스포츠 랭킹",
-      "related_names": [
-        "충남"
-      ],
-      "template": "인맥",
-      "score": 6.5,
-      "dup_check": {
-        "is_duplicate": false,
-        "status": "통과",
-        "matched_title": "",
-        "matched_views": 0,
-        "reason": ""
-      },
-      "table": {
-        "headers": [
-          "이름",
-          "분류",
-          "이슈 내용",
-          "현재 상황"
-        ]
-      },
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "\"서천\" 관련 화제 스타 TOP10",
-      "angle_type": "👤 서천",
-      "article_count": 5,
-      "source_article": "충남 서천 동쪽서 규모 4.2 추정 지진",
-      "source_url": "https://n.news.naver.com/article/014/0005623349?ntype=RANKING",
-      "source_name": "[폴백] 스포츠 랭킹",
-      "related_names": [
-        "서천"
-      ],
-      "template": "인맥",
-      "score": 6.5,
-      "dup_check": {
-        "is_duplicate": false,
-        "status": "통과",
-        "matched_title": "",
-        "matched_views": 0,
-        "reason": ""
-      },
-      "table": {
-        "headers": [
-          "이름",
-          "분류",
-          "이슈 내용",
-          "현재 상황"
-        ]
-      },
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "\"규모\" 관련 화제 스타 TOP10",
-      "angle_type": "👤 규모",
-      "article_count": 5,
-      "source_article": "충남 서천 동쪽서 규모 4.2 추정 지진",
-      "source_url": "https://n.news.naver.com/article/014/0005623349?ntype=RANKING",
-      "source_name": "[폴백] 스포츠 랭킹",
-      "related_names": [
-        "규모"
-      ],
-      "template": "인맥",
-      "score": 6.5,
-      "dup_check": {
-        "is_duplicate": false,
-        "status": "통과",
-        "matched_title": "",
-        "matched_views": 0,
-        "reason": ""
-      },
-      "table": {
-        "headers": [
-          "이름",
-          "분류",
-          "이슈 내용",
-          "현재 상황"
-        ]
-      },
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "\"지진\" 관련 화제 스타 TOP10",
-      "angle_type": "👤 지진",
-      "article_count": 5,
-      "source_article": "충남 서천 동쪽서 규모 4.2 추정 지진",
-      "source_url": "https://n.news.naver.com/article/014/0005623349?ntype=RANKING",
-      "source_name": "[폴백] 스포츠 랭킹",
-      "related_names": [
-        "지진"
-      ],
-      "template": "인맥",
-      "score": 6.5,
-      "dup_check": {
-        "is_duplicate": false,
-        "status": "통과",
-        "matched_title": "",
-        "matched_views": 0,
-        "reason": ""
-      },
-      "table": {
-        "headers": [
-          "이름",
-          "분류",
-          "이슈 내용",
-          "현재 상황"
+          "배우자",
+          "결혼 시점",
+          "화제 포인트"
         ]
       },
       "channel": "정보주는하마"
@@ -2221,16 +1524,16 @@
     {
       "title": "\"근황, 지금 뭐 하고 있을까?\" 근황 궁금한 스타 TOP10",
       "angle_type": "복귀·근황",
-      "article_count": 3,
-      "source_article": "유진박, 제천 떡갈비집에서 지내는 근황…27만원짜리 바이올린 연주 (또모)",
-      "source_url": "https://m.entertain.naver.com/article/609/0001199209",
+      "article_count": 2,
+      "source_article": "박유천 맞아? 확 줄어든 머리숱에 '팔 가득 문신'…충격의 일본 근황",
+      "source_url": "https://m.entertain.naver.com/article/076/0004477071",
       "source_name": "엔터 많이 본 뉴스",
       "related_names": [
         "근황",
-        "유진박",
-        "제천",
-        "떡갈비",
-        "집에서"
+        "박유천",
+        "맞아",
+        "줄어든",
+        "머리숱"
       ],
       "template": "장기 공백 복귀",
       "score": 6.3,
@@ -2252,47 +1555,14 @@
       "channel": "정보주는하마"
     },
     {
-      "title": "\"타블로이랑 형제였다고?\" 놀라운 연예계 가족 TOP10",
-      "angle_type": "가족·혈연",
+      "title": "\"허경환 결혼설?\" 허경환 연애사 총정리",
+      "angle_type": "👤 허경환",
       "article_count": 3,
-      "source_article": "타블로, ♥강혜정과 각방 생활 고백…딸 하루마저 못 견뎠다 (타블로)",
-      "source_url": "https://m.entertain.naver.com/article/311/0002092018",
+      "source_article": "\"나만 몰랐어?\" 허경환 결혼+임신 측근 다 알았다?..알고보니 '떡밥' 한 가득",
+      "source_url": "https://m.entertain.naver.com/article/109/0005655868",
       "source_name": "엔터 많이 본 뉴스",
       "related_names": [
-        "타블로",
-        "만원",
-        "강혜정",
-        "각방",
-        "고백"
-      ],
-      "template": "동갑내기",
-      "score": 6.3,
-      "dup_check": {
-        "is_duplicate": false,
-        "status": "통과",
-        "matched_title": "",
-        "matched_views": 0,
-        "reason": ""
-      },
-      "table": {
-        "headers": [
-          "이름",
-          "나이",
-          "대표작",
-          "현재 활동"
-        ]
-      },
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "\"폐업 결혼설?\" 폐업 연애사 총정리",
-      "angle_type": "👤 폐업",
-      "article_count": 3,
-      "source_article": "'생활고 고백' 가희, 댄스학원마저 폐업..배윤정도 \"진짜 고생했다\"",
-      "source_url": "https://m.entertain.naver.com/article/076/0004477161",
-      "source_name": "엔터 많이 본 뉴스",
-      "related_names": [
-        "폐업"
+        "허경환"
       ],
       "template": "결혼 화제",
       "score": 6.3,
@@ -2314,16 +1584,20 @@
       "channel": "정보주는하마"
     },
     {
-      "title": "\"학생총\" 관련 화제 스타 TOP10",
-      "angle_type": "👤 학생총",
-      "article_count": 4,
-      "source_article": "\"학생총회요? 안 갔습니다\"... '탄핵 시국' 달아오른 대학가, 또 다른 목소리들",
-      "source_url": "https://n.news.naver.com/article/469/0000972846?ntype=RANKING",
-      "source_name": "[폴백] 스포츠 랭킹",
+      "title": "\"이 둘이 가족이라고?\" 놀라운 연예계 혈연 TOP10",
+      "angle_type": "가족·혈연",
+      "article_count": 3,
+      "source_article": "“결국 옷 벗었다는 소리 듣기 싫었다” 日 리듬체조 전국 1위→걸그룹 데뷔→파격 수영복 화보까지…부모님 반대에도 6개월 고민 끝에 결심한 이유",
+      "source_url": "",
+      "source_name": "스포츠 많이 본 뉴스",
       "related_names": [
-        "학생총"
+        "이지혜",
+        "특혜",
+        "리센느",
+        "합동",
+        "무대"
       ],
-      "template": "인맥",
+      "template": "동갑내기",
       "score": 6.0,
       "dup_check": {
         "is_duplicate": false,
@@ -2335,25 +1609,29 @@
       "table": {
         "headers": [
           "이름",
-          "분류",
-          "이슈 내용",
-          "현재 상황"
+          "나이",
+          "대표작",
+          "현재 활동"
         ]
       },
       "channel": "정보주는하마"
     },
     {
-      "title": "\"고백\" 관련 화제 스타 TOP10",
-      "angle_type": "👤 고백",
-      "article_count": 3,
-      "source_article": "'생활고 고백' 가희, 댄스학원마저 폐업..배윤정도 \"진짜 고생했다\"",
-      "source_url": "https://m.entertain.naver.com/article/076/0004477161",
+      "title": "\"죽을 고비 넘기고 돌아왔다\" 투병 이겨낸 스타 TOP10",
+      "angle_type": "투병·건강",
+      "article_count": 2,
+      "source_article": "'혈액암 완치' 허지웅, 흰머리 가득한 근황 공개…환갑잔치서 \"오래 살자\" 눈물",
+      "source_url": "https://m.entertain.naver.com/article/213/0001412465",
       "source_name": "엔터 많이 본 뉴스",
       "related_names": [
-        "고백"
+        "혈액암",
+        "완치",
+        "허지웅",
+        "흰머리",
+        "가득한"
       ],
-      "template": "인맥",
-      "score": 6.0,
+      "template": "투병 극복",
+      "score": 5.8,
       "dup_check": {
         "is_duplicate": false,
         "status": "통과",
@@ -2364,25 +1642,29 @@
       "table": {
         "headers": [
           "이름",
-          "분류",
-          "이슈 내용",
-          "현재 상황"
+          "투병 질환",
+          "공백기",
+          "복귀 작품"
         ]
       },
       "channel": "정보주는하마"
     },
     {
-      "title": "\"동쪽서\" 관련 화제 스타 TOP10",
-      "angle_type": "👤 동쪽서",
+      "title": "\"포수, 자산이 이 정도였다고?\" 연예인 숨은 자산 서열 TOP10",
+      "angle_type": "자산·몸값",
       "article_count": 3,
-      "source_article": "충남 서천 동쪽서 규모 4.2 추정 지진",
-      "source_url": "https://n.news.naver.com/article/014/0005623349?ntype=RANKING",
-      "source_name": "[폴백] 스포츠 랭킹",
+      "source_article": "‘KIA 이 포수 왜 버렸나’ 논란! 10억 혜자 FA 건재한데…왜 트레이드로 포수 콕 집어 데려왔나 “1군 경험+타격 높은 평가”",
+      "source_url": "",
+      "source_name": "스포츠 많이 본 뉴스",
       "related_names": [
-        "동쪽서"
+        "포수",
+        "버렸나",
+        "혜자",
+        "건재한",
+        "트레이"
       ],
-      "template": "인맥",
-      "score": 6.0,
+      "template": "자산 서열",
+      "score": 7.5,
       "dup_check": {
         "is_duplicate": false,
         "status": "통과",
@@ -2393,87 +1675,29 @@
       "table": {
         "headers": [
           "이름",
-          "분류",
-          "이슈 내용",
-          "현재 상황"
+          "주요 수입원",
+          "추정 자산",
+          "자산 특이점"
         ]
       },
-      "channel": "정보주는하마"
+      "channel": "초구딱"
     },
     {
-      "title": "\"규탄\" 관련 화제 스타 TOP10",
-      "angle_type": "👤 규탄",
-      "article_count": 3,
-      "source_article": "서강대도 10년만 학총서 ‘曺 탄핵소추 규탄’ 결의…찬성 91%",
-      "source_url": "https://n.news.naver.com/article/029/0003065911?ntype=RANKING",
-      "source_name": "[폴백] 스포츠 랭킹",
-      "related_names": [
-        "규탄"
-      ],
-      "template": "인맥",
-      "score": 6.0,
-      "dup_check": {
-        "is_duplicate": false,
-        "status": "통과",
-        "matched_title": "",
-        "matched_views": 0,
-        "reason": ""
-      },
-      "table": {
-        "headers": [
-          "이름",
-          "분류",
-          "이슈 내용",
-          "현재 상황"
-        ]
-      },
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "\"탄핵\" 관련 화제 스타 TOP10",
-      "angle_type": "👤 탄핵",
-      "article_count": 3,
-      "source_article": "\"학생총회요? 안 갔습니다\"... '탄핵 시국' 달아오른 대학가, 또 다른 목소리들",
-      "source_url": "https://n.news.naver.com/article/469/0000972846?ntype=RANKING",
-      "source_name": "[폴백] 스포츠 랭킹",
-      "related_names": [
-        "탄핵"
-      ],
-      "template": "인맥",
-      "score": 6.0,
-      "dup_check": {
-        "is_duplicate": false,
-        "status": "통과",
-        "matched_title": "",
-        "matched_views": 0,
-        "reason": ""
-      },
-      "table": {
-        "headers": [
-          "이름",
-          "분류",
-          "이슈 내용",
-          "현재 상황"
-        ]
-      },
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "\"이 기록은 못 깬다\" 역대급 스포츠 기록 TOP10",
+      "title": "\"트레이, 역대급 기록?\" 스포츠 레전드 기록 TOP10",
       "angle_type": "스포츠",
-      "article_count": 2,
-      "source_article": "경상도 야구팀 영구결번 선수들 정치성향",
-      "source_url": "https://mlbpark.donga.com/mp/b.php?id=202612230120766497&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
-      "source_name": "MLB파크 불펜",
+      "article_count": 9,
+      "source_article": "전격 퇴출 '공식발표'…20대 女 가슴 만진 GK 코치, 계약해지 확정→日 구단 공식사과 \"깊이 사죄드린다\"",
+      "source_url": "",
+      "source_name": "스포츠 많이 본 뉴스",
       "related_names": [
-        "선수명",
-        "바로가",
-        "박동원",
-        "배정대",
-        "두산행"
+        "트레이",
+        "포수",
+        "전격",
+        "공식발",
+        "기회"
       ],
       "template": "스포츠 기록",
-      "score": 6.3,
+      "score": 6.8,
       "dup_check": {
         "is_duplicate": false,
         "status": "통과",
@@ -2492,14 +1716,105 @@
       "channel": "초구딱"
     },
     {
-      "title": "\"말머리\" 관련 화제 스타 TOP10",
-      "angle_type": "👤 말머리",
+      "title": "\"박동원 자산이 얼마?\" 박동원급 자산가 스타 TOP10",
+      "angle_type": "👤 박동원",
       "article_count": 3,
-      "source_article": "정치 말머리 위반 처리 및 향후 진행 예정 사항 (23.06.19 시행)",
-      "source_url": "https://mlbpark.donga.com/mp/b.php?p=1&b=notice&id=202306190000001281",
-      "source_name": "MLB파크 불펜",
+      "source_article": "'본의 아니게' LG 오퍼 공개해버린 박동원 자필 편지 \"2년 뒤 은퇴 생각하기보다... 팬들께 죄송\"",
+      "source_url": "",
+      "source_name": "스포츠 많이 본 뉴스",
       "related_names": [
-        "말머리"
+        "박동원"
+      ],
+      "template": "자산 서열",
+      "score": 6.8,
+      "dup_check": {
+        "is_duplicate": false,
+        "status": "통과",
+        "matched_title": "",
+        "matched_views": 0,
+        "reason": ""
+      },
+      "table": {
+        "headers": [
+          "이름",
+          "주요 수입원",
+          "추정 자산",
+          "자산 특이점"
+        ]
+      },
+      "channel": "초구딱"
+    },
+    {
+      "title": "\"포수까지 이럴 줄은...\" 올해 팬들 분노 터진 스타 TOP10",
+      "angle_type": "논란·사건",
+      "article_count": 2,
+      "source_article": "‘KIA 이 포수 왜 버렸나’ 논란! 10억 혜자 FA 건재한데…왜 트레이드로 포수 콕 집어 데려왔나 “1군 경험+타격 높은 평가”",
+      "source_url": "",
+      "source_name": "스포츠 많이 본 뉴스",
+      "related_names": [
+        "포수",
+        "버렸나",
+        "혜자",
+        "건재한",
+        "트레이"
+      ],
+      "template": "논란 집합",
+      "score": 6.5,
+      "dup_check": {
+        "is_duplicate": false,
+        "status": "통과",
+        "matched_title": "",
+        "matched_views": 0,
+        "reason": ""
+      },
+      "table": {
+        "headers": [
+          "이름",
+          "소속·직업",
+          "논란 내용",
+          "현재 상황"
+        ]
+      },
+      "channel": "초구딱"
+    },
+    {
+      "title": "\"전격\" 관련 화제 스타 TOP10",
+      "angle_type": "👤 전격",
+      "article_count": 3,
+      "source_article": "전격 퇴출 '공식발표'…20대 女 가슴 만진 GK 코치, 계약해지 확정→日 구단 공식사과 \"깊이 사죄드린다\"",
+      "source_url": "",
+      "source_name": "스포츠 많이 본 뉴스",
+      "related_names": [
+        "전격"
+      ],
+      "template": "인맥",
+      "score": 6.0,
+      "dup_check": {
+        "is_duplicate": false,
+        "status": "통과",
+        "matched_title": "",
+        "matched_views": 0,
+        "reason": ""
+      },
+      "table": {
+        "headers": [
+          "이름",
+          "분류",
+          "이슈 내용",
+          "현재 상황"
+        ]
+      },
+      "channel": "초구딱"
+    },
+    {
+      "title": "\"공식발\" 관련 화제 스타 TOP10",
+      "angle_type": "👤 공식발",
+      "article_count": 3,
+      "source_article": "전격 퇴출 '공식발표'…20대 女 가슴 만진 GK 코치, 계약해지 확정→日 구단 공식사과 \"깊이 사죄드린다\"",
+      "source_url": "",
+      "source_name": "스포츠 많이 본 뉴스",
+      "related_names": [
+        "공식발"
       ],
       "template": "인맥",
       "score": 6.0,
@@ -2552,149 +1867,149 @@
   ],
   "keyword_freq": [
     [
-      "에일리",
-      10
-    ],
-    [
       "이혼",
-      6
-    ],
-    [
-      "최시훈",
-      5
-    ],
-    [
-      "충남",
-      5
-    ],
-    [
-      "서천",
-      5
-    ],
-    [
-      "규모",
-      5
-    ],
-    [
-      "지진",
-      5
-    ],
-    [
-      "폐업",
-      3
-    ],
-    [
-      "고백",
-      3
-    ],
-    [
-      "동쪽서",
-      3
-    ],
-    [
-      "규탄",
-      3
-    ],
-    [
-      "탄핵",
-      3
-    ],
-    [
-      "대신",
-      2
-    ],
-    [
-      "가희",
-      2
-    ],
-    [
-      "진짜",
-      2
-    ],
-    [
-      "이혼한",
-      2
-    ],
-    [
-      "서로",
-      2
-    ],
-    [
-      "허경환",
-      2
-    ],
-    [
-      "깜짝",
-      2
-    ],
-    [
-      "싸늘한",
-      2
-    ]
-  ],
-  "name_freq": [
-    [
-      "에일리",
-      10
+      9
     ],
     [
       "최시훈",
       8
     ],
     [
-      "이혼",
-      6
+      "에일리",
+      7
     ],
     [
-      "충남",
-      5
-    ],
-    [
-      "서천",
-      5
-    ],
-    [
-      "규모",
-      5
-    ],
-    [
-      "지진",
-      5
-    ],
-    [
-      "학생총",
-      4
-    ],
-    [
-      "폐업",
+      "허경환",
       3
     ],
     [
-      "고백",
+      "결혼",
       3
     ],
     [
-      "동쪽서",
+      "에일리와",
       3
     ],
     [
-      "규탄",
-      3
-    ],
-    [
-      "탄핵",
-      3
-    ],
-    [
-      "대신",
+      "제니",
       2
     ],
     [
-      "가희",
+      "악플",
+      2
+    ],
+    [
+      "몸매",
+      2
+    ],
+    [
+      "가득",
+      2
+    ],
+    [
+      "임신",
+      2
+    ],
+    [
+      "측근",
+      2
+    ],
+    [
+      "근황",
+      2
+    ],
+    [
+      "일본",
+      2
+    ],
+    [
+      "오래",
+      2
+    ],
+    [
+      "셋째",
+      2
+    ],
+    [
+      "시청률",
+      2
+    ],
+    [
+      "부부",
+      2
+    ],
+    [
+      "너무",
+      2
+    ],
+    [
+      "자리",
       2
     ]
   ],
-  "total_topics_generated": 20,
-  "valid_topics": 20,
+  "name_freq": [
+    [
+      "에일리",
+      12
+    ],
+    [
+      "최시훈",
+      10
+    ],
+    [
+      "이혼",
+      9
+    ],
+    [
+      "허경환",
+      3
+    ],
+    [
+      "결혼",
+      3
+    ],
+    [
+      "제니",
+      2
+    ],
+    [
+      "악플",
+      2
+    ],
+    [
+      "몸매",
+      2
+    ],
+    [
+      "가득",
+      2
+    ],
+    [
+      "임신",
+      2
+    ],
+    [
+      "측근",
+      2
+    ],
+    [
+      "근황",
+      2
+    ],
+    [
+      "일본",
+      2
+    ],
+    [
+      "오래",
+      2
+    ],
+    [
+      "셋째",
+      2
+    ]
+  ],
+  "total_topics_generated": 15,
+  "valid_topics": 15,
   "excluded_duplicates": 0
 }
