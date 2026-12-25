@@ -1,5 +1,5 @@
 {
-  "scan_time": "2026-12-25 11:56:46",
+  "scan_time": "2026-12-25 16:02:18",
   "scanner_version": "v4.0",
   "source_stats": {
     "엔터 많이 본 뉴스": 30,
@@ -8,71 +8,17 @@
     "스포츠 5분 랭킹": 0,
     "DC 연예인 갤러리": 0,
     "DC 국내야구 갤러리": 0,
-    "MLB파크 불펜": 0
+    "MLB파크 불펜": 30
   },
-  "total_articles": 50,
+  "total_articles": 80,
   "articles": [
     {
-      "title": "26살에 전격 은퇴 '공식발표'…자이언츠 방출 외야수, 트라이아웃까지 나섰지만 끝내 떠난다→\"내가 상상한 야구 선수의 모습은 아니었다\"",
+      "title": "타이거즈 깜짝 공식발표!…'5년 165억' 비FA 초대형 계약 터졌다→'일본시리즈 사상 최초 2연패' 핵심 내야수와 도장 '쾅'",
       "url": "",
       "source": "스포츠 많이 본 뉴스",
       "category": "스포츠",
-      "views": 27274,
-      "rank": 1,
-      "channel": "초구딱"
-    },
-    {
-      "title": "308억 구자욱 떠난 자리, '계약금 3000만 원' 9라운더가 채울까… KS 타율 5할 박승규의 2027년",
-      "url": "",
-      "source": "스포츠 많이 본 뉴스",
-      "category": "스포츠",
-      "views": 6950,
-      "rank": 7,
-      "channel": "초구딱"
-    },
-    {
-      "title": "LG 운명의 장난 이제 끝인가…가장 친한데 가장 가까운 경쟁자, 동반 출전 늘어날까",
-      "url": "",
-      "source": "스포츠 많이 본 뉴스",
-      "category": "스포츠",
-      "views": 6609,
-      "rank": 8,
-      "channel": "초구딱"
-    },
-    {
-      "title": "韓 축구 대충격! '국가대표' 황희찬 2경기 연속골에 PL 복귀 멀어진다...\"샬케 43억 완전 영입 옵션 보유→좋은 선수 저렴하게 영입할 수 있어\"",
-      "url": "",
-      "source": "스포츠 많이 본 뉴스",
-      "category": "스포츠",
-      "views": 5796,
-      "rank": 10,
-      "channel": "초구딱"
-    },
-    {
-      "title": "ML 최초 한국인 타격왕은 정녕 꿈이었나…이정후 0.453→0.224 추락, 지금봐도 믿기 어렵다",
-      "url": "",
-      "source": "스포츠 많이 본 뉴스",
-      "category": "스포츠",
-      "views": 5748,
-      "rank": 12,
-      "channel": "초구딱"
-    },
-    {
-      "title": "그야말로 깜짝 발언! \"한국인이 되고 싶다는 말씀을 드린다\"...삼성 외인 '거포' 디아즈, 韓 사랑 정말 진심이구나",
-      "url": "",
-      "source": "스포츠 많이 본 뉴스",
-      "category": "스포츠",
-      "views": 4716,
-      "rank": 16,
-      "channel": "초구딱"
-    },
-    {
-      "title": "'11억 질렀다' 대만 국가대표는 어떻게 한화에 오게 되었나…홈런이 류지현 마음잡았나 \"한국전 호쾌한 홈런 강한 인상 남겼다\"",
-      "url": "",
-      "source": "스포츠 많이 본 뉴스",
-      "category": "스포츠",
-      "views": 4411,
-      "rank": 17,
+      "views": 266877,
+      "rank": 2,
       "channel": "초구딱"
     },
     {
@@ -80,31 +26,430 @@
       "url": "",
       "source": "스포츠 많이 본 뉴스",
       "category": "스포츠",
-      "views": 4376,
+      "views": 249892,
+      "rank": 4,
+      "channel": "초구딱"
+    },
+    {
+      "title": "26살에 전격 은퇴 '공식발표'…자이언츠 방출 외야수, 트라이아웃까지 나섰지만 끝내 떠난다→\"내가 상상한 야구 선수의 모습은 아니었다\"",
+      "url": "",
+      "source": "스포츠 많이 본 뉴스",
+      "category": "스포츠",
+      "views": 211036,
+      "rank": 6,
+      "channel": "초구딱"
+    },
+    {
+      "title": "메리크리스마스! 롯데 유강남·한현희·노진혁, 연봉 협상 끝→ 옵션 포함 동기부여. 사실상 백지위임",
+      "url": "",
+      "source": "스포츠 많이 본 뉴스",
+      "category": "스포츠",
+      "views": 111872,
+      "rank": 9,
+      "channel": "초구딱"
+    },
+    {
+      "title": "트레이드는 없다…LG 안방 대격변, 23세 군필 포수 어깨가 무겁다, 두산으로 떠난 50억 FA 공백을 어느 정도 메울까",
+      "url": "",
+      "source": "스포츠 많이 본 뉴스",
+      "category": "스포츠",
+      "views": 104609,
+      "rank": 11,
+      "channel": "초구딱"
+    },
+    {
+      "title": "두산 또 초대박 계약 소식 전했다! '韓 최고 에이스' 곽빈과 연봉 10억원에 도장 쾅! \"구단 역사상 비FA 선수 최고 연봉\"",
+      "url": "",
+      "source": "스포츠 많이 본 뉴스",
+      "category": "스포츠",
+      "views": 90881,
+      "rank": 13,
+      "channel": "초구딱"
+    },
+    {
+      "title": "'차명석 기다려라'…재계약한 우승 단장 이종열, 삼성 '장기 집권 체제' 본격 돌입",
+      "url": "",
+      "source": "스포츠 많이 본 뉴스",
+      "category": "스포츠",
+      "views": 76136,
+      "rank": 16,
+      "channel": "초구딱"
+    },
+    {
+      "title": "ML 최초 한국인 타격왕은 정녕 꿈이었나…이정후 0.453→0.224 추락, 지금봐도 믿기 어렵다",
+      "url": "",
+      "source": "스포츠 많이 본 뉴스",
+      "category": "스포츠",
+      "views": 76108,
+      "rank": 17,
+      "channel": "초구딱"
+    },
+    {
+      "title": "삼성 신인 심상치 않다, 별명이 '국밥 투수'라니…후라도 선배님 보고 싶다는 '훈라도'",
+      "url": "",
+      "source": "스포츠 많이 본 뉴스",
+      "category": "스포츠",
+      "views": 76048,
       "rank": 18,
       "channel": "초구딱"
     },
     {
-      "title": "310억 포기하고 미국 가려면 '4년 최소 2300만 달러'…김주원 앞에 놓인 4대 핵심 과제",
+      "title": "홍창기 데려간 KIA는 A+, 떠나보낸 LG는 C…10구단 겨울 중간 성적표",
       "url": "",
       "source": "스포츠 많이 본 뉴스",
       "category": "스포츠",
-      "views": 4329,
+      "views": 74171,
+      "rank": 20,
+      "channel": "초구딱"
+    },
+    {
+      "title": "정치 말머리 위반 처리 및 향후 진행 예정 사항 (23.06.19 시행)",
+      "url": "https://mlbpark.donga.com/mp/b.php?p=1&b=notice&id=202306190000001281",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 0,
+      "rank": 1,
+      "channel": "초구딱"
+    },
+    {
+      "title": "[필독] 뉴스저작물 인용 관련 유의사항 및 가이드 안내",
+      "url": "https://mlbpark.donga.com/mp/b.php?p=1&b=notice&id=202508070000001926",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 0,
+      "rank": 2,
+      "channel": "초구딱"
+    },
+    {
+      "title": "🛠️[업데이트] 해외 접속 장애 조치 관련 안내_260814🛠️",
+      "url": "https://mlbpark.donga.com/mp/b.php?b=notice&id=202608130000002151",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 0,
+      "rank": 3,
+      "channel": "초구딱"
+    },
+    {
+      "title": "[공지] 이미지 업로드 시 불법촬영물등 비교·식별 조치 적용 안내",
+      "url": "https://mlbpark.donga.com/mp/b.php?b=notice&id=202609040000002163",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 0,
+      "rank": 4,
+      "channel": "초구딱"
+    },
+    {
+      "title": "⚾2027 KBO FA 선수명단 확인 바로가기 (박동원, 배정대 두산행)⚾",
+      "url": "https://mlbpark.donga.com/mp/b.php?p=1&b=notice&id=202611260000002205",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 0,
+      "rank": 5,
+      "channel": "초구딱"
+    },
+    {
+      "title": "만약 불페너가 이런 붕어빵을 판다면 어떤 반응이 나올까요?.jpg",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202612260120807957&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 0,
+      "rank": 6,
+      "channel": "초구딱"
+    },
+    {
+      "title": "요새 자주 먹는 존맛 과자",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202612260120807954&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=naver.com",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 0,
+      "rank": 7,
+      "channel": "초구딱"
+    },
+    {
+      "title": "산타 서현숙",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202612260120807951&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 54,
+      "rank": 8,
+      "channel": "초구딱"
+    },
+    {
+      "title": "펨코 주축이 30대로 알고 있는데",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202612260120807948&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=kakao.com",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 42,
+      "rank": 9,
+      "channel": "초구딱"
+    },
+    {
+      "title": "쿨의 숨겨진 명곡.swf",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202612260120807945&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 42,
+      "rank": 10,
+      "channel": "초구딱"
+    },
+    {
+      "title": "피곤하면 성욕이랑 강직도가 업되고",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202612260120807939&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 121,
+      "rank": 11,
+      "channel": "초구딱"
+    },
+    {
+      "title": "나혼산))황가오리회ㄷㄷ",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202612260120807936&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 110,
+      "rank": 12,
+      "channel": "초구딱"
+    },
+    {
+      "title": "[리센느] '단체, 메이, 제나' 인스타",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202612260120807933&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 55,
+      "rank": 13,
+      "channel": "초구딱"
+    },
+    {
+      "title": "[키스오브라이프] '나띠' 인스타",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202612260120807924&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 60,
+      "rank": 14,
+      "channel": "초구딱"
+    },
+    {
+      "title": "서울 지금 조금만 걷다 오려고 하는데요",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202612260120807921&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 221,
+      "rank": 15,
+      "channel": "초구딱"
+    },
+    {
+      "title": "트리플에스) 실시간 ㅈㄴ 예쁜 지서연",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202612260120807918&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 136,
+      "rank": 16,
+      "channel": "초구딱"
+    },
+    {
+      "title": "신한농구 걱정되네요",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202612260120807915&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 89,
+      "rank": 17,
+      "channel": "초구딱"
+    },
+    {
+      "title": "물가 반영 서민 체감 PGDI 사회현상과 사람들 심리",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202612260120807912&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 53,
+      "rank": 18,
+      "channel": "초구딱"
+    },
+    {
+      "title": "올해 주식 결산",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202612260120807906&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 181,
       "rank": 19,
+      "channel": "초구딱"
+    },
+    {
+      "title": "[리센느] '단체, 원이, 리브, 미나미' 인스타",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202612260120807903&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 83,
+      "rank": 20,
+      "channel": "초구딱"
+    },
+    {
+      "title": "천천히 강렬하게 현영 역할 가수",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202612260120807897&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 224,
+      "rank": 21,
+      "channel": "초구딱"
+    },
+    {
+      "title": "일본의 가슴 성형수술..",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202612260120807894&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 516,
+      "rank": 22,
+      "channel": "초구딱"
+    },
+    {
+      "title": "굿파트너 오늘 1-2 통틀어 최악이네요",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202612260120807888&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 217,
+      "rank": 23,
+      "channel": "초구딱"
+    },
+    {
+      "title": "천강 송혜교 공유 진짜 20대로 끝나나요?",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202612260120807885&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 155,
+      "rank": 24,
+      "channel": "초구딱"
+    },
+    {
+      "title": "존잘남이 붕어빵 팔면 여자들이 얼굴만봐도 웃네요",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202612260120807882&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 90,
+      "rank": 25,
+      "channel": "초구딱"
+    },
+    {
+      "title": "외국에 오래산 사람도 한식을 먹나요?",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202612260120807879&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 67,
+      "rank": 26,
+      "channel": "초구딱"
+    },
+    {
+      "title": "스네이프 재능에 대한 설정보면 진짜 미친 수준이긴 한게",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202612260120807876&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 112,
+      "rank": 27,
+      "channel": "초구딱"
+    },
+    {
+      "title": "천천히 강렬하게 다 봤읍니다.",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202612260120807873&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 327,
+      "rank": 28,
+      "channel": "초구딱"
+    },
+    {
+      "title": "김선우 평생 술안주",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202612260120807867&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 485,
+      "rank": 29,
+      "channel": "초구딱"
+    },
+    {
+      "title": "41살 도태남의 애잔한 일상",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202612260120807864&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source": "MLB파크 불펜",
+      "category": "야구",
+      "views": 552,
+      "rank": 30,
       "channel": "초구딱"
     }
   ],
   "channels": {
     "정보주는하마": {
-      "article_count": 41,
+      "article_count": 40,
       "topics": [
+        {
+          "title": "\"경기, 역대급 기록?\" 스포츠 레전드 기록 TOP10",
+          "angle_type": "스포츠",
+          "article_count": 5,
+          "source_article": "\"나 좀 데리러 와, 똥이 다리 타고 흘러내려\" 20세 美 여성 육상선수의 충격 고백…변실금에도 매주 88.5km 달린다",
+          "source_url": "",
+          "source_name": "스포츠 많이 본 뉴스",
+          "related_names": [
+            "경기",
+            "데리러",
+            "똥이",
+            "다리",
+            "타고"
+          ],
+          "template": "스포츠 기록",
+          "score": 7.3,
+          "dup_check": {
+            "is_duplicate": false,
+            "status": "통과",
+            "matched_title": "",
+            "matched_views": 0,
+            "reason": ""
+          },
+          "table": {
+            "headers": [
+              "선수",
+              "소속팀",
+              "기록 내용",
+              "기록 가치"
+            ]
+          },
+          "channel": "정보주는하마"
+        },
+        {
+          "title": "\"가족사이랑 형제였다고?\" 놀라운 연예계 가족 TOP10",
+          "angle_type": "가족·혈연",
+          "article_count": 7,
+          "source_article": "전혜진♥이천희, 결혼 15주년 가족사진..훌쩍 큰 중3 딸 공개 '남다른 기럭지'",
+          "source_url": "https://m.entertain.naver.com/article/076/0004478078",
+          "source_name": "엔터 많이 본 뉴스",
+          "related_names": [
+            "가족사",
+            "임신",
+            "전혜진",
+            "이천희",
+            "결혼"
+          ],
+          "template": "동갑내기",
+          "score": 7.1,
+          "dup_check": {
+            "is_duplicate": false,
+            "status": "통과",
+            "matched_title": "",
+            "matched_views": 0,
+            "reason": ""
+          },
+          "table": {
+            "headers": [
+              "이름",
+              "나이",
+              "대표작",
+              "현재 활동"
+            ]
+          },
+          "channel": "정보주는하마"
+        },
         {
           "title": "\"숨은 부자였다고?\" 연예인 자산 서열 TOP10",
           "angle_type": "자산·몸값",
           "article_count": 5,
-          "source_article": "박나래와 비교되네…55억 저택에 야외 욕조 설치했는데, 던은 중고거래로 구매 ('나혼산')",
-          "source_url": "https://m.entertain.naver.com/article/312/0000790445",
-          "source_name": "엔터 많이 본 뉴스",
+          "source_article": "KIA 돈 쓰게 하자! 친구는 310억, 후배는 500억?…'日 유학' 좌완도 충분히 가능한데→2027년 진짜 알 깰까",
+          "source_url": "",
+          "source_name": "스포츠 많이 본 뉴스",
           "related_names": [
             "박나래",
             "비교되",
@@ -113,7 +458,7 @@
             "욕조"
           ],
           "template": "자산 서열",
-          "score": 7.4,
+          "score": 7.0,
           "dup_check": {
             "is_duplicate": false,
             "status": "통과",
@@ -132,18 +477,51 @@
           "channel": "정보주는하마"
         },
         {
+          "title": "\"성형까지 이럴 줄은...\" 올해 팬들 분노 터진 스타 TOP10",
+          "angle_type": "논란·사건",
+          "article_count": 4,
+          "source_article": "\"역사에 남을 오점, 최악의 촌극\" 일본, 韓 2002 월드컵 '4강 신화' 까내리나! 24년 전 '안정환 골든골' 이탈리아 경기 두고 또 판정 논란",
+          "source_url": "",
+          "source_name": "스포츠 많이 본 뉴스",
+          "related_names": [
+            "성형",
+            "고쳤나",
+            "쌍꺼풀",
+            "고백",
+            "불거진"
+          ],
+          "template": "논란 집합",
+          "score": 7.0,
+          "dup_check": {
+            "is_duplicate": false,
+            "status": "통과",
+            "matched_title": "",
+            "matched_views": 0,
+            "reason": ""
+          },
+          "table": {
+            "headers": [
+              "이름",
+              "소속·직업",
+              "논란 내용",
+              "현재 상황"
+            ]
+          },
+          "channel": "정보주는하마"
+        },
+        {
           "title": "\"결혼 결혼 상대가 누구?\" 화제의 결혼 발표 스타 TOP10",
           "angle_type": "결혼·이혼",
-          "article_count": 11,
+          "article_count": 12,
           "source_article": "드디어 ♥예비 신부 정체 밝혔다…허경환, '혼전임신' 발표 후 러브스토리 공개 ('미우새')",
           "source_url": "https://m.entertain.naver.com/article/312/0000790412",
           "source_name": "엔터 많이 본 뉴스",
           "related_names": [
             "결혼",
-            "결혼식",
-            "예비",
             "허경환",
-            "전혜진"
+            "전혜진",
+            "이천희",
+            "임신"
           ],
           "template": "결혼 화제",
           "score": 6.8,
@@ -165,109 +543,14 @@
           "channel": "정보주는하마"
         },
         {
-          "title": "\"연패, 역대급 기록?\" 스포츠 레전드 기록 TOP10",
-          "angle_type": "스포츠",
-          "article_count": 5,
-          "source_article": "프로 선수 맞아? 황당 플레이에 김세진도 한숨 “리시브가 안 된다…훈련해야”",
-          "source_url": "",
-          "source_name": "스포츠 많이 본 뉴스",
-          "related_names": [
-            "연패",
-            "선수",
-            "맞아",
-            "황당",
-            "플레이"
-          ],
-          "template": "스포츠 기록",
-          "score": 6.8,
-          "dup_check": {
-            "is_duplicate": false,
-            "status": "통과",
-            "matched_title": "",
-            "matched_views": 0,
-            "reason": ""
-          },
-          "table": {
-            "headers": [
-              "선수",
-              "소속팀",
-              "기록 내용",
-              "기록 가치"
-            ]
-          },
-          "channel": "정보주는하마"
-        },
-        {
-          "title": "\"전혜진이랑 형제였다고?\" 놀라운 연예계 가족 TOP10",
-          "angle_type": "가족·혈연",
+          "title": "\"마스 결혼설?\" 마스 연애사 총정리",
+          "angle_type": "👤 마스",
           "article_count": 4,
-          "source_article": "전혜진♥이천희, 결혼 15주년 가족사진..훌쩍 큰 중3 딸 공개 '남다른 기럭지'",
-          "source_url": "https://m.entertain.naver.com/article/076/0004478078",
+          "source_article": "'45세' 모델 김자연, '70세' ♥삼성전자 고문과 결혼 후 첫 크리스마스 \"감사해\"",
+          "source_url": "https://m.entertain.naver.com/article/076/0004478178",
           "source_name": "엔터 많이 본 뉴스",
           "related_names": [
-            "전혜진",
-            "이천희",
-            "결혼",
-            "주년",
-            "가족사"
-          ],
-          "template": "동갑내기",
-          "score": 6.6,
-          "dup_check": {
-            "is_duplicate": false,
-            "status": "통과",
-            "matched_title": "",
-            "matched_views": 0,
-            "reason": ""
-          },
-          "table": {
-            "headers": [
-              "이름",
-              "나이",
-              "대표작",
-              "현재 활동"
-            ]
-          },
-          "channel": "정보주는하마"
-        },
-        {
-          "title": "\"허경환 자산이 얼마?\" 허경환급 자산가 스타 TOP10",
-          "angle_type": "👤 허경환",
-          "article_count": 3,
-          "source_article": "드디어 ♥예비 신부 정체 밝혔다…허경환, '혼전임신' 발표 후 러브스토리 공개 ('미우새')",
-          "source_url": "https://m.entertain.naver.com/article/312/0000790412",
-          "source_name": "엔터 많이 본 뉴스",
-          "related_names": [
-            "허경환"
-          ],
-          "template": "자산 서열",
-          "score": 6.5,
-          "dup_check": {
-            "is_duplicate": false,
-            "status": "통과",
-            "matched_title": "",
-            "matched_views": 0,
-            "reason": ""
-          },
-          "table": {
-            "headers": [
-              "이름",
-              "주요 수입원",
-              "추정 자산",
-              "자산 특이점"
-            ]
-          },
-          "channel": "정보주는하마"
-        },
-        {
-          "title": "\"결혼식 결혼설?\" 결혼식 연애사 총정리",
-          "angle_type": "👤 결혼식",
-          "article_count": 3,
-          "source_article": "KCM♥방예원, 15년만에 넷째 아이 가졌다..\"알고보니 결혼식 때 임신중\"",
-          "source_url": "https://m.entertain.naver.com/article/109/0005657533",
-          "source_name": "엔터 많이 본 뉴스",
-          "related_names": [
-            "결혼식"
+            "마스"
           ],
           "template": "결혼 화제",
           "score": 6.3,
@@ -289,21 +572,17 @@
           "channel": "정보주는하마"
         },
         {
-          "title": "\"성형까지 이럴 줄은...\" 올해 팬들 분노 터진 스타 TOP10",
-          "angle_type": "논란·사건",
-          "article_count": 2,
-          "source_article": "“또 고쳤나?” 쌍꺼풀·코 성형 고백…다시 불거진 ‘박민영’ 성형 논란",
-          "source_url": "https://m.entertain.naver.com/article/112/0003816440",
+          "title": "\"크리스 결혼설?\" 크리스 연애사 총정리",
+          "angle_type": "👤 크리스",
+          "article_count": 4,
+          "source_article": "'45세' 모델 김자연, '70세' ♥삼성전자 고문과 결혼 후 첫 크리스마스 \"감사해\"",
+          "source_url": "https://m.entertain.naver.com/article/076/0004478178",
           "source_name": "엔터 많이 본 뉴스",
           "related_names": [
-            "성형",
-            "고쳤나",
-            "쌍꺼풀",
-            "고백",
-            "불거진"
+            "크리스"
           ],
-          "template": "논란 집합",
-          "score": 6.0,
+          "template": "결혼 화제",
+          "score": 6.3,
           "dup_check": {
             "is_duplicate": false,
             "status": "통과",
@@ -314,25 +593,25 @@
           "table": {
             "headers": [
               "이름",
-              "소속·직업",
-              "논란 내용",
-              "현재 상황"
+              "배우자",
+              "결혼 시점",
+              "화제 포인트"
             ]
           },
           "channel": "정보주는하마"
         },
         {
-          "title": "\"최시원\" 관련 화제 스타 TOP10",
-          "angle_type": "👤 최시원",
+          "title": "\"달라진 결혼설?\" 달라진 연애사 총정리",
+          "angle_type": "👤 달라진",
           "article_count": 3,
-          "source_article": "최시원, AI 집회 사진 공유했다가 '민망'…결국 수정 \"실제와 구별 어려워\"",
-          "source_url": "https://m.entertain.naver.com/article/311/0002093137",
+          "source_article": "'46세' 배윤정, 안면·목 거상 후 달라진 얼굴..\"20대 같다\" 브아걸 깜짝",
+          "source_url": "https://m.entertain.naver.com/article/076/0004478347",
           "source_name": "엔터 많이 본 뉴스",
           "related_names": [
-            "최시원"
+            "달라진"
           ],
-          "template": "인맥",
-          "score": 6.0,
+          "template": "결혼 화제",
+          "score": 6.3,
           "dup_check": {
             "is_duplicate": false,
             "status": "통과",
@@ -343,9 +622,42 @@
           "table": {
             "headers": [
               "이름",
-              "분류",
-              "이슈 내용",
-              "현재 상황"
+              "배우자",
+              "결혼 시점",
+              "화제 포인트"
+            ]
+          },
+          "channel": "정보주는하마"
+        },
+        {
+          "title": "\"그때 그 사람, 지금은?\" 근황 궁금한 스타 TOP10",
+          "angle_type": "복귀·근황",
+          "article_count": 2,
+          "source_article": "하늘이 맨체스터 유나이티드 버렸다...'최하위 탈출' 적신호, 노팅엄 포레스트 핵심 부상 복귀 확정 \"경기 출전 가능\"",
+          "source_url": "",
+          "source_name": "스포츠 많이 본 뉴스",
+          "related_names": [
+            "소녀시",
+            "막내",
+            "서현",
+            "코트로",
+            "뽐낸"
+          ],
+          "template": "장기 공백 복귀",
+          "score": 6.1,
+          "dup_check": {
+            "is_duplicate": false,
+            "status": "통과",
+            "matched_title": "",
+            "matched_views": 0,
+            "reason": ""
+          },
+          "table": {
+            "headers": [
+              "이름",
+              "공백 기간",
+              "공백 사유",
+              "복귀 작품"
             ]
           },
           "channel": "정보주는하마"
@@ -353,47 +665,31 @@
       ],
       "keyword_freq": [
         [
-          "허경환",
-          3
+          "크리스마스",
+          4
         ],
         [
           "결혼",
           3
         ],
         [
-          "최시원",
+          "달라진",
           3
         ],
         [
-          "예비",
+          "경기",
+          3
+        ],
+        [
+          "허경환",
           2
         ],
         [
-          "집회",
+          "김자연",
           2
         ],
         [
-          "주년",
-          2
-        ],
-        [
-          "가족사진",
-          2
-        ],
-        [
-          "전혜진",
-          2
-        ],
-        [
-          "훌쩍",
-          2
-        ],
-        [
-          "이천희",
-          2
-        ],
-        [
-          "결혼식",
+          "삼성전자",
           2
         ],
         [
@@ -401,53 +697,73 @@
           2
         ],
         [
-          "내가",
+          "비주얼",
           2
         ],
         [
-          "남편",
+          "쌍둥이",
           2
         ],
         [
-          "인증",
+          "하루",
           2
         ],
         [
-          "가장",
+          "전혜진",
           2
         ],
         [
-          "임신한",
+          "이천희",
           2
         ],
         [
-          "한국인",
+          "가족사진",
           2
         ],
         [
-          "확정",
+          "임신",
           2
         ],
         [
-          "출전",
+          "벌써",
+          2
+        ],
+        [
+          "재혼",
+          2
+        ],
+        [
+          "동생",
+          2
+        ],
+        [
+          "맞아",
+          2
+        ],
+        [
+          "탈출",
           2
         ]
       ],
       "name_freq": [
         [
-          "허경환",
-          3
+          "마스",
+          4
+        ],
+        [
+          "크리스",
+          4
         ],
         [
           "결혼",
           3
         ],
         [
-          "결혼식",
+          "달라진",
           3
         ],
         [
-          "최시원",
+          "경기",
           3
         ],
         [
@@ -459,31 +775,15 @@
           2
         ],
         [
-          "예비",
+          "허경환",
           2
         ],
         [
-          "집회",
+          "삼성전",
           2
         ],
         [
-          "주년",
-          2
-        ],
-        [
-          "가족사",
-          2
-        ],
-        [
-          "전혜진",
-          2
-        ],
-        [
-          "훌쩍",
-          2
-        ],
-        [
-          "이천희",
+          "김자연",
           2
         ],
         [
@@ -491,7 +791,19 @@
           2
         ],
         [
-          "내가",
+          "비주얼",
+          2
+        ],
+        [
+          "하루",
+          2
+        ],
+        [
+          "쌍둥이",
+          2
+        ],
+        [
+          "가족사",
           2
         ]
       ],
@@ -502,11 +814,15 @@
         ],
         [
           "논란·사건",
-          2
+          4
         ],
         [
           "결혼·이혼",
-          11
+          12
+        ],
+        [
+          "복귀·근황",
+          2
         ],
         [
           "스포츠",
@@ -514,29 +830,62 @@
         ],
         [
           "가족·혈연",
-          4
+          7
         ]
       ]
     },
     "초구딱": {
-      "article_count": 9,
+      "article_count": 40,
       "topics": [
         {
-          "title": "\"국가대, 역대급 기록?\" 스포츠 레전드 기록 TOP10",
-          "angle_type": "스포츠",
+          "title": "\"연봉, 자산이 이 정도였다고?\" 연예인 숨은 자산 서열 TOP10",
+          "angle_type": "자산·몸값",
           "article_count": 4,
-          "source_article": "26살에 전격 은퇴 '공식발표'…자이언츠 방출 외야수, 트라이아웃까지 나섰지만 끝내 떠난다→\"내가 상상한 야구 선수의 모습은 아니었다\"",
+          "source_article": "타이거즈 깜짝 공식발표!…'5년 165억' 비FA 초대형 계약 터졌다→'일본시리즈 사상 최초 2연패' 핵심 내야수와 도장 '쾅'",
           "source_url": "",
           "source_name": "스포츠 많이 본 뉴스",
           "related_names": [
-            "국가대",
-            "살에",
-            "전격",
+            "연봉",
+            "계약",
+            "도장",
+            "타이거",
+            "깜짝"
+          ],
+          "template": "자산 서열",
+          "score": 7.5,
+          "dup_check": {
+            "is_duplicate": false,
+            "status": "통과",
+            "matched_title": "",
+            "matched_views": 0,
+            "reason": ""
+          },
+          "table": {
+            "headers": [
+              "이름",
+              "주요 수입원",
+              "추정 자산",
+              "자산 특이점"
+            ]
+          },
+          "channel": "초구딱"
+        },
+        {
+          "title": "\"공식발, 역대급 기록?\" 스포츠 레전드 기록 TOP10",
+          "angle_type": "스포츠",
+          "article_count": 7,
+          "source_article": "타이거즈 깜짝 공식발표!…'5년 165억' 비FA 초대형 계약 터졌다→'일본시리즈 사상 최초 2연패' 핵심 내야수와 도장 '쾅'",
+          "source_url": "",
+          "source_name": "스포츠 많이 본 뉴스",
+          "related_names": [
             "공식발",
-            "자이언"
+            "계약",
+            "도장",
+            "연봉",
+            "타이거"
           ],
           "template": "스포츠 기록",
-          "score": 7.1,
+          "score": 7.3,
           "dup_check": {
             "is_duplicate": false,
             "status": "통과",
@@ -588,21 +937,17 @@
           "channel": "초구딱"
         },
         {
-          "title": "\"국가대, 자산이 이 정도였다고?\" 연예인 숨은 자산 서열 TOP10",
-          "angle_type": "자산·몸값",
-          "article_count": 4,
-          "source_article": "308억 구자욱 떠난 자리, '계약금 3000만 원' 9라운더가 채울까… KS 타율 5할 박승규의 2027년",
-          "source_url": "",
-          "source_name": "스포츠 많이 본 뉴스",
+          "title": "\"안내\" 관련 화제 스타 TOP10",
+          "angle_type": "👤 안내",
+          "article_count": 3,
+          "source_article": "[필독] 뉴스저작물 인용 관련 유의사항 및 가이드 안내",
+          "source_url": "https://mlbpark.donga.com/mp/b.php?p=1&b=notice&id=202508070000001926",
+          "source_name": "MLB파크 불펜",
           "related_names": [
-            "국가대",
-            "구자욱",
-            "떠난",
-            "자리",
-            "계약금"
+            "안내"
           ],
-          "template": "자산 서열",
-          "score": 6.5,
+          "template": "인맥",
+          "score": 6.0,
           "dup_check": {
             "is_duplicate": false,
             "status": "통과",
@@ -613,9 +958,38 @@
           "table": {
             "headers": [
               "이름",
-              "주요 수입원",
-              "추정 자산",
-              "자산 특이점"
+              "분류",
+              "이슈 내용",
+              "현재 상황"
+            ]
+          },
+          "channel": "초구딱"
+        },
+        {
+          "title": "\"인스타\" 관련 화제 스타 TOP10",
+          "angle_type": "👤 인스타",
+          "article_count": 3,
+          "source_article": "[리센느] '단체, 메이, 제나' 인스타",
+          "source_url": "https://mlbpark.donga.com/mp/b.php?id=202612260120807933&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+          "source_name": "MLB파크 불펜",
+          "related_names": [
+            "인스타"
+          ],
+          "template": "인맥",
+          "score": 6.0,
+          "dup_check": {
+            "is_duplicate": false,
+            "status": "통과",
+            "matched_title": "",
+            "matched_views": 0,
+            "reason": ""
+          },
+          "table": {
+            "headers": [
+              "이름",
+              "분류",
+              "이슈 내용",
+              "현재 상황"
             ]
           },
           "channel": "초구딱"
@@ -623,93 +997,145 @@
       ],
       "keyword_freq": [
         [
-          "전격",
-          1
+          "안내",
+          3
         ],
         [
-          "살에",
-          1
+          "인스타",
+          3
         ],
         [
-          "외야수",
-          1
+          "계약",
+          2
         ],
         [
-          "자이언츠",
-          1
-        ],
-        [
-          "떠난다",
-          1
-        ],
-        [
-          "선수의",
-          1
-        ],
-        [
-          "나섰지만",
-          1
-        ],
-        [
-          "야구",
-          1
-        ],
-        [
-          "모습은",
-          1
-        ],
-        [
-          "상상한",
-          1
+          "도장",
+          2
         ],
         [
           "공식발표",
+          2
+        ],
+        [
+          "연봉",
+          2
+        ],
+        [
+          "구단",
+          2
+        ],
+        [
+          "조치",
+          2
+        ],
+        [
+          "대로",
+          2
+        ],
+        [
+          "리센느",
+          2
+        ],
+        [
+          "단체",
+          2
+        ],
+        [
+          "강렬하게",
+          2
+        ],
+        [
+          "천천히",
+          2
+        ],
+        [
+          "진짜",
+          2
+        ],
+        [
+          "깜짝",
           1
         ],
         [
-          "방출",
+          "타이거즈",
           1
         ],
         [
-          "아니었다",
+          "사상",
           1
         ],
         [
-          "트라이아웃까지",
+          "연패",
           1
         ],
         [
-          "내가",
+          "초대형",
           1
         ],
         [
-          "끝내",
-          1
-        ],
-        [
-          "구자욱",
-          1
-        ],
-        [
-          "타율",
-          1
-        ],
-        [
-          "떠난",
-          1
-        ],
-        [
-          "박승규의",
+          "핵심",
           1
         ]
       ],
       "name_freq": [
         [
-          "국가대",
+          "안내",
+          3
+        ],
+        [
+          "인스타",
+          3
+        ],
+        [
+          "계약",
           2
         ],
         [
-          "한국인",
+          "도장",
+          2
+        ],
+        [
+          "공식발",
+          2
+        ],
+        [
+          "연봉",
+          2
+        ],
+        [
+          "구단",
+          2
+        ],
+        [
+          "조치",
+          2
+        ],
+        [
+          "붕어빵",
+          2
+        ],
+        [
+          "대로",
+          2
+        ],
+        [
+          "리센느",
+          2
+        ],
+        [
+          "단체",
+          2
+        ],
+        [
+          "네요",
+          2
+        ],
+        [
+          "천천히",
+          2
+        ],
+        [
+          "강렬하",
           2
         ]
       ],
@@ -724,28 +1150,61 @@
         ],
         [
           "스포츠",
-          4
+          7
         ]
       ]
     }
   },
   "topics": [
     {
-      "title": "\"국가대, 역대급 기록?\" 스포츠 레전드 기록 TOP10",
-      "angle_type": "스포츠",
+      "title": "\"연봉, 자산이 이 정도였다고?\" 연예인 숨은 자산 서열 TOP10",
+      "angle_type": "자산·몸값",
       "article_count": 4,
-      "source_article": "26살에 전격 은퇴 '공식발표'…자이언츠 방출 외야수, 트라이아웃까지 나섰지만 끝내 떠난다→\"내가 상상한 야구 선수의 모습은 아니었다\"",
+      "source_article": "타이거즈 깜짝 공식발표!…'5년 165억' 비FA 초대형 계약 터졌다→'일본시리즈 사상 최초 2연패' 핵심 내야수와 도장 '쾅'",
       "source_url": "",
       "source_name": "스포츠 많이 본 뉴스",
       "related_names": [
-        "국가대",
-        "살에",
-        "전격",
+        "연봉",
+        "계약",
+        "도장",
+        "타이거",
+        "깜짝"
+      ],
+      "template": "자산 서열",
+      "score": 7.5,
+      "dup_check": {
+        "is_duplicate": false,
+        "status": "통과",
+        "matched_title": "",
+        "matched_views": 0,
+        "reason": ""
+      },
+      "table": {
+        "headers": [
+          "이름",
+          "주요 수입원",
+          "추정 자산",
+          "자산 특이점"
+        ]
+      },
+      "channel": "초구딱"
+    },
+    {
+      "title": "\"공식발, 역대급 기록?\" 스포츠 레전드 기록 TOP10",
+      "angle_type": "스포츠",
+      "article_count": 7,
+      "source_article": "타이거즈 깜짝 공식발표!…'5년 165억' 비FA 초대형 계약 터졌다→'일본시리즈 사상 최초 2연패' 핵심 내야수와 도장 '쾅'",
+      "source_url": "",
+      "source_name": "스포츠 많이 본 뉴스",
+      "related_names": [
         "공식발",
-        "자이언"
+        "계약",
+        "도장",
+        "연봉",
+        "타이거"
       ],
       "template": "스포츠 기록",
-      "score": 7.1,
+      "score": 7.3,
       "dup_check": {
         "is_duplicate": false,
         "status": "통과",
@@ -797,21 +1256,17 @@
       "channel": "초구딱"
     },
     {
-      "title": "\"국가대, 자산이 이 정도였다고?\" 연예인 숨은 자산 서열 TOP10",
-      "angle_type": "자산·몸값",
-      "article_count": 4,
-      "source_article": "308억 구자욱 떠난 자리, '계약금 3000만 원' 9라운더가 채울까… KS 타율 5할 박승규의 2027년",
-      "source_url": "",
-      "source_name": "스포츠 많이 본 뉴스",
+      "title": "\"안내\" 관련 화제 스타 TOP10",
+      "angle_type": "👤 안내",
+      "article_count": 3,
+      "source_article": "[필독] 뉴스저작물 인용 관련 유의사항 및 가이드 안내",
+      "source_url": "https://mlbpark.donga.com/mp/b.php?p=1&b=notice&id=202508070000001926",
+      "source_name": "MLB파크 불펜",
       "related_names": [
-        "국가대",
-        "구자욱",
-        "떠난",
-        "자리",
-        "계약금"
+        "안내"
       ],
-      "template": "자산 서열",
-      "score": 6.5,
+      "template": "인맥",
+      "score": 6.0,
       "dup_check": {
         "is_duplicate": false,
         "status": "통과",
@@ -822,9 +1277,38 @@
       "table": {
         "headers": [
           "이름",
-          "주요 수입원",
-          "추정 자산",
-          "자산 특이점"
+          "분류",
+          "이슈 내용",
+          "현재 상황"
+        ]
+      },
+      "channel": "초구딱"
+    },
+    {
+      "title": "\"인스타\" 관련 화제 스타 TOP10",
+      "angle_type": "👤 인스타",
+      "article_count": 3,
+      "source_article": "[리센느] '단체, 메이, 제나' 인스타",
+      "source_url": "https://mlbpark.donga.com/mp/b.php?id=202612260120807933&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source_name": "MLB파크 불펜",
+      "related_names": [
+        "인스타"
+      ],
+      "template": "인맥",
+      "score": 6.0,
+      "dup_check": {
+        "is_duplicate": false,
+        "status": "통과",
+        "matched_title": "",
+        "matched_views": 0,
+        "reason": ""
+      },
+      "table": {
+        "headers": [
+          "이름",
+          "분류",
+          "이슈 내용",
+          "현재 상황"
         ]
       },
       "channel": "초구딱"
@@ -832,12 +1316,78 @@
   ],
   "all_topics": [
     {
+      "title": "\"경기, 역대급 기록?\" 스포츠 레전드 기록 TOP10",
+      "angle_type": "스포츠",
+      "article_count": 5,
+      "source_article": "\"나 좀 데리러 와, 똥이 다리 타고 흘러내려\" 20세 美 여성 육상선수의 충격 고백…변실금에도 매주 88.5km 달린다",
+      "source_url": "",
+      "source_name": "스포츠 많이 본 뉴스",
+      "related_names": [
+        "경기",
+        "데리러",
+        "똥이",
+        "다리",
+        "타고"
+      ],
+      "template": "스포츠 기록",
+      "score": 7.3,
+      "dup_check": {
+        "is_duplicate": false,
+        "status": "통과",
+        "matched_title": "",
+        "matched_views": 0,
+        "reason": ""
+      },
+      "table": {
+        "headers": [
+          "선수",
+          "소속팀",
+          "기록 내용",
+          "기록 가치"
+        ]
+      },
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "\"가족사이랑 형제였다고?\" 놀라운 연예계 가족 TOP10",
+      "angle_type": "가족·혈연",
+      "article_count": 7,
+      "source_article": "전혜진♥이천희, 결혼 15주년 가족사진..훌쩍 큰 중3 딸 공개 '남다른 기럭지'",
+      "source_url": "https://m.entertain.naver.com/article/076/0004478078",
+      "source_name": "엔터 많이 본 뉴스",
+      "related_names": [
+        "가족사",
+        "임신",
+        "전혜진",
+        "이천희",
+        "결혼"
+      ],
+      "template": "동갑내기",
+      "score": 7.1,
+      "dup_check": {
+        "is_duplicate": false,
+        "status": "통과",
+        "matched_title": "",
+        "matched_views": 0,
+        "reason": ""
+      },
+      "table": {
+        "headers": [
+          "이름",
+          "나이",
+          "대표작",
+          "현재 활동"
+        ]
+      },
+      "channel": "정보주는하마"
+    },
+    {
       "title": "\"숨은 부자였다고?\" 연예인 자산 서열 TOP10",
       "angle_type": "자산·몸값",
       "article_count": 5,
-      "source_article": "박나래와 비교되네…55억 저택에 야외 욕조 설치했는데, 던은 중고거래로 구매 ('나혼산')",
-      "source_url": "https://m.entertain.naver.com/article/312/0000790445",
-      "source_name": "엔터 많이 본 뉴스",
+      "source_article": "KIA 돈 쓰게 하자! 친구는 310억, 후배는 500억?…'日 유학' 좌완도 충분히 가능한데→2027년 진짜 알 깰까",
+      "source_url": "",
+      "source_name": "스포츠 많이 본 뉴스",
       "related_names": [
         "박나래",
         "비교되",
@@ -846,7 +1396,7 @@
         "욕조"
       ],
       "template": "자산 서열",
-      "score": 7.4,
+      "score": 7.0,
       "dup_check": {
         "is_duplicate": false,
         "status": "통과",
@@ -865,18 +1415,51 @@
       "channel": "정보주는하마"
     },
     {
+      "title": "\"성형까지 이럴 줄은...\" 올해 팬들 분노 터진 스타 TOP10",
+      "angle_type": "논란·사건",
+      "article_count": 4,
+      "source_article": "\"역사에 남을 오점, 최악의 촌극\" 일본, 韓 2002 월드컵 '4강 신화' 까내리나! 24년 전 '안정환 골든골' 이탈리아 경기 두고 또 판정 논란",
+      "source_url": "",
+      "source_name": "스포츠 많이 본 뉴스",
+      "related_names": [
+        "성형",
+        "고쳤나",
+        "쌍꺼풀",
+        "고백",
+        "불거진"
+      ],
+      "template": "논란 집합",
+      "score": 7.0,
+      "dup_check": {
+        "is_duplicate": false,
+        "status": "통과",
+        "matched_title": "",
+        "matched_views": 0,
+        "reason": ""
+      },
+      "table": {
+        "headers": [
+          "이름",
+          "소속·직업",
+          "논란 내용",
+          "현재 상황"
+        ]
+      },
+      "channel": "정보주는하마"
+    },
+    {
       "title": "\"결혼 결혼 상대가 누구?\" 화제의 결혼 발표 스타 TOP10",
       "angle_type": "결혼·이혼",
-      "article_count": 11,
+      "article_count": 12,
       "source_article": "드디어 ♥예비 신부 정체 밝혔다…허경환, '혼전임신' 발표 후 러브스토리 공개 ('미우새')",
       "source_url": "https://m.entertain.naver.com/article/312/0000790412",
       "source_name": "엔터 많이 본 뉴스",
       "related_names": [
         "결혼",
-        "결혼식",
-        "예비",
         "허경환",
-        "전혜진"
+        "전혜진",
+        "이천희",
+        "임신"
       ],
       "template": "결혼 화제",
       "score": 6.8,
@@ -898,109 +1481,14 @@
       "channel": "정보주는하마"
     },
     {
-      "title": "\"연패, 역대급 기록?\" 스포츠 레전드 기록 TOP10",
-      "angle_type": "스포츠",
-      "article_count": 5,
-      "source_article": "프로 선수 맞아? 황당 플레이에 김세진도 한숨 “리시브가 안 된다…훈련해야”",
-      "source_url": "",
-      "source_name": "스포츠 많이 본 뉴스",
-      "related_names": [
-        "연패",
-        "선수",
-        "맞아",
-        "황당",
-        "플레이"
-      ],
-      "template": "스포츠 기록",
-      "score": 6.8,
-      "dup_check": {
-        "is_duplicate": false,
-        "status": "통과",
-        "matched_title": "",
-        "matched_views": 0,
-        "reason": ""
-      },
-      "table": {
-        "headers": [
-          "선수",
-          "소속팀",
-          "기록 내용",
-          "기록 가치"
-        ]
-      },
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "\"전혜진이랑 형제였다고?\" 놀라운 연예계 가족 TOP10",
-      "angle_type": "가족·혈연",
+      "title": "\"마스 결혼설?\" 마스 연애사 총정리",
+      "angle_type": "👤 마스",
       "article_count": 4,
-      "source_article": "전혜진♥이천희, 결혼 15주년 가족사진..훌쩍 큰 중3 딸 공개 '남다른 기럭지'",
-      "source_url": "https://m.entertain.naver.com/article/076/0004478078",
+      "source_article": "'45세' 모델 김자연, '70세' ♥삼성전자 고문과 결혼 후 첫 크리스마스 \"감사해\"",
+      "source_url": "https://m.entertain.naver.com/article/076/0004478178",
       "source_name": "엔터 많이 본 뉴스",
       "related_names": [
-        "전혜진",
-        "이천희",
-        "결혼",
-        "주년",
-        "가족사"
-      ],
-      "template": "동갑내기",
-      "score": 6.6,
-      "dup_check": {
-        "is_duplicate": false,
-        "status": "통과",
-        "matched_title": "",
-        "matched_views": 0,
-        "reason": ""
-      },
-      "table": {
-        "headers": [
-          "이름",
-          "나이",
-          "대표작",
-          "현재 활동"
-        ]
-      },
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "\"허경환 자산이 얼마?\" 허경환급 자산가 스타 TOP10",
-      "angle_type": "👤 허경환",
-      "article_count": 3,
-      "source_article": "드디어 ♥예비 신부 정체 밝혔다…허경환, '혼전임신' 발표 후 러브스토리 공개 ('미우새')",
-      "source_url": "https://m.entertain.naver.com/article/312/0000790412",
-      "source_name": "엔터 많이 본 뉴스",
-      "related_names": [
-        "허경환"
-      ],
-      "template": "자산 서열",
-      "score": 6.5,
-      "dup_check": {
-        "is_duplicate": false,
-        "status": "통과",
-        "matched_title": "",
-        "matched_views": 0,
-        "reason": ""
-      },
-      "table": {
-        "headers": [
-          "이름",
-          "주요 수입원",
-          "추정 자산",
-          "자산 특이점"
-        ]
-      },
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "\"결혼식 결혼설?\" 결혼식 연애사 총정리",
-      "angle_type": "👤 결혼식",
-      "article_count": 3,
-      "source_article": "KCM♥방예원, 15년만에 넷째 아이 가졌다..\"알고보니 결혼식 때 임신중\"",
-      "source_url": "https://m.entertain.naver.com/article/109/0005657533",
-      "source_name": "엔터 많이 본 뉴스",
-      "related_names": [
-        "결혼식"
+        "마스"
       ],
       "template": "결혼 화제",
       "score": 6.3,
@@ -1022,83 +1510,145 @@
       "channel": "정보주는하마"
     },
     {
-      "title": "\"성형까지 이럴 줄은...\" 올해 팬들 분노 터진 스타 TOP10",
-      "angle_type": "논란·사건",
-      "article_count": 2,
-      "source_article": "“또 고쳤나?” 쌍꺼풀·코 성형 고백…다시 불거진 ‘박민영’ 성형 논란",
-      "source_url": "https://m.entertain.naver.com/article/112/0003816440",
-      "source_name": "엔터 많이 본 뉴스",
-      "related_names": [
-        "성형",
-        "고쳤나",
-        "쌍꺼풀",
-        "고백",
-        "불거진"
-      ],
-      "template": "논란 집합",
-      "score": 6.0,
-      "dup_check": {
-        "is_duplicate": false,
-        "status": "통과",
-        "matched_title": "",
-        "matched_views": 0,
-        "reason": ""
-      },
-      "table": {
-        "headers": [
-          "이름",
-          "소속·직업",
-          "논란 내용",
-          "현재 상황"
-        ]
-      },
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "\"최시원\" 관련 화제 스타 TOP10",
-      "angle_type": "👤 최시원",
-      "article_count": 3,
-      "source_article": "최시원, AI 집회 사진 공유했다가 '민망'…결국 수정 \"실제와 구별 어려워\"",
-      "source_url": "https://m.entertain.naver.com/article/311/0002093137",
-      "source_name": "엔터 많이 본 뉴스",
-      "related_names": [
-        "최시원"
-      ],
-      "template": "인맥",
-      "score": 6.0,
-      "dup_check": {
-        "is_duplicate": false,
-        "status": "통과",
-        "matched_title": "",
-        "matched_views": 0,
-        "reason": ""
-      },
-      "table": {
-        "headers": [
-          "이름",
-          "분류",
-          "이슈 내용",
-          "현재 상황"
-        ]
-      },
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "\"국가대, 역대급 기록?\" 스포츠 레전드 기록 TOP10",
-      "angle_type": "스포츠",
+      "title": "\"크리스 결혼설?\" 크리스 연애사 총정리",
+      "angle_type": "👤 크리스",
       "article_count": 4,
-      "source_article": "26살에 전격 은퇴 '공식발표'…자이언츠 방출 외야수, 트라이아웃까지 나섰지만 끝내 떠난다→\"내가 상상한 야구 선수의 모습은 아니었다\"",
+      "source_article": "'45세' 모델 김자연, '70세' ♥삼성전자 고문과 결혼 후 첫 크리스마스 \"감사해\"",
+      "source_url": "https://m.entertain.naver.com/article/076/0004478178",
+      "source_name": "엔터 많이 본 뉴스",
+      "related_names": [
+        "크리스"
+      ],
+      "template": "결혼 화제",
+      "score": 6.3,
+      "dup_check": {
+        "is_duplicate": false,
+        "status": "통과",
+        "matched_title": "",
+        "matched_views": 0,
+        "reason": ""
+      },
+      "table": {
+        "headers": [
+          "이름",
+          "배우자",
+          "결혼 시점",
+          "화제 포인트"
+        ]
+      },
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "\"달라진 결혼설?\" 달라진 연애사 총정리",
+      "angle_type": "👤 달라진",
+      "article_count": 3,
+      "source_article": "'46세' 배윤정, 안면·목 거상 후 달라진 얼굴..\"20대 같다\" 브아걸 깜짝",
+      "source_url": "https://m.entertain.naver.com/article/076/0004478347",
+      "source_name": "엔터 많이 본 뉴스",
+      "related_names": [
+        "달라진"
+      ],
+      "template": "결혼 화제",
+      "score": 6.3,
+      "dup_check": {
+        "is_duplicate": false,
+        "status": "통과",
+        "matched_title": "",
+        "matched_views": 0,
+        "reason": ""
+      },
+      "table": {
+        "headers": [
+          "이름",
+          "배우자",
+          "결혼 시점",
+          "화제 포인트"
+        ]
+      },
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "\"그때 그 사람, 지금은?\" 근황 궁금한 스타 TOP10",
+      "angle_type": "복귀·근황",
+      "article_count": 2,
+      "source_article": "하늘이 맨체스터 유나이티드 버렸다...'최하위 탈출' 적신호, 노팅엄 포레스트 핵심 부상 복귀 확정 \"경기 출전 가능\"",
       "source_url": "",
       "source_name": "스포츠 많이 본 뉴스",
       "related_names": [
-        "국가대",
-        "살에",
-        "전격",
+        "소녀시",
+        "막내",
+        "서현",
+        "코트로",
+        "뽐낸"
+      ],
+      "template": "장기 공백 복귀",
+      "score": 6.1,
+      "dup_check": {
+        "is_duplicate": false,
+        "status": "통과",
+        "matched_title": "",
+        "matched_views": 0,
+        "reason": ""
+      },
+      "table": {
+        "headers": [
+          "이름",
+          "공백 기간",
+          "공백 사유",
+          "복귀 작품"
+        ]
+      },
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "\"연봉, 자산이 이 정도였다고?\" 연예인 숨은 자산 서열 TOP10",
+      "angle_type": "자산·몸값",
+      "article_count": 4,
+      "source_article": "타이거즈 깜짝 공식발표!…'5년 165억' 비FA 초대형 계약 터졌다→'일본시리즈 사상 최초 2연패' 핵심 내야수와 도장 '쾅'",
+      "source_url": "",
+      "source_name": "스포츠 많이 본 뉴스",
+      "related_names": [
+        "연봉",
+        "계약",
+        "도장",
+        "타이거",
+        "깜짝"
+      ],
+      "template": "자산 서열",
+      "score": 7.5,
+      "dup_check": {
+        "is_duplicate": false,
+        "status": "통과",
+        "matched_title": "",
+        "matched_views": 0,
+        "reason": ""
+      },
+      "table": {
+        "headers": [
+          "이름",
+          "주요 수입원",
+          "추정 자산",
+          "자산 특이점"
+        ]
+      },
+      "channel": "초구딱"
+    },
+    {
+      "title": "\"공식발, 역대급 기록?\" 스포츠 레전드 기록 TOP10",
+      "angle_type": "스포츠",
+      "article_count": 7,
+      "source_article": "타이거즈 깜짝 공식발표!…'5년 165억' 비FA 초대형 계약 터졌다→'일본시리즈 사상 최초 2연패' 핵심 내야수와 도장 '쾅'",
+      "source_url": "",
+      "source_name": "스포츠 많이 본 뉴스",
+      "related_names": [
         "공식발",
-        "자이언"
+        "계약",
+        "도장",
+        "연봉",
+        "타이거"
       ],
       "template": "스포츠 기록",
-      "score": 7.1,
+      "score": 7.3,
       "dup_check": {
         "is_duplicate": false,
         "status": "통과",
@@ -1150,21 +1700,17 @@
       "channel": "초구딱"
     },
     {
-      "title": "\"국가대, 자산이 이 정도였다고?\" 연예인 숨은 자산 서열 TOP10",
-      "angle_type": "자산·몸값",
-      "article_count": 4,
-      "source_article": "308억 구자욱 떠난 자리, '계약금 3000만 원' 9라운더가 채울까… KS 타율 5할 박승규의 2027년",
-      "source_url": "",
-      "source_name": "스포츠 많이 본 뉴스",
+      "title": "\"안내\" 관련 화제 스타 TOP10",
+      "angle_type": "👤 안내",
+      "article_count": 3,
+      "source_article": "[필독] 뉴스저작물 인용 관련 유의사항 및 가이드 안내",
+      "source_url": "https://mlbpark.donga.com/mp/b.php?p=1&b=notice&id=202508070000001926",
+      "source_name": "MLB파크 불펜",
       "related_names": [
-        "국가대",
-        "구자욱",
-        "떠난",
-        "자리",
-        "계약금"
+        "안내"
       ],
-      "template": "자산 서열",
-      "score": 6.5,
+      "template": "인맥",
+      "score": 6.0,
       "dup_check": {
         "is_duplicate": false,
         "status": "통과",
@@ -1175,9 +1721,38 @@
       "table": {
         "headers": [
           "이름",
-          "주요 수입원",
-          "추정 자산",
-          "자산 특이점"
+          "분류",
+          "이슈 내용",
+          "현재 상황"
+        ]
+      },
+      "channel": "초구딱"
+    },
+    {
+      "title": "\"인스타\" 관련 화제 스타 TOP10",
+      "angle_type": "👤 인스타",
+      "article_count": 3,
+      "source_article": "[리센느] '단체, 메이, 제나' 인스타",
+      "source_url": "https://mlbpark.donga.com/mp/b.php?id=202612260120807933&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "source_name": "MLB파크 불펜",
+      "related_names": [
+        "인스타"
+      ],
+      "template": "인맥",
+      "score": 6.0,
+      "dup_check": {
+        "is_duplicate": false,
+        "status": "통과",
+        "matched_title": "",
+        "matched_views": 0,
+        "reason": ""
+      },
+      "table": {
+        "headers": [
+          "이름",
+          "분류",
+          "이슈 내용",
+          "현재 상황"
         ]
       },
       "channel": "초구딱"
@@ -1185,47 +1760,31 @@
   ],
   "keyword_freq": [
     [
-      "허경환",
-      3
+      "크리스마스",
+      4
     ],
     [
       "결혼",
       3
     ],
     [
-      "최시원",
+      "달라진",
       3
     ],
     [
-      "예비",
+      "경기",
+      3
+    ],
+    [
+      "허경환",
       2
     ],
     [
-      "집회",
+      "김자연",
       2
     ],
     [
-      "주년",
-      2
-    ],
-    [
-      "가족사진",
-      2
-    ],
-    [
-      "전혜진",
-      2
-    ],
-    [
-      "훌쩍",
-      2
-    ],
-    [
-      "이천희",
-      2
-    ],
-    [
-      "결혼식",
+      "삼성전자",
       2
     ],
     [
@@ -1233,53 +1792,73 @@
       2
     ],
     [
-      "내가",
+      "비주얼",
       2
     ],
     [
-      "남편",
+      "쌍둥이",
       2
     ],
     [
-      "인증",
+      "하루",
       2
     ],
     [
-      "가장",
+      "전혜진",
       2
     ],
     [
-      "임신한",
+      "이천희",
       2
     ],
     [
-      "한국인",
+      "가족사진",
       2
     ],
     [
-      "확정",
+      "임신",
       2
     ],
     [
-      "출전",
+      "벌써",
+      2
+    ],
+    [
+      "재혼",
+      2
+    ],
+    [
+      "동생",
+      2
+    ],
+    [
+      "맞아",
+      2
+    ],
+    [
+      "탈출",
       2
     ]
   ],
   "name_freq": [
     [
-      "허경환",
-      3
+      "마스",
+      4
+    ],
+    [
+      "크리스",
+      4
     ],
     [
       "결혼",
       3
     ],
     [
-      "결혼식",
+      "달라진",
       3
     ],
     [
-      "최시원",
+      "경기",
       3
     ],
     [
@@ -1291,31 +1870,15 @@
       2
     ],
     [
-      "예비",
+      "허경환",
       2
     ],
     [
-      "집회",
+      "삼성전",
       2
     ],
     [
-      "주년",
-      2
-    ],
-    [
-      "가족사",
-      2
-    ],
-    [
-      "전혜진",
-      2
-    ],
-    [
-      "훌쩍",
-      2
-    ],
-    [
-      "이천희",
+      "김자연",
       2
     ],
     [
@@ -1323,11 +1886,23 @@
       2
     ],
     [
-      "내가",
+      "비주얼",
+      2
+    ],
+    [
+      "하루",
+      2
+    ],
+    [
+      "쌍둥이",
+      2
+    ],
+    [
+      "가족사",
       2
     ]
   ],
-  "total_topics_generated": 11,
-  "valid_topics": 11,
+  "total_topics_generated": 14,
+  "valid_topics": 14,
   "excluded_duplicates": 0
 }
