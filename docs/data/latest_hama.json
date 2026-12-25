@@ -1,5 +1,5 @@
 {
-  "scan_time": "2026-12-25 16:02:18",
+  "scan_time": "2026-12-25 19:05:57",
   "scanner_version": "v4.0",
   "source_stats": {
     "엔터 많이 본 뉴스": 30,
@@ -8,9 +8,9 @@
     "스포츠 5분 랭킹": 0,
     "DC 연예인 갤러리": 0,
     "DC 국내야구 갤러리": 0,
-    "MLB파크 불펜": 30
+    "MLB파크 불펜": 0
   },
-  "total_articles": 80,
+  "total_articles": 50,
   "articles": [
     {
       "title": "박나래와 비교되네…55억 저택에 야외 욕조 설치했는데, 던은 중고거래로 구매 ('나혼산')",
@@ -543,14 +543,14 @@
           "channel": "정보주는하마"
         },
         {
-          "title": "\"마스 결혼설?\" 마스 연애사 총정리",
-          "angle_type": "👤 마스",
+          "title": "\"크리스 결혼설?\" 크리스 연애사 총정리",
+          "angle_type": "👤 크리스",
           "article_count": 4,
           "source_article": "'45세' 모델 김자연, '70세' ♥삼성전자 고문과 결혼 후 첫 크리스마스 \"감사해\"",
           "source_url": "https://m.entertain.naver.com/article/076/0004478178",
           "source_name": "엔터 많이 본 뉴스",
           "related_names": [
-            "마스"
+            "크리스"
           ],
           "template": "결혼 화제",
           "score": 6.3,
@@ -572,14 +572,14 @@
           "channel": "정보주는하마"
         },
         {
-          "title": "\"크리스 결혼설?\" 크리스 연애사 총정리",
-          "angle_type": "👤 크리스",
+          "title": "\"마스 결혼설?\" 마스 연애사 총정리",
+          "angle_type": "👤 마스",
           "article_count": 4,
           "source_article": "'45세' 모델 김자연, '70세' ♥삼성전자 고문과 결혼 후 첫 크리스마스 \"감사해\"",
           "source_url": "https://m.entertain.naver.com/article/076/0004478178",
           "source_name": "엔터 많이 본 뉴스",
           "related_names": [
-            "크리스"
+            "마스"
           ],
           "template": "결혼 화제",
           "score": 6.3,
@@ -709,7 +709,7 @@
           2
         ],
         [
-          "전혜진",
+          "가족사진",
           2
         ],
         [
@@ -717,7 +717,7 @@
           2
         ],
         [
-          "가족사진",
+          "전혜진",
           2
         ],
         [
@@ -729,29 +729,29 @@
           2
         ],
         [
-          "재혼",
-          2
-        ],
-        [
           "동생",
           2
         ],
         [
-          "맞아",
+          "재혼",
           2
         ],
         [
           "탈출",
           2
+        ],
+        [
+          "맞아",
+          2
         ]
       ],
       "name_freq": [
         [
-          "마스",
+          "크리스",
           4
         ],
         [
-          "크리스",
+          "마스",
           4
         ],
         [
@@ -767,11 +767,11 @@
           3
         ],
         [
-          "중고거",
+          "는데",
           2
         ],
         [
-          "는데",
+          "중고거",
           2
         ],
         [
@@ -779,11 +779,11 @@
           2
         ],
         [
-          "삼성전",
+          "김자연",
           2
         ],
         [
-          "김자연",
+          "삼성전",
           2
         ],
         [
@@ -795,15 +795,15 @@
           2
         ],
         [
-          "하루",
-          2
-        ],
-        [
           "쌍둥이",
           2
         ],
         [
-          "가족사",
+          "하루",
+          2
+        ],
+        [
+          "전혜진",
           2
         ]
       ],
@@ -835,7 +835,7 @@
       ]
     },
     "초구딱": {
-      "article_count": 40,
+      "article_count": 10,
       "topics": [
         {
           "title": "\"연봉, 자산이 이 정도였다고?\" 연예인 숨은 자산 서열 TOP10",
@@ -873,7 +873,7 @@
         {
           "title": "\"공식발, 역대급 기록?\" 스포츠 레전드 기록 TOP10",
           "angle_type": "스포츠",
-          "article_count": 7,
+          "article_count": 6,
           "source_article": "타이거즈 깜짝 공식발표!…'5년 165억' 비FA 초대형 계약 터졌다→'일본시리즈 사상 최초 2연패' 핵심 내야수와 도장 '쾅'",
           "source_url": "",
           "source_name": "스포츠 많이 본 뉴스",
@@ -935,77 +935,11 @@
             ]
           },
           "channel": "초구딱"
-        },
-        {
-          "title": "\"안내\" 관련 화제 스타 TOP10",
-          "angle_type": "👤 안내",
-          "article_count": 3,
-          "source_article": "[필독] 뉴스저작물 인용 관련 유의사항 및 가이드 안내",
-          "source_url": "https://mlbpark.donga.com/mp/b.php?p=1&b=notice&id=202508070000001926",
-          "source_name": "MLB파크 불펜",
-          "related_names": [
-            "안내"
-          ],
-          "template": "인맥",
-          "score": 6.0,
-          "dup_check": {
-            "is_duplicate": false,
-            "status": "통과",
-            "matched_title": "",
-            "matched_views": 0,
-            "reason": ""
-          },
-          "table": {
-            "headers": [
-              "이름",
-              "분류",
-              "이슈 내용",
-              "현재 상황"
-            ]
-          },
-          "channel": "초구딱"
-        },
-        {
-          "title": "\"인스타\" 관련 화제 스타 TOP10",
-          "angle_type": "👤 인스타",
-          "article_count": 3,
-          "source_article": "[리센느] '단체, 메이, 제나' 인스타",
-          "source_url": "https://mlbpark.donga.com/mp/b.php?id=202612260120807933&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
-          "source_name": "MLB파크 불펜",
-          "related_names": [
-            "인스타"
-          ],
-          "template": "인맥",
-          "score": 6.0,
-          "dup_check": {
-            "is_duplicate": false,
-            "status": "통과",
-            "matched_title": "",
-            "matched_views": 0,
-            "reason": ""
-          },
-          "table": {
-            "headers": [
-              "이름",
-              "분류",
-              "이슈 내용",
-              "현재 상황"
-            ]
-          },
-          "channel": "초구딱"
         }
       ],
       "keyword_freq": [
         [
-          "안내",
-          3
-        ],
-        [
-          "인스타",
-          3
-        ],
-        [
-          "계약",
+          "공식발표",
           2
         ],
         [
@@ -1013,7 +947,7 @@
           2
         ],
         [
-          "공식발표",
+          "계약",
           2
         ],
         [
@@ -1025,47 +959,19 @@
           2
         ],
         [
-          "조치",
-          2
-        ],
-        [
-          "대로",
-          2
-        ],
-        [
-          "리센느",
-          2
-        ],
-        [
-          "단체",
-          2
-        ],
-        [
-          "강렬하게",
-          2
-        ],
-        [
-          "천천히",
-          2
-        ],
-        [
-          "진짜",
-          2
-        ],
-        [
-          "깜짝",
-          1
-        ],
-        [
-          "타이거즈",
-          1
-        ],
-        [
-          "사상",
-          1
-        ],
-        [
           "연패",
+          1
+        ],
+        [
+          "내야수와",
+          1
+        ],
+        [
+          "터졌다",
+          1
+        ],
+        [
+          "일본시리즈",
           1
         ],
         [
@@ -1073,23 +979,47 @@
           1
         ],
         [
+          "타이거즈",
+          1
+        ],
+        [
+          "깜짝",
+          1
+        ],
+        [
+          "사상",
+          1
+        ],
+        [
           "핵심",
+          1
+        ],
+        [
+          "외면",
+          1
+        ],
+        [
+          "수가",
+          1
+        ],
+        [
+          "찾았다",
+          1
+        ],
+        [
+          "이럴",
+          1
+        ],
+        [
+          "전원",
+          1
+        ],
+        [
+          "미지명",
           1
         ]
       ],
       "name_freq": [
-        [
-          "안내",
-          3
-        ],
-        [
-          "인스타",
-          3
-        ],
-        [
-          "계약",
-          2
-        ],
         [
           "도장",
           2
@@ -1099,43 +1029,15 @@
           2
         ],
         [
+          "계약",
+          2
+        ],
+        [
           "연봉",
           2
         ],
         [
           "구단",
-          2
-        ],
-        [
-          "조치",
-          2
-        ],
-        [
-          "붕어빵",
-          2
-        ],
-        [
-          "대로",
-          2
-        ],
-        [
-          "리센느",
-          2
-        ],
-        [
-          "단체",
-          2
-        ],
-        [
-          "네요",
-          2
-        ],
-        [
-          "천천히",
-          2
-        ],
-        [
-          "강렬하",
           2
         ]
       ],
@@ -1150,7 +1052,7 @@
         ],
         [
           "스포츠",
-          7
+          6
         ]
       ]
     }
@@ -1322,14 +1224,14 @@
       "channel": "정보주는하마"
     },
     {
-      "title": "\"마스 결혼설?\" 마스 연애사 총정리",
-      "angle_type": "👤 마스",
+      "title": "\"크리스 결혼설?\" 크리스 연애사 총정리",
+      "angle_type": "👤 크리스",
       "article_count": 4,
       "source_article": "'45세' 모델 김자연, '70세' ♥삼성전자 고문과 결혼 후 첫 크리스마스 \"감사해\"",
       "source_url": "https://m.entertain.naver.com/article/076/0004478178",
       "source_name": "엔터 많이 본 뉴스",
       "related_names": [
-        "마스"
+        "크리스"
       ],
       "template": "결혼 화제",
       "score": 6.3,
@@ -1351,14 +1253,14 @@
       "channel": "정보주는하마"
     },
     {
-      "title": "\"크리스 결혼설?\" 크리스 연애사 총정리",
-      "angle_type": "👤 크리스",
+      "title": "\"마스 결혼설?\" 마스 연애사 총정리",
+      "angle_type": "👤 마스",
       "article_count": 4,
       "source_article": "'45세' 모델 김자연, '70세' ♥삼성전자 고문과 결혼 후 첫 크리스마스 \"감사해\"",
       "source_url": "https://m.entertain.naver.com/article/076/0004478178",
       "source_name": "엔터 많이 본 뉴스",
       "related_names": [
-        "크리스"
+        "마스"
       ],
       "template": "결혼 화제",
       "score": 6.3,
@@ -1609,14 +1511,14 @@
       "channel": "정보주는하마"
     },
     {
-      "title": "\"마스 결혼설?\" 마스 연애사 총정리",
-      "angle_type": "👤 마스",
+      "title": "\"크리스 결혼설?\" 크리스 연애사 총정리",
+      "angle_type": "👤 크리스",
       "article_count": 4,
       "source_article": "'45세' 모델 김자연, '70세' ♥삼성전자 고문과 결혼 후 첫 크리스마스 \"감사해\"",
       "source_url": "https://m.entertain.naver.com/article/076/0004478178",
       "source_name": "엔터 많이 본 뉴스",
       "related_names": [
-        "마스"
+        "크리스"
       ],
       "template": "결혼 화제",
       "score": 6.3,
@@ -1638,14 +1540,14 @@
       "channel": "정보주는하마"
     },
     {
-      "title": "\"크리스 결혼설?\" 크리스 연애사 총정리",
-      "angle_type": "👤 크리스",
+      "title": "\"마스 결혼설?\" 마스 연애사 총정리",
+      "angle_type": "👤 마스",
       "article_count": 4,
       "source_article": "'45세' 모델 김자연, '70세' ♥삼성전자 고문과 결혼 후 첫 크리스마스 \"감사해\"",
       "source_url": "https://m.entertain.naver.com/article/076/0004478178",
       "source_name": "엔터 많이 본 뉴스",
       "related_names": [
-        "크리스"
+        "마스"
       ],
       "template": "결혼 화제",
       "score": 6.3,
@@ -1764,7 +1666,7 @@
     {
       "title": "\"공식발, 역대급 기록?\" 스포츠 레전드 기록 TOP10",
       "angle_type": "스포츠",
-      "article_count": 7,
+      "article_count": 6,
       "source_article": "타이거즈 깜짝 공식발표!…'5년 165억' 비FA 초대형 계약 터졌다→'일본시리즈 사상 최초 2연패' 핵심 내야수와 도장 '쾅'",
       "source_url": "",
       "source_name": "스포츠 많이 본 뉴스",
@@ -1826,64 +1728,6 @@
         ]
       },
       "channel": "초구딱"
-    },
-    {
-      "title": "\"안내\" 관련 화제 스타 TOP10",
-      "angle_type": "👤 안내",
-      "article_count": 3,
-      "source_article": "[필독] 뉴스저작물 인용 관련 유의사항 및 가이드 안내",
-      "source_url": "https://mlbpark.donga.com/mp/b.php?p=1&b=notice&id=202508070000001926",
-      "source_name": "MLB파크 불펜",
-      "related_names": [
-        "안내"
-      ],
-      "template": "인맥",
-      "score": 6.0,
-      "dup_check": {
-        "is_duplicate": false,
-        "status": "통과",
-        "matched_title": "",
-        "matched_views": 0,
-        "reason": ""
-      },
-      "table": {
-        "headers": [
-          "이름",
-          "분류",
-          "이슈 내용",
-          "현재 상황"
-        ]
-      },
-      "channel": "초구딱"
-    },
-    {
-      "title": "\"인스타\" 관련 화제 스타 TOP10",
-      "angle_type": "👤 인스타",
-      "article_count": 3,
-      "source_article": "[리센느] '단체, 메이, 제나' 인스타",
-      "source_url": "https://mlbpark.donga.com/mp/b.php?id=202612260120807933&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
-      "source_name": "MLB파크 불펜",
-      "related_names": [
-        "인스타"
-      ],
-      "template": "인맥",
-      "score": 6.0,
-      "dup_check": {
-        "is_duplicate": false,
-        "status": "통과",
-        "matched_title": "",
-        "matched_views": 0,
-        "reason": ""
-      },
-      "table": {
-        "headers": [
-          "이름",
-          "분류",
-          "이슈 내용",
-          "현재 상황"
-        ]
-      },
-      "channel": "초구딱"
     }
   ],
   "keyword_freq": [
@@ -1932,7 +1776,7 @@
       2
     ],
     [
-      "전혜진",
+      "가족사진",
       2
     ],
     [
@@ -1940,7 +1784,7 @@
       2
     ],
     [
-      "가족사진",
+      "전혜진",
       2
     ],
     [
@@ -1952,29 +1796,29 @@
       2
     ],
     [
-      "재혼",
-      2
-    ],
-    [
       "동생",
       2
     ],
     [
-      "맞아",
+      "재혼",
       2
     ],
     [
       "탈출",
       2
+    ],
+    [
+      "맞아",
+      2
     ]
   ],
   "name_freq": [
     [
-      "마스",
+      "크리스",
       4
     ],
     [
-      "크리스",
+      "마스",
       4
     ],
     [
@@ -1990,11 +1834,11 @@
       3
     ],
     [
-      "중고거",
+      "는데",
       2
     ],
     [
-      "는데",
+      "중고거",
       2
     ],
     [
@@ -2002,11 +1846,11 @@
       2
     ],
     [
-      "삼성전",
+      "김자연",
       2
     ],
     [
-      "김자연",
+      "삼성전",
       2
     ],
     [
@@ -2018,19 +1862,19 @@
       2
     ],
     [
-      "하루",
-      2
-    ],
-    [
       "쌍둥이",
       2
     ],
     [
-      "가족사",
+      "하루",
+      2
+    ],
+    [
+      "전혜진",
       2
     ]
   ],
-  "total_topics_generated": 14,
-  "valid_topics": 14,
+  "total_topics_generated": 12,
+  "valid_topics": 12,
   "excluded_duplicates": 0
 }
