@@ -1,5 +1,5 @@
 {
-  "scan_time": "2026-12-26 15:23:11",
+  "scan_time": "2026-12-26 17:52:14",
   "scanner_version": "v4.0",
   "source_stats": {
     "엔터 많이 본 뉴스": 30,
@@ -705,11 +705,11 @@
           2
         ],
         [
-          "서인영",
+          "결혼식",
           2
         ],
         [
-          "결혼식",
+          "서인영",
           2
         ],
         [
@@ -725,11 +725,11 @@
           2
         ],
         [
-          "비주얼",
+          "달라진",
           2
         ],
         [
-          "달라진",
+          "비주얼",
           2
         ],
         [
@@ -775,11 +775,11 @@
           2
         ],
         [
-          "송혜교",
+          "눈물",
           2
         ],
         [
-          "눈물",
+          "송혜교",
           2
         ],
         [
@@ -838,9 +838,38 @@
       "article_count": 36,
       "topics": [
         {
+          "title": "\"확정, 지금 어디서 뭐 하나?\" 확정 근황 총정리",
+          "angle_type": "👤 확정",
+          "article_count": 3,
+          "source_article": "'100억 빚더미' 前 키움 푸이그, 파산 위기→친정팀이 손 내밀었다!…멕시코 무대 복귀 확정 \"세 번째 동행\"",
+          "source_url": "",
+          "source_name": "스포츠 많이 본 뉴스",
+          "related_names": [
+            "확정"
+          ],
+          "template": "장기 공백 복귀",
+          "score": 7.6,
+          "dup_check": {
+            "is_duplicate": false,
+            "status": "통과",
+            "matched_title": "",
+            "matched_views": 0,
+            "reason": ""
+          },
+          "table": {
+            "headers": [
+              "이름",
+              "공백 기간",
+              "공백 사유",
+              "복귀 작품"
+            ]
+          },
+          "channel": "초구딱"
+        },
+        {
           "title": "\"숨은 부자였다고?\" 연예인 자산 서열 TOP10",
           "angle_type": "자산·몸값",
-          "article_count": 3,
+          "article_count": 2,
           "source_article": "'100억 빚더미' 前 키움 푸이그, 파산 위기→친정팀이 손 내밀었다!…멕시코 무대 복귀 확정 \"세 번째 동행\"",
           "source_url": "",
           "source_name": "스포츠 많이 본 뉴스",
@@ -852,7 +881,7 @@
             "위기"
           ],
           "template": "자산 서열",
-          "score": 7.8,
+          "score": 7.3,
           "dup_check": {
             "is_duplicate": false,
             "status": "통과",
@@ -933,30 +962,34 @@
           "channel": "초구딱"
         },
         {
-          "title": "\"연예대\" 관련 화제 스타 TOP10",
-          "angle_type": "👤 연예대",
-          "article_count": 3,
-          "source_article": "kbs연예대상 정배 누군가요?",
-          "source_url": "https://mlbpark.donga.com/mp/b.php?id=202612270120819524&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+          "title": "\"남편이 누구길래 난리?\" 화제의 결혼 스타 TOP10",
+          "angle_type": "결혼·이혼",
+          "article_count": 2,
+          "source_article": "결혼 할때 지원 받는게 당연한게 아니죠",
+          "source_url": "https://mlbpark.donga.com/mp/b.php?id=202612270120820148&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
           "source_name": "MLB파크 불펜",
           "related_names": [
-            "연예대"
+            "결혼",
+            "할때",
+            "지원",
+            "받는게",
+            "당연한"
           ],
-          "template": "인맥",
-          "score": 6.0,
+          "template": "결혼 화제",
+          "score": 5.8,
           "dup_check": {
             "is_duplicate": false,
-            "status": "통과",
-            "matched_title": "",
-            "matched_views": 0,
-            "reason": ""
+            "status": "재활용 가능",
+            "matched_title": "\"남편 누구길래 난리였나?\" 역대 걸그룹 화제의 결혼 TOP10 #연예인 #연예계소식",
+            "matched_views": 720727,
+            "reason": "검증됨 720,727회 · 259일 경과"
           },
           "table": {
             "headers": [
               "이름",
-              "분류",
-              "이슈 내용",
-              "현재 상황"
+              "배우자",
+              "결혼 시점",
+              "화제 포인트"
             ]
           },
           "channel": "초구딱"
@@ -964,19 +997,15 @@
       ],
       "keyword_freq": [
         [
+          "확정",
+          3
+        ],
+        [
           "안내",
           3
         ],
         [
-          "연예대상",
-          3
-        ],
-        [
           "프로야구",
-          2
-        ],
-        [
-          "확정",
           2
         ],
         [
@@ -996,28 +1025,8 @@
           2
         ],
         [
-          "식품",
+          "김영희",
           2
-        ],
-        [
-          "출신이야",
-          2
-        ],
-        [
-          "최익현씨는",
-          2
-        ],
-        [
-          "공무원",
-          2
-        ],
-        [
-          "한화",
-          1
-        ],
-        [
-          "구단",
-          1
         ],
         [
           "지수",
@@ -1032,7 +1041,23 @@
           1
         ],
         [
-          "빚더미",
+          "한화",
+          1
+        ],
+        [
+          "구단",
+          1
+        ],
+        [
+          "위기",
+          1
+        ],
+        [
+          "키움",
+          1
+        ],
+        [
+          "친정팀이",
           1
         ],
         [
@@ -1040,25 +1065,29 @@
           1
         ],
         [
-          "키움",
+          "멕시코",
+          1
+        ],
+        [
+          "번째",
+          1
+        ],
+        [
+          "동행",
           1
         ]
       ],
       "name_freq": [
         [
+          "확정",
+          3
+        ],
+        [
           "안내",
           3
         ],
         [
-          "연예대",
-          3
-        ],
-        [
           "프로야",
-          2
-        ],
-        [
-          "확정",
           2
         ],
         [
@@ -1078,30 +1107,18 @@
           2
         ],
         [
-          "식품",
-          2
-        ],
-        [
-          "씨는",
-          2
-        ],
-        [
-          "출신이",
-          2
-        ],
-        [
-          "최익현",
-          2
-        ],
-        [
-          "공무원",
+          "김영희",
           2
         ]
       ],
       "angle_scores": [
         [
           "자산·몸값",
-          3
+          2
+        ],
+        [
+          "결혼·이혼",
+          2
         ],
         [
           "스포츠",
@@ -1618,9 +1635,38 @@
       "channel": "정보주는하마"
     },
     {
+      "title": "\"확정, 지금 어디서 뭐 하나?\" 확정 근황 총정리",
+      "angle_type": "👤 확정",
+      "article_count": 3,
+      "source_article": "'100억 빚더미' 前 키움 푸이그, 파산 위기→친정팀이 손 내밀었다!…멕시코 무대 복귀 확정 \"세 번째 동행\"",
+      "source_url": "",
+      "source_name": "스포츠 많이 본 뉴스",
+      "related_names": [
+        "확정"
+      ],
+      "template": "장기 공백 복귀",
+      "score": 7.6,
+      "dup_check": {
+        "is_duplicate": false,
+        "status": "통과",
+        "matched_title": "",
+        "matched_views": 0,
+        "reason": ""
+      },
+      "table": {
+        "headers": [
+          "이름",
+          "공백 기간",
+          "공백 사유",
+          "복귀 작품"
+        ]
+      },
+      "channel": "초구딱"
+    },
+    {
       "title": "\"숨은 부자였다고?\" 연예인 자산 서열 TOP10",
       "angle_type": "자산·몸값",
-      "article_count": 3,
+      "article_count": 2,
       "source_article": "'100억 빚더미' 前 키움 푸이그, 파산 위기→친정팀이 손 내밀었다!…멕시코 무대 복귀 확정 \"세 번째 동행\"",
       "source_url": "",
       "source_name": "스포츠 많이 본 뉴스",
@@ -1632,7 +1678,7 @@
         "위기"
       ],
       "template": "자산 서열",
-      "score": 7.8,
+      "score": 7.3,
       "dup_check": {
         "is_duplicate": false,
         "status": "통과",
@@ -1713,30 +1759,34 @@
       "channel": "초구딱"
     },
     {
-      "title": "\"연예대\" 관련 화제 스타 TOP10",
-      "angle_type": "👤 연예대",
-      "article_count": 3,
-      "source_article": "kbs연예대상 정배 누군가요?",
-      "source_url": "https://mlbpark.donga.com/mp/b.php?id=202612270120819524&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "title": "\"남편이 누구길래 난리?\" 화제의 결혼 스타 TOP10",
+      "angle_type": "결혼·이혼",
+      "article_count": 2,
+      "source_article": "결혼 할때 지원 받는게 당연한게 아니죠",
+      "source_url": "https://mlbpark.donga.com/mp/b.php?id=202612270120820148&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
       "source_name": "MLB파크 불펜",
       "related_names": [
-        "연예대"
+        "결혼",
+        "할때",
+        "지원",
+        "받는게",
+        "당연한"
       ],
-      "template": "인맥",
-      "score": 6.0,
+      "template": "결혼 화제",
+      "score": 5.8,
       "dup_check": {
         "is_duplicate": false,
-        "status": "통과",
-        "matched_title": "",
-        "matched_views": 0,
-        "reason": ""
+        "status": "재활용 가능",
+        "matched_title": "\"남편 누구길래 난리였나?\" 역대 걸그룹 화제의 결혼 TOP10 #연예인 #연예계소식",
+        "matched_views": 720727,
+        "reason": "검증됨 720,727회 · 259일 경과"
       },
       "table": {
         "headers": [
           "이름",
-          "분류",
-          "이슈 내용",
-          "현재 상황"
+          "배우자",
+          "결혼 시점",
+          "화제 포인트"
         ]
       },
       "channel": "초구딱"
@@ -1780,11 +1830,11 @@
       2
     ],
     [
-      "서인영",
+      "결혼식",
       2
     ],
     [
-      "결혼식",
+      "서인영",
       2
     ],
     [
@@ -1800,11 +1850,11 @@
       2
     ],
     [
-      "비주얼",
+      "달라진",
       2
     ],
     [
-      "달라진",
+      "비주얼",
       2
     ],
     [
@@ -1850,11 +1900,11 @@
       2
     ],
     [
-      "송혜교",
+      "눈물",
       2
     ],
     [
-      "눈물",
+      "송혜교",
       2
     ],
     [
@@ -1886,7 +1936,7 @@
       2
     ]
   ],
-  "total_topics_generated": 12,
-  "valid_topics": 12,
+  "total_topics_generated": 13,
+  "valid_topics": 13,
   "excluded_duplicates": 0
 }
