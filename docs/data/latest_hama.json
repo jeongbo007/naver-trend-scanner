@@ -1,5 +1,5 @@
 {
-  "scan_time": "2026-12-30 01:45:01",
+  "scan_time": "2026-12-30 07:38:58",
   "scanner_version": "v4.0",
   "source_stats": {
     "엔터 많이 본 뉴스": 30,
@@ -8,44 +8,26 @@
     "스포츠 5분 랭킹": 0,
     "DC 연예인 갤러리": 0,
     "DC 국내야구 갤러리": 0,
-    "MLB파크 불펜": 30
+    "MLB파크 불펜": 0
   },
-  "total_articles": 80,
+  "total_articles": 50,
   "articles": [
+    {
+      "title": "고소영, 지드래곤과 새벽 5시까지 놀고 시댁 직행…\"♥장동건은 못 견디고 귀가\"",
+      "url": "https://m.entertain.naver.com/article/076/0004479437",
+      "source": "엔터 많이 본 뉴스",
+      "category": "연예",
+      "views": 47388,
+      "rank": 1,
+      "channel": "정보주는하마"
+    },
     {
       "title": "임옥서, 자택서 숨진 채 발견…향년 33세 \"타살 정황 없어 정확한 사인 조사 중\"",
       "url": "https://m.entertain.naver.com/article/312/0000790934",
       "source": "엔터 많이 본 뉴스",
       "category": "연예",
-      "views": 75358,
-      "rank": 1,
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "미나미 임신, SNS 직접 발표…향후 활동 계획도 전해",
-      "url": "https://m.entertain.naver.com/article/382/0001312976",
-      "source": "엔터 많이 본 뉴스",
-      "category": "연예",
-      "views": 69379,
+      "views": 41018,
       "rank": 2,
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "'이병헌♥' 이민정, 딸 서이 울어 도쿄행 기내 승객들에 사과 \"피해 드려 죄송\"",
-      "url": "https://m.entertain.naver.com/article/477/0000645779",
-      "source": "엔터 많이 본 뉴스",
-      "category": "연예",
-      "views": 58757,
-      "rank": 3,
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "'아빠'라 부르더니 입맞춤 영상까지…오상욱, 4살 연하 日 모델과 또 열애설 불거졌다",
-      "url": "https://m.entertain.naver.com/article/312/0000790884",
-      "source": "엔터 많이 본 뉴스",
-      "category": "연예",
-      "views": 53471,
-      "rank": 4,
       "channel": "정보주는하마"
     },
     {
@@ -53,107 +35,53 @@
       "url": "https://m.entertain.naver.com/article/468/0001290788",
       "source": "엔터 많이 본 뉴스",
       "category": "연예",
-      "views": 41688,
+      "views": 32354,
+      "rank": 3,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "'이병헌♥' 이민정, 딸 서이 울어 도쿄행 기내 승객들에 사과 \"피해 드려 죄송\"",
+      "url": "https://m.entertain.naver.com/article/477/0000645779",
+      "source": "엔터 많이 본 뉴스",
+      "category": "연예",
+      "views": 29200,
+      "rank": 4,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "“엄마 닮아 사랑스럽네” 조보아 아들, 벌써 이렇게 컸구나…첫 가족여행 포착",
+      "url": "https://m.entertain.naver.com/article/112/0003816578",
+      "source": "엔터 많이 본 뉴스",
+      "category": "연예",
+      "views": 22142,
       "rank": 5,
       "channel": "정보주는하마"
     },
     {
-      "title": "고소영, 지드래곤과 새벽 5시까지 놀고 시댁 직행…\"♥장동건은 못 견디고 귀가\"",
-      "url": "https://m.entertain.naver.com/article/076/0004479437",
+      "title": "한서희 \"무한도전 생각해, 참아\"…본인 출연한 마약 다큐 보며 눈물 꾹",
+      "url": "https://m.entertain.naver.com/article/076/0004479540",
       "source": "엔터 많이 본 뉴스",
       "category": "연예",
-      "views": 41137,
+      "views": 17480,
       "rank": 6,
       "channel": "정보주는하마"
     },
     {
-      "title": "'재혼' 서인영, CEO 남편 얼굴 전격 공개...본식 사진 속 간절한 기도",
-      "url": "https://m.entertain.naver.com/article/117/0004137005",
+      "title": "유재석, '90도 사과' 전현무에 박수 보냈다…객석 숙연해진 소감 (MBC 연예대상)",
+      "url": "https://m.entertain.naver.com/article/311/0002094393",
       "source": "엔터 많이 본 뉴스",
       "category": "연예",
-      "views": 19007,
+      "views": 17344,
       "rank": 7,
       "channel": "정보주는하마"
     },
     {
-      "title": "이상민, 오늘(30일) 이혜영과 '40억 공방' 후 첫 공식석상..'SBS 연예대상' 참석",
-      "url": "https://m.entertain.naver.com/article/108/0003498824",
+      "title": "현직 변호사, '최시훈과 이혼' 에일리에 작심 발언…\"경솔한 결혼을 했다\"",
+      "url": "https://m.entertain.naver.com/article/311/0002094462",
       "source": "엔터 많이 본 뉴스",
       "category": "연예",
-      "views": 16748,
+      "views": 14199,
       "rank": 8,
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "김민, '나혼산' 출연료 한 푼도 안 챙겼다…방송 출연 수익 1천만 원 기부",
-      "url": "https://m.entertain.naver.com/article/311/0002094161",
-      "source": "엔터 많이 본 뉴스",
-      "category": "연예",
-      "views": 15963,
-      "rank": 9,
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "‘시청자가 우습나’ vs ‘구구절절 안해서 좋다’…김민 0초 수상소감, 알고보니 최민수 오마주",
-      "url": "https://m.entertain.naver.com/article/468/0001290767",
-      "source": "엔터 많이 본 뉴스",
-      "category": "연예",
-      "views": 12404,
-      "rank": 10,
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "'에일리 이혼' 최시훈, 파격 변신 근황..\"빡빡이\" 확 짧아진 머리",
-      "url": "https://m.entertain.naver.com/article/076/0004479391",
-      "source": "엔터 많이 본 뉴스",
-      "category": "연예",
-      "views": 11477,
-      "rank": 11,
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "기안84, '태도 논란' 전현무에 일침 \"올해 대상 못 받을 듯\"",
-      "url": "https://m.entertain.naver.com/article/076/0004479384",
-      "source": "엔터 많이 본 뉴스",
-      "category": "연예",
-      "views": 11452,
-      "rank": 12,
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "'결혼 7개월 차' 최준희, 결국 새 출발 알렸다…\"오랜 고민 끝, 날 지키는 선택 필요\"",
-      "url": "https://m.entertain.naver.com/article/311/0002094163",
-      "source": "엔터 많이 본 뉴스",
-      "category": "연예",
-      "views": 10598,
-      "rank": 13,
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "이경실 “저희 애들 두 명 다 대학 안 나왔어요”…아들 손보승은 중2 때부터 대학로서 연극 ('롤링썬더')",
-      "url": "https://m.entertain.naver.com/article/109/0005659431",
-      "source": "엔터 많이 본 뉴스",
-      "category": "연예",
-      "views": 10505,
-      "rank": 14,
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "안재현 화면발이었나…실물 코앞 목격담 \"얼굴 안 작아, 키도 안 커\"",
-      "url": "https://m.entertain.naver.com/article/415/0000055368",
-      "source": "엔터 많이 본 뉴스",
-      "category": "연예",
-      "views": 9627,
-      "rank": 15,
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "'스승과 제자'에서 부부로…8살 연상 담임 선생님과 결혼한 전교 1등 (아침마당)",
-      "url": "https://m.entertain.naver.com/article/311/0002094221",
-      "source": "엔터 많이 본 뉴스",
-      "category": "연예",
-      "views": 9095,
-      "rank": 16,
       "channel": "정보주는하마"
     },
     {
@@ -161,62 +89,17 @@
       "url": "https://m.entertain.naver.com/article/410/0001151787",
       "source": "엔터 많이 본 뉴스",
       "category": "연예",
-      "views": 8906,
-      "rank": 17,
+      "views": 11805,
+      "rank": 9,
       "channel": "정보주는하마"
     },
     {
-      "title": "\"고딩엄빠 중 가장 성공\"…PC방 알바에서 24채 건물주됐다",
-      "url": "https://m.entertain.naver.com/article/415/0000055373",
+      "title": "31기 옥순, '전남친' 영호 현 여친 스토킹 의혹에 입 열었다 \"병원 가 보시길\"",
+      "url": "https://m.entertain.naver.com/article/108/0003498876",
       "source": "엔터 많이 본 뉴스",
       "category": "연예",
-      "views": 8707,
-      "rank": 18,
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "'177cm' 이병헌, 11살 子 키 따라잡히겠네…이민정 \"곧 아빠랑 맞먹을 듯\" ('MJ')",
-      "url": "https://m.entertain.naver.com/article/312/0000791001",
-      "source": "엔터 많이 본 뉴스",
-      "category": "연예",
-      "views": 8638,
-      "rank": 19,
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "김경화, 자식 농사 초대박...고3 딸, 서울대·연대·고대 등 '수시 6관왕'",
-      "url": "https://m.entertain.naver.com/article/076/0004479432",
-      "source": "엔터 많이 본 뉴스",
-      "category": "연예",
-      "views": 8574,
-      "rank": 20,
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "서경석, 서울대 출신인데…중2 딸에 공부 강요 안해 \"절실해야\" (신여성)",
-      "url": "https://m.entertain.naver.com/article/311/0002094403",
-      "source": "엔터 많이 본 뉴스",
-      "category": "연예",
-      "views": 8285,
-      "rank": 21,
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "수상 태도 논란에..전현무 \"꺼드럭대지 않을 것..겸손해지겠다\"",
-      "url": "https://m.entertain.naver.com/article/109/0005659605",
-      "source": "엔터 많이 본 뉴스",
-      "category": "연예",
-      "views": 8278,
-      "rank": 22,
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "'결혼·2세 동시발표' 허경환, 수상소감도 잊고 눈물 펑펑 \"축하해줄 2명 있어\"",
-      "url": "https://m.entertain.naver.com/article/477/0000645890",
-      "source": "엔터 많이 본 뉴스",
-      "category": "연예",
-      "views": 7801,
-      "rank": 23,
+      "views": 11529,
+      "rank": 10,
       "channel": "정보주는하마"
     },
     {
@@ -224,61 +107,178 @@
       "url": "https://m.entertain.naver.com/article/312/0000791023",
       "source": "엔터 많이 본 뉴스",
       "category": "연예",
-      "views": 7368,
+      "views": 10563,
+      "rank": 11,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "이상민, 오늘(30일) 이혜영과 '40억 공방' 후 첫 공식석상..'SBS 연예대상' 참석",
+      "url": "https://m.entertain.naver.com/article/108/0003498824",
+      "source": "엔터 많이 본 뉴스",
+      "category": "연예",
+      "views": 10390,
+      "rank": 12,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "최현석 딸 최연수, 출산 후 16㎏ 빼고 드레스 자태",
+      "url": "https://m.entertain.naver.com/article/003/0014414862",
+      "source": "엔터 많이 본 뉴스",
+      "category": "연예",
+      "views": 9139,
+      "rank": 13,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "서인영, ♥남편 숨길 생각 없구나…재혼 4일 만 결혼식 현장 공개, 십자가 앞 단아한 모습",
+      "url": "https://m.entertain.naver.com/article/311/0002094410",
+      "source": "엔터 많이 본 뉴스",
+      "category": "연예",
+      "views": 8652,
+      "rank": 14,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "베스티 '연애의 조건' 역주행 틈타 수익 가로채기? 무단 유통 적발",
+      "url": "https://m.entertain.naver.com/article/465/0000022013",
+      "source": "엔터 많이 본 뉴스",
+      "category": "연예",
+      "views": 8077,
+      "rank": 15,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "“출연료 전액 기부한 사람인데”…김민 ‘묵언 소감’에 쏟아진 옹호 여론…과거 미담까지 재조명",
+      "url": "https://m.entertain.naver.com/article/468/0001290823",
+      "source": "엔터 많이 본 뉴스",
+      "category": "연예",
+      "views": 7926,
+      "rank": 16,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "또 공개 된 하정우♥차정원 결혼식…정경호, '사실혼 모친' 박정수와 나란히 착석",
+      "url": "https://m.entertain.naver.com/article/076/0004479440",
+      "source": "엔터 많이 본 뉴스",
+      "category": "연예",
+      "views": 7060,
+      "rank": 17,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "“AI 상 다됐네” ‘강원래♥’ 김송, ‘9시간 거상 수술’ 6일차만 확 달라졌다..실밥 제거 앞두고 얼굴 공개",
+      "url": "https://m.entertain.naver.com/article/112/0003816596",
+      "source": "엔터 많이 본 뉴스",
+      "category": "연예",
+      "views": 7023,
+      "rank": 18,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "'첸백시', 엑소서 완전 탈퇴..SM \"이름·로고·음원 사용 불가\"(전문)",
+      "url": "https://m.entertain.naver.com/article/076/0004479501",
+      "source": "엔터 많이 본 뉴스",
+      "category": "연예",
+      "views": 6731,
+      "rank": 19,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "김우빈, ♥신민아와 10년 공개 열애 끝에 결혼하더니…\"져주는 것도 사랑\"",
+      "url": "https://m.entertain.naver.com/article/445/0000502829",
+      "source": "엔터 많이 본 뉴스",
+      "category": "연예",
+      "views": 6659,
+      "rank": 20,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "“승리, 업소에 주 3번은 왔죠” “사람이 죽어 나가는데” 강남 화류계 종사자 작심 폭로…‘버닝썬’ 후 7년, 충격 현실",
+      "url": "https://m.entertain.naver.com/article/112/0003816589",
+      "source": "엔터 많이 본 뉴스",
+      "category": "연예",
+      "views": 6507,
+      "rank": 21,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "반쪽 된 정경호, 두 손 모은 임영웅 …하정우♥차정원 결혼식 내부 사진 공개",
+      "url": "https://m.entertain.naver.com/article/241/0003548943",
+      "source": "엔터 많이 본 뉴스",
+      "category": "연예",
+      "views": 6462,
+      "rank": 22,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "한서희, 필로폰 중독 시절 거울 봤더니…\"진짜 산송장 같더라\"",
+      "url": "https://m.entertain.naver.com/article/117/0004137015",
+      "source": "엔터 많이 본 뉴스",
+      "category": "연예",
+      "views": 5326,
+      "rank": 23,
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "\"돈 쉽게 버네\" 플라이투더스카이 '날먹' 논란, 14만 원 콘서트에서 CD 틀어",
+      "url": "https://m.entertain.naver.com/article/117/0004136998",
+      "source": "엔터 많이 본 뉴스",
+      "category": "연예",
+      "views": 5278,
       "rank": 24,
       "channel": "정보주는하마"
     },
     {
-      "title": "“리프팅만으로 이 정도라고?”…‘61세’ 윤다훈, 안면거상술 부정에 질문공세",
-      "url": "https://m.entertain.naver.com/article/468/0001290777",
+      "title": "재벌가 며느리가 유튜브라니…노현정, 결혼 20년만 파격 행보",
+      "url": "https://m.entertain.naver.com/article/311/0002094452",
       "source": "엔터 많이 본 뉴스",
       "category": "연예",
-      "views": 7212,
+      "views": 5229,
       "rank": 25,
       "channel": "정보주는하마"
     },
     {
-      "title": "정태우 큰아들, 'BTS 진 닮은꼴' 난리더니..둘째子 \"타고난 미모\" 상 받았다",
-      "url": "https://m.entertain.naver.com/article/109/0005659378",
+      "title": "30기 옥순 “기대 없이 나간 ‘나솔’서 ‘신랑’ ♥영수 얻어왔다”(갓선미)",
+      "url": "https://m.entertain.naver.com/article/609/0001201382",
       "source": "엔터 많이 본 뉴스",
       "category": "연예",
-      "views": 7172,
+      "views": 4987,
       "rank": 26,
       "channel": "정보주는하마"
     },
     {
-      "title": "“저게 다 얼마야?”..김정아, ‘K리그 우승’ ♥김진수 위한 내조 끝판왕 요리 (‘동상이몽2’)",
-      "url": "https://m.entertain.naver.com/article/109/0005659611",
+      "title": "“내가 너무 잘못 키웠구나” 울던 오윤아…민이 취업 소식에 붐 “아들 다 키웠네요”",
+      "url": "https://m.entertain.naver.com/article/410/0001151778",
       "source": "엔터 많이 본 뉴스",
       "category": "연예",
-      "views": 6670,
+      "views": 4592,
       "rank": 27,
       "channel": "정보주는하마"
     },
     {
-      "title": "영호 위장결별 인정해놓고..31기 옥순 \"오로지 사실, 속시원\" 마이웨이",
-      "url": "https://m.entertain.naver.com/article/108/0003498806",
+      "title": "'틈만나면,' 유재석, 절친 김원희 만나 시청률 \"진짜 대박\"…시즌 최고 5.0%",
+      "url": "https://m.entertain.naver.com/article/465/0000022002",
       "source": "엔터 많이 본 뉴스",
       "category": "연예",
-      "views": 6512,
+      "views": 4332,
       "rank": 28,
       "channel": "정보주는하마"
     },
     {
-      "title": "하정우♥차정원 청첩장 당부 잊었나 못 봤나…박술녀, 김용건 부자 사진 버젓이 공개 '눈살'",
-      "url": "https://m.entertain.naver.com/article/117/0004136958",
+      "title": "'에일리 이혼' 최시훈, 파격 변신 근황..\"빡빡이\" 확 짧아진 머리",
+      "url": "https://m.entertain.naver.com/article/076/0004479391",
       "source": "엔터 많이 본 뉴스",
       "category": "연예",
-      "views": 6433,
+      "views": 4237,
       "rank": 29,
       "channel": "정보주는하마"
     },
     {
-      "title": "바쁘다 바빠, 김혜윤…쉼표 대신 변신 난, 환승연기 중",
-      "url": "https://m.entertain.naver.com/article/144/0001157385",
+      "title": "'삭발 민자'라고...? 정서연, 송혜교 옆 똑닮은 미모 \"우리 민자 최고였다\"",
+      "url": "https://m.entertain.naver.com/article/213/0001413353",
       "source": "엔터 많이 본 뉴스",
       "category": "연예",
-      "views": 6231,
+      "views": 4222,
       "rank": 30,
       "channel": "정보주는하마"
     },
@@ -287,25 +287,25 @@
       "url": "",
       "source": "스포츠 많이 본 뉴스",
       "category": "스포츠",
-      "views": 41518,
+      "views": 20303,
       "rank": 2,
       "channel": "정보주는하마"
     },
     {
-      "title": "터졌다! 韓 축구 초대박! 오현규(25, 브라이턴) 이적 성사 가능성…“베식타시에 430억 영입 제안”",
+      "title": "\"본능을 잃었다\" 황의조, 어쩌나...계약 만료 다가오는데, 리그 13경기 출전 0골 0도움, 유럽 무대 경쟁력 '흔들'",
       "url": "",
       "source": "스포츠 많이 본 뉴스",
       "category": "스포츠",
-      "views": 20717,
+      "views": 18658,
       "rank": 3,
       "channel": "정보주는하마"
     },
     {
-      "title": "\"속상해서 술 마셨다!\" 한국서 음주 운전 후 '퇴출 굴욕' 쿠니모토, 랴오닝서 밀리나...中 매체 \"새 시즌 구상서 배제될 가능성 높아\"",
+      "title": "이다영, '장신 남친 추정 사진' 화제 되자 의미심장 \"?\" 남겼다... 아제르바이잔 MVP 찍고 서울 휴가 근황 '팬들 관심 폭발'",
       "url": "",
       "source": "스포츠 많이 본 뉴스",
       "category": "스포츠",
-      "views": 20599,
+      "views": 16869,
       "rank": 4,
       "channel": "정보주는하마"
     },
@@ -314,94 +314,67 @@
       "url": "",
       "source": "스포츠 많이 본 뉴스",
       "category": "스포츠",
-      "views": 17460,
+      "views": 14769,
       "rank": 5,
       "channel": "정보주는하마"
     },
     {
-      "title": "스폰서 '무려 330개' 미쳤다!…女 배구팀 평균관중 5000명+좌석점유율 90% 넘는다니→'드림팀' 伊 코넬리아노의 흥행 폭주",
+      "title": "\"속상해서 술 마셨다!\" 한국서 음주 운전 후 '퇴출 굴욕' 쿠니모토, 랴오닝서 밀리나...中 매체 \"새 시즌 구상서 배제될 가능성 높아\"",
       "url": "",
       "source": "스포츠 많이 본 뉴스",
       "category": "스포츠",
-      "views": 16966,
-      "rank": 6,
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "이다영, '장신 남친 추정 사진' 화제 되자 의미심장한 \"?\"... 아제르바이잔 MVP 찍고 서울 휴가 근황 '팬들 관심 폭발'",
-      "url": "",
-      "source": "스포츠 많이 본 뉴스",
-      "category": "스포츠",
-      "views": 13004,
+      "views": 11655,
       "rank": 9,
       "channel": "정보주는하마"
     },
     {
-      "title": "냉면 세 그릇이 어쩌다 8만원…이승엽, 군인들 밥값 내고 이번엔 민망하다며 ‘후다닥’",
+      "title": "'대이변' 김민재, 한국인 2호 맨체스터 유나이티드 입성 끝내 불발...뮌헨, 맨유에 협상 불가 통보 '선수와 재계약 추진'",
       "url": "",
       "source": "스포츠 많이 본 뉴스",
       "category": "스포츠",
-      "views": 11267,
-      "rank": 11,
+      "views": 9734,
+      "rank": 10,
       "channel": "정보주는하마"
     },
     {
-      "title": "‘박찬호 투자금 어떡해’ 3조원짜리 야구장 짓고도 출입구 걱정, 애슬레틱스 구단의 라스베이거스 이전의 민낯",
+      "title": "韓 축구가 놓치기 너무 아깝다...'日 귀화 추진' 제2의 박지성, 5대 리그 제외 U-20 '세계 2위 등극'",
       "url": "",
       "source": "스포츠 많이 본 뉴스",
       "category": "스포츠",
-      "views": 8868,
-      "rank": 12,
+      "views": 5740,
+      "rank": 16,
       "channel": "정보주는하마"
     },
     {
-      "title": "'전라노출 미쳤다!' 시드니 스위니의 파격적인 알몸 광고…2026년 가장 인상적인 광고로 뽑혔다",
+      "title": "'1조 6000억 파산 위기' 메이웨더, 맥그리거와 맨손 격투! 초대형 승부수 띄우나…'4800억 흥행 합작' 맞수와 재대결 원한다 \"정말 싸우고 싶다\"",
       "url": "",
       "source": "스포츠 많이 본 뉴스",
       "category": "스포츠",
-      "views": 6838,
+      "views": 5055,
       "rank": 18,
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "충격의 공식발표…31세에 사망 \"보트 뒤집어져 실종된 뒤 세상 떠나\"→호주 풋볼 유명 수비수 임피, '아내와 두 아들' 두고 떠났다",
-      "url": "",
-      "source": "스포츠 많이 본 뉴스",
-      "category": "스포츠",
-      "views": 6836,
-      "rank": 19,
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "“시비 걸러 왔나” “놀러 왔어?”… OK저축은행, 배구연맹 총재 상벌위에 신고",
-      "url": "",
-      "source": "스포츠 많이 본 뉴스",
-      "category": "스포츠",
-      "views": 6553,
-      "rank": 20,
       "channel": "정보주는하마"
     }
   ],
   "channels": {
     "정보주는하마": {
-      "article_count": 41,
+      "article_count": 38,
       "topics": [
         {
-          "title": "\"아들이랑 형제였다고?\" 놀라운 연예계 가족 TOP10",
-          "angle_type": "가족·혈연",
-          "article_count": 7,
-          "source_article": "'이병헌♥' 이민정, 딸 서이 울어 도쿄행 기내 승객들에 사과 \"피해 드려 죄송\"",
-          "source_url": "https://m.entertain.naver.com/article/477/0000645779",
-          "source_name": "엔터 많이 본 뉴스",
+          "title": "\"올해 대체 무슨 일이\" 팬들 충격 받은 스타 TOP10",
+          "angle_type": "논란·사건",
+          "article_count": 4,
+          "source_article": "\"속상해서 술 마셨다!\" 한국서 음주 운전 후 '퇴출 굴욕' 쿠니모토, 랴오닝서 밀리나...中 매체 \"새 시즌 구상서 배제될 가능성 높아\"",
+          "source_url": "",
+          "source_name": "스포츠 많이 본 뉴스",
           "related_names": [
-            "아들",
-            "서울대",
-            "이병헌",
-            "이민정",
-            "서이"
+            "베스티",
+            "연애의",
+            "조건",
+            "역주행",
+            "틈타"
           ],
-          "template": "동갑내기",
-          "score": 7.2,
+          "template": "논란 집합",
+          "score": 7.0,
           "dup_check": {
             "is_duplicate": false,
             "status": "통과",
@@ -412,9 +385,9 @@
           "table": {
             "headers": [
               "이름",
-              "나이",
-              "대표작",
-              "현재 활동"
+              "소속·직업",
+              "논란 내용",
+              "현재 상황"
             ]
           },
           "channel": "정보주는하마"
@@ -423,9 +396,9 @@
           "title": "\"숨은 부자였다고?\" 연예인 자산 서열 TOP10",
           "angle_type": "자산·몸값",
           "article_count": 4,
-          "source_article": "터졌다! 韓 축구 초대박! 오현규(25, 브라이턴) 이적 성사 가능성…“베식타시에 430억 영입 제안”",
-          "source_url": "",
-          "source_name": "스포츠 많이 본 뉴스",
+          "source_article": "이상민, 오늘(30일) 이혜영과 '40억 공방' 후 첫 공식석상..'SBS 연예대상' 참석",
+          "source_url": "https://m.entertain.naver.com/article/108/0003498824",
+          "source_name": "엔터 많이 본 뉴스",
           "related_names": [
             "이상민",
             "이혜영",
@@ -434,7 +407,7 @@
             "연예대"
           ],
           "template": "자산 서열",
-          "score": 7.0,
+          "score": 6.9,
           "dup_check": {
             "is_duplicate": false,
             "status": "통과",
@@ -453,18 +426,18 @@
           "channel": "정보주는하마"
         },
         {
-          "title": "\"결혼 결혼 상대가 누구?\" 화제의 결혼 발표 스타 TOP10",
+          "title": "\"결혼식 결혼 상대가 누구?\" 화제의 결혼 발표 스타 TOP10",
           "angle_type": "결혼·이혼",
-          "article_count": 8,
-          "source_article": "미나미 임신, SNS 직접 발표…향후 활동 계획도 전해",
-          "source_url": "https://m.entertain.naver.com/article/382/0001312976",
+          "article_count": 9,
+          "source_article": "박병은 장가 간다…♥비연예인 연하와 내년 3월 결혼",
+          "source_url": "https://m.entertain.naver.com/article/468/0001290788",
           "source_name": "엔터 많이 본 뉴스",
           "related_names": [
+            "결혼식",
             "결혼",
-            "미나미",
-            "임신",
-            "직접",
-            "향후"
+            "최시훈",
+            "이혼",
+            "에일리"
           ],
           "template": "결혼 화제",
           "score": 6.8,
@@ -486,21 +459,21 @@
           "channel": "정보주는하마"
         },
         {
-          "title": "\"이 기록은 못 깬다\" 역대급 스포츠 기록 TOP10",
-          "angle_type": "스포츠",
-          "article_count": 3,
-          "source_article": "\"7년간 생리 안 했어, 선수 생활 무기한 중단\"…24세 챔피언 충격 고백→\"에너지 결핍 증후군이 내 몸 망가뜨렸어\"",
-          "source_url": "",
-          "source_name": "스포츠 많이 본 뉴스",
+          "title": "\"아들이랑 형제였다고?\" 놀라운 연예계 가족 TOP10",
+          "angle_type": "가족·혈연",
+          "article_count": 4,
+          "source_article": "'이병헌♥' 이민정, 딸 서이 울어 도쿄행 기내 승객들에 사과 \"피해 드려 죄송\"",
+          "source_url": "https://m.entertain.naver.com/article/477/0000645779",
+          "source_name": "엔터 많이 본 뉴스",
           "related_names": [
-            "저게",
-            "얼마야",
-            "김정아",
-            "리그",
-            "우승"
+            "아들",
+            "이병헌",
+            "이민정",
+            "서이",
+            "울어"
           ],
-          "template": "스포츠 기록",
-          "score": 6.8,
+          "template": "동갑내기",
+          "score": 6.7,
           "dup_check": {
             "is_duplicate": false,
             "status": "통과",
@@ -510,10 +483,10 @@
           },
           "table": {
             "headers": [
-              "선수",
-              "소속팀",
-              "기록 내용",
-              "기록 가치"
+              "이름",
+              "나이",
+              "대표작",
+              "현재 활동"
             ]
           },
           "channel": "정보주는하마"
@@ -552,21 +525,21 @@
           "channel": "정보주는하마"
         },
         {
-          "title": "\"태도까지 이럴 줄은...\" 올해 팬들 분노 터진 스타 TOP10",
-          "angle_type": "논란·사건",
-          "article_count": 3,
-          "source_article": "\"속상해서 술 마셨다!\" 한국서 음주 운전 후 '퇴출 굴욕' 쿠니모토, 랴오닝서 밀리나...中 매체 \"새 시즌 구상서 배제될 가능성 높아\"",
+          "title": "\"이 기록은 못 깬다\" 역대급 스포츠 기록 TOP10",
+          "angle_type": "스포츠",
+          "article_count": 4,
+          "source_article": "\"본능을 잃었다\" 황의조, 어쩌나...계약 만료 다가오는데, 리그 13경기 출전 0골 0도움, 유럽 무대 경쟁력 '흔들'",
           "source_url": "",
           "source_name": "스포츠 많이 본 뉴스",
           "related_names": [
-            "태도",
-            "전현무",
-            "기안",
-            "일침",
-            "대상"
+            "본능을",
+            "잃었다",
+            "황의조",
+            "어쩌나",
+            "계약"
           ],
-          "template": "논란 집합",
-          "score": 6.5,
+          "template": "스포츠 기록",
+          "score": 6.3,
           "dup_check": {
             "is_duplicate": false,
             "status": "통과",
@@ -576,97 +549,10 @@
           },
           "table": {
             "headers": [
-              "이름",
-              "소속·직업",
-              "논란 내용",
-              "현재 상황"
-            ]
-          },
-          "channel": "정보주는하마"
-        },
-        {
-          "title": "\"이병헌\" 관련 화제 스타 TOP10",
-          "angle_type": "👤 이병헌",
-          "article_count": 3,
-          "source_article": "'이병헌♥' 이민정, 딸 서이 울어 도쿄행 기내 승객들에 사과 \"피해 드려 죄송\"",
-          "source_url": "https://m.entertain.naver.com/article/477/0000645779",
-          "source_name": "엔터 많이 본 뉴스",
-          "related_names": [
-            "이병헌"
-          ],
-          "template": "인맥",
-          "score": 6.4,
-          "dup_check": {
-            "is_duplicate": false,
-            "status": "통과",
-            "matched_title": "",
-            "matched_views": 0,
-            "reason": ""
-          },
-          "table": {
-            "headers": [
-              "이름",
-              "분류",
-              "이슈 내용",
-              "현재 상황"
-            ]
-          },
-          "channel": "정보주는하마"
-        },
-        {
-          "title": "\"이민정\" 관련 화제 스타 TOP10",
-          "angle_type": "👤 이민정",
-          "article_count": 3,
-          "source_article": "'이병헌♥' 이민정, 딸 서이 울어 도쿄행 기내 승객들에 사과 \"피해 드려 죄송\"",
-          "source_url": "https://m.entertain.naver.com/article/477/0000645779",
-          "source_name": "엔터 많이 본 뉴스",
-          "related_names": [
-            "이민정"
-          ],
-          "template": "인맥",
-          "score": 6.4,
-          "dup_check": {
-            "is_duplicate": false,
-            "status": "통과",
-            "matched_title": "",
-            "matched_views": 0,
-            "reason": ""
-          },
-          "table": {
-            "headers": [
-              "이름",
-              "분류",
-              "이슈 내용",
-              "현재 상황"
-            ]
-          },
-          "channel": "정보주는하마"
-        },
-        {
-          "title": "\"서울대\" 관련 화제 스타 TOP10",
-          "angle_type": "👤 서울대",
-          "article_count": 3,
-          "source_article": "김경화, 자식 농사 초대박...고3 딸, 서울대·연대·고대 등 '수시 6관왕'",
-          "source_url": "https://m.entertain.naver.com/article/076/0004479432",
-          "source_name": "엔터 많이 본 뉴스",
-          "related_names": [
-            "서울대"
-          ],
-          "template": "인맥",
-          "score": 6.0,
-          "dup_check": {
-            "is_duplicate": false,
-            "status": "재활용 가능",
-            "matched_title": "\"신동엽 딸은 서울대, 윤후는 UNC?\" 부모보다 더 놀라운 스타 2세들 #연예인 #연예계소식",
-            "matched_views": 238709,
-            "reason": "검증됨 238,709회 · 289일 경과"
-          },
-          "table": {
-            "headers": [
-              "이름",
-              "분류",
-              "이슈 내용",
-              "현재 상황"
+              "선수",
+              "소속팀",
+              "기록 내용",
+              "기록 가치"
             ]
           },
           "channel": "정보주는하마"
@@ -674,43 +560,19 @@
       ],
       "keyword_freq": [
         [
-          "이병헌",
+          "결혼식",
           3
         ],
         [
           "결혼",
-          3
-        ],
-        [
-          "서울대",
-          3
-        ],
-        [
-          "이민정",
           2
         ],
         [
-          "전격",
+          "이병헌",
           2
         ],
         [
-          "얼굴",
-          2
-        ],
-        [
-          "김민",
-          2
-        ],
-        [
-          "근황",
-          2
-        ],
-        [
-          "변신",
-          2
-        ],
-        [
-          "태도",
+          "사과",
           2
         ],
         [
@@ -718,89 +580,85 @@
           2
         ],
         [
-          "닮은꼴",
+          "한서희",
           2
         ],
         [
-          "가장",
+          "소감",
           2
         ],
         [
-          "농사",
+          "유재석",
           2
         ],
         [
-          "김경화",
+          "연예대상",
           2
         ],
         [
-          "초대박",
+          "작심",
           2
         ],
         [
-          "수시",
+          "이혼",
           2
         ],
         [
-          "관왕",
+          "옥순",
           2
         ],
         [
-          "자식",
+          "정경호",
           2
         ],
         [
-          "연대",
+          "차정원",
+          2
+        ],
+        [
+          "하정우",
+          2
+        ],
+        [
+          "불가",
+          2
+        ],
+        [
+          "진짜",
+          2
+        ],
+        [
+          "파격",
+          2
+        ],
+        [
+          "너무",
+          2
+        ],
+        [
+          "시즌",
           2
         ]
       ],
       "name_freq": [
         [
-          "이병헌",
-          3
-        ],
-        [
-          "이민정",
+          "결혼식",
           3
         ],
         [
           "결혼",
-          3
-        ],
-        [
-          "서울대",
-          3
-        ],
-        [
-          "전격",
           2
         ],
         [
-          "얼굴",
+          "이병헌",
           2
         ],
         [
-          "김민",
+          "이민정",
           2
         ],
         [
-          "수상소",
-          2
-        ],
-        [
-          "근황",
-          2
-        ],
-        [
-          "변신",
-          2
-        ],
-        [
-          "태도",
-          2
-        ],
-        [
-          "전현무",
+          "사과",
           2
         ],
         [
@@ -808,11 +666,39 @@
           2
         ],
         [
-          "닮은꼴",
+          "한서희",
           2
         ],
         [
-          "가장",
+          "연예대",
+          2
+        ],
+        [
+          "소감",
+          2
+        ],
+        [
+          "유재석",
+          2
+        ],
+        [
+          "최시훈",
+          2
+        ],
+        [
+          "이혼",
+          2
+        ],
+        [
+          "에일리",
+          2
+        ],
+        [
+          "작심",
+          2
+        ],
+        [
+          "는데",
           2
         ]
       ],
@@ -823,11 +709,11 @@
         ],
         [
           "논란·사건",
-          3
+          4
         ],
         [
           "결혼·이혼",
-          8
+          9
         ],
         [
           "복귀·근황",
@@ -835,17 +721,50 @@
         ],
         [
           "스포츠",
-          3
+          4
         ],
         [
           "가족·혈연",
-          7
+          4
         ]
       ]
     },
     "초구딱": {
-      "article_count": 39,
+      "article_count": 12,
       "topics": [
+        {
+          "title": "\"박건우, 자산이 이 정도였다고?\" 연예인 숨은 자산 서열 TOP10",
+          "angle_type": "자산·몸값",
+          "article_count": 6,
+          "source_article": "박건우, 벌써 묶었다…NC와 총액 60억원 비FA 다년계약→구창모·김주원 이어 역대 세번째 \"리그 정상급 타격 능력.  팀 중심을 잡아주는 핵심 전력\"",
+          "source_url": "",
+          "source_name": "스포츠 많이 본 뉴스",
+          "related_names": [
+            "박건우",
+            "묶었다",
+            "홈런",
+            "계약",
+            "구자욱"
+          ],
+          "template": "자산 서열",
+          "score": 7.5,
+          "dup_check": {
+            "is_duplicate": false,
+            "status": "통과",
+            "matched_title": "",
+            "matched_views": 0,
+            "reason": ""
+          },
+          "table": {
+            "headers": [
+              "이름",
+              "주요 수입원",
+              "추정 자산",
+              "자산 특이점"
+            ]
+          },
+          "channel": "초구딱"
+        },
         {
           "title": "\"감독, 역대급 기록?\" 스포츠 레전드 기록 TOP10",
           "angle_type": "스포츠",
@@ -855,10 +774,10 @@
           "source_name": "스포츠 많이 본 뉴스",
           "related_names": [
             "감독",
-            "공식발",
             "선임",
-            "있어",
-            "대한축"
+            "공식발",
+            "사령탑",
+            "박건우"
           ],
           "template": "스포츠 기록",
           "score": 7.3,
@@ -880,17 +799,17 @@
           "channel": "초구딱"
         },
         {
-          "title": "\"안내\" 관련 화제 스타 TOP10",
-          "angle_type": "👤 안내",
-          "article_count": 4,
-          "source_article": "[필독] 뉴스저작물 인용 관련 유의사항 및 가이드 안내",
-          "source_url": "https://mlbpark.donga.com/mp/b.php?p=1&b=notice&id=202508070000001926",
-          "source_name": "MLB파크 불펜",
+          "title": "\"계약 자산이 얼마?\" 계약급 자산가 스타 TOP10",
+          "angle_type": "👤 계약",
+          "article_count": 3,
+          "source_article": "몸값 올리는 건 역시 홈런…'20홈런' 박건우, 43세까지 보장받았다 '4년 60억 계약'",
+          "source_url": "",
+          "source_name": "스포츠 많이 본 뉴스",
           "related_names": [
-            "안내"
+            "계약"
           ],
-          "template": "인맥",
-          "score": 6.0,
+          "template": "자산 서열",
+          "score": 7.0,
           "dup_check": {
             "is_duplicate": false,
             "status": "통과",
@@ -901,9 +820,38 @@
           "table": {
             "headers": [
               "이름",
-              "분류",
-              "이슈 내용",
-              "현재 상황"
+              "주요 수입원",
+              "추정 자산",
+              "자산 특이점"
+            ]
+          },
+          "channel": "초구딱"
+        },
+        {
+          "title": "\"공식발, 지금 어디서 뭐 하나?\" 공식발 근황 총정리",
+          "angle_type": "👤 공식발",
+          "article_count": 3,
+          "source_article": "대한축구협회 '전격 사임' 공식발표! 모레노 감독 정식 선임 한 달도 안 됐는데…'韓 축구 사령탑 선임 주도' 현영민 위원장 물러났다",
+          "source_url": "",
+          "source_name": "스포츠 많이 본 뉴스",
+          "related_names": [
+            "공식발"
+          ],
+          "template": "장기 공백 복귀",
+          "score": 6.8,
+          "dup_check": {
+            "is_duplicate": false,
+            "status": "통과",
+            "matched_title": "",
+            "matched_views": 0,
+            "reason": ""
+          },
+          "table": {
+            "headers": [
+              "이름",
+              "공백 기간",
+              "공백 사유",
+              "복귀 작품"
             ]
           },
           "channel": "초구딱"
@@ -912,50 +860,46 @@
       "keyword_freq": [
         [
           "감독",
-          5
-        ],
-        [
-          "안내",
           4
         ],
         [
           "공식발표",
+          3
+        ],
+        [
+          "박건우",
+          3
+        ],
+        [
+          "계약",
+          3
+        ],
+        [
+          "사령탑",
           2
         ],
         [
-          "있어",
+          "전격",
           2
         ],
         [
-          "진짜",
+          "선임",
           2
         ],
         [
-          "조치",
+          "묶었다",
           2
-        ],
-        [
-          "공지",
-          2
-        ],
-        [
-          "안가는",
-          2
-        ],
-        [
-          "너무",
-          2
-        ],
-        [
-          "정식",
-          1
-        ],
-        [
-          "됐는데",
-          1
         ],
         [
           "대한축구협회",
+          1
+        ],
+        [
+          "사임",
+          1
+        ],
+        [
+          "모레노",
           1
         ],
         [
@@ -963,15 +907,15 @@
           1
         ],
         [
-          "전격",
-          1
-        ],
-        [
           "축구",
           1
         ],
         [
-          "위원장",
+          "됐는데",
+          1
+        ],
+        [
+          "물러났다",
           1
         ],
         [
@@ -979,57 +923,65 @@
           1
         ],
         [
+          "위원장",
+          1
+        ],
+        [
           "달도",
           1
         ],
         [
-          "사령탑",
+          "정식",
           1
         ],
         [
-          "사임",
+          "다년계약",
           1
         ]
       ],
       "name_freq": [
         [
           "감독",
-          5
-        ],
-        [
-          "안내",
           4
         ],
         [
           "공식발",
+          3
+        ],
+        [
+          "박건우",
+          3
+        ],
+        [
+          "계약",
+          3
+        ],
+        [
+          "사령탑",
           2
         ],
         [
-          "있어",
+          "전격",
           2
         ],
         [
-          "진짜",
+          "선임",
           2
         ],
         [
-          "조치",
+          "묶었다",
           2
         ],
         [
-          "공지",
-          2
-        ],
-        [
-          "안가는",
-          2
-        ],
-        [
-          "너무",
+          "구자욱",
           2
         ]
       ],
       "angle_scores": [
+        [
+          "자산·몸값",
+          6
+        ],
         [
           "스포츠",
           9
@@ -1039,21 +991,21 @@
   },
   "topics": [
     {
-      "title": "\"아들이랑 형제였다고?\" 놀라운 연예계 가족 TOP10",
-      "angle_type": "가족·혈연",
-      "article_count": 7,
-      "source_article": "'이병헌♥' 이민정, 딸 서이 울어 도쿄행 기내 승객들에 사과 \"피해 드려 죄송\"",
-      "source_url": "https://m.entertain.naver.com/article/477/0000645779",
-      "source_name": "엔터 많이 본 뉴스",
+      "title": "\"올해 대체 무슨 일이\" 팬들 충격 받은 스타 TOP10",
+      "angle_type": "논란·사건",
+      "article_count": 4,
+      "source_article": "\"속상해서 술 마셨다!\" 한국서 음주 운전 후 '퇴출 굴욕' 쿠니모토, 랴오닝서 밀리나...中 매체 \"새 시즌 구상서 배제될 가능성 높아\"",
+      "source_url": "",
+      "source_name": "스포츠 많이 본 뉴스",
       "related_names": [
-        "아들",
-        "서울대",
-        "이병헌",
-        "이민정",
-        "서이"
+        "베스티",
+        "연애의",
+        "조건",
+        "역주행",
+        "틈타"
       ],
-      "template": "동갑내기",
-      "score": 7.2,
+      "template": "논란 집합",
+      "score": 7.0,
       "dup_check": {
         "is_duplicate": false,
         "status": "통과",
@@ -1064,9 +1016,9 @@
       "table": {
         "headers": [
           "이름",
-          "나이",
-          "대표작",
-          "현재 활동"
+          "소속·직업",
+          "논란 내용",
+          "현재 상황"
         ]
       },
       "channel": "정보주는하마"
@@ -1075,9 +1027,9 @@
       "title": "\"숨은 부자였다고?\" 연예인 자산 서열 TOP10",
       "angle_type": "자산·몸값",
       "article_count": 4,
-      "source_article": "터졌다! 韓 축구 초대박! 오현규(25, 브라이턴) 이적 성사 가능성…“베식타시에 430억 영입 제안”",
-      "source_url": "",
-      "source_name": "스포츠 많이 본 뉴스",
+      "source_article": "이상민, 오늘(30일) 이혜영과 '40억 공방' 후 첫 공식석상..'SBS 연예대상' 참석",
+      "source_url": "https://m.entertain.naver.com/article/108/0003498824",
+      "source_name": "엔터 많이 본 뉴스",
       "related_names": [
         "이상민",
         "이혜영",
@@ -1086,7 +1038,7 @@
         "연예대"
       ],
       "template": "자산 서열",
-      "score": 7.0,
+      "score": 6.9,
       "dup_check": {
         "is_duplicate": false,
         "status": "통과",
@@ -1105,18 +1057,18 @@
       "channel": "정보주는하마"
     },
     {
-      "title": "\"결혼 결혼 상대가 누구?\" 화제의 결혼 발표 스타 TOP10",
+      "title": "\"결혼식 결혼 상대가 누구?\" 화제의 결혼 발표 스타 TOP10",
       "angle_type": "결혼·이혼",
-      "article_count": 8,
-      "source_article": "미나미 임신, SNS 직접 발표…향후 활동 계획도 전해",
-      "source_url": "https://m.entertain.naver.com/article/382/0001312976",
+      "article_count": 9,
+      "source_article": "박병은 장가 간다…♥비연예인 연하와 내년 3월 결혼",
+      "source_url": "https://m.entertain.naver.com/article/468/0001290788",
       "source_name": "엔터 많이 본 뉴스",
       "related_names": [
+        "결혼식",
         "결혼",
-        "미나미",
-        "임신",
-        "직접",
-        "향후"
+        "최시훈",
+        "이혼",
+        "에일리"
       ],
       "template": "결혼 화제",
       "score": 6.8,
@@ -1138,21 +1090,21 @@
       "channel": "정보주는하마"
     },
     {
-      "title": "\"이 기록은 못 깬다\" 역대급 스포츠 기록 TOP10",
-      "angle_type": "스포츠",
-      "article_count": 3,
-      "source_article": "\"7년간 생리 안 했어, 선수 생활 무기한 중단\"…24세 챔피언 충격 고백→\"에너지 결핍 증후군이 내 몸 망가뜨렸어\"",
-      "source_url": "",
-      "source_name": "스포츠 많이 본 뉴스",
+      "title": "\"아들이랑 형제였다고?\" 놀라운 연예계 가족 TOP10",
+      "angle_type": "가족·혈연",
+      "article_count": 4,
+      "source_article": "'이병헌♥' 이민정, 딸 서이 울어 도쿄행 기내 승객들에 사과 \"피해 드려 죄송\"",
+      "source_url": "https://m.entertain.naver.com/article/477/0000645779",
+      "source_name": "엔터 많이 본 뉴스",
       "related_names": [
-        "저게",
-        "얼마야",
-        "김정아",
-        "리그",
-        "우승"
+        "아들",
+        "이병헌",
+        "이민정",
+        "서이",
+        "울어"
       ],
-      "template": "스포츠 기록",
-      "score": 6.8,
+      "template": "동갑내기",
+      "score": 6.7,
       "dup_check": {
         "is_duplicate": false,
         "status": "통과",
@@ -1162,10 +1114,10 @@
       },
       "table": {
         "headers": [
-          "선수",
-          "소속팀",
-          "기록 내용",
-          "기록 가치"
+          "이름",
+          "나이",
+          "대표작",
+          "현재 활동"
         ]
       },
       "channel": "정보주는하마"
@@ -1204,21 +1156,21 @@
       "channel": "정보주는하마"
     },
     {
-      "title": "\"태도까지 이럴 줄은...\" 올해 팬들 분노 터진 스타 TOP10",
-      "angle_type": "논란·사건",
-      "article_count": 3,
-      "source_article": "\"속상해서 술 마셨다!\" 한국서 음주 운전 후 '퇴출 굴욕' 쿠니모토, 랴오닝서 밀리나...中 매체 \"새 시즌 구상서 배제될 가능성 높아\"",
+      "title": "\"이 기록은 못 깬다\" 역대급 스포츠 기록 TOP10",
+      "angle_type": "스포츠",
+      "article_count": 4,
+      "source_article": "\"본능을 잃었다\" 황의조, 어쩌나...계약 만료 다가오는데, 리그 13경기 출전 0골 0도움, 유럽 무대 경쟁력 '흔들'",
       "source_url": "",
       "source_name": "스포츠 많이 본 뉴스",
       "related_names": [
-        "태도",
-        "전현무",
-        "기안",
-        "일침",
-        "대상"
+        "본능을",
+        "잃었다",
+        "황의조",
+        "어쩌나",
+        "계약"
       ],
-      "template": "논란 집합",
-      "score": 6.5,
+      "template": "스포츠 기록",
+      "score": 6.3,
       "dup_check": {
         "is_duplicate": false,
         "status": "통과",
@@ -1228,97 +1180,10 @@
       },
       "table": {
         "headers": [
-          "이름",
-          "소속·직업",
-          "논란 내용",
-          "현재 상황"
-        ]
-      },
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "\"이병헌\" 관련 화제 스타 TOP10",
-      "angle_type": "👤 이병헌",
-      "article_count": 3,
-      "source_article": "'이병헌♥' 이민정, 딸 서이 울어 도쿄행 기내 승객들에 사과 \"피해 드려 죄송\"",
-      "source_url": "https://m.entertain.naver.com/article/477/0000645779",
-      "source_name": "엔터 많이 본 뉴스",
-      "related_names": [
-        "이병헌"
-      ],
-      "template": "인맥",
-      "score": 6.4,
-      "dup_check": {
-        "is_duplicate": false,
-        "status": "통과",
-        "matched_title": "",
-        "matched_views": 0,
-        "reason": ""
-      },
-      "table": {
-        "headers": [
-          "이름",
-          "분류",
-          "이슈 내용",
-          "현재 상황"
-        ]
-      },
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "\"이민정\" 관련 화제 스타 TOP10",
-      "angle_type": "👤 이민정",
-      "article_count": 3,
-      "source_article": "'이병헌♥' 이민정, 딸 서이 울어 도쿄행 기내 승객들에 사과 \"피해 드려 죄송\"",
-      "source_url": "https://m.entertain.naver.com/article/477/0000645779",
-      "source_name": "엔터 많이 본 뉴스",
-      "related_names": [
-        "이민정"
-      ],
-      "template": "인맥",
-      "score": 6.4,
-      "dup_check": {
-        "is_duplicate": false,
-        "status": "통과",
-        "matched_title": "",
-        "matched_views": 0,
-        "reason": ""
-      },
-      "table": {
-        "headers": [
-          "이름",
-          "분류",
-          "이슈 내용",
-          "현재 상황"
-        ]
-      },
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "\"서울대\" 관련 화제 스타 TOP10",
-      "angle_type": "👤 서울대",
-      "article_count": 3,
-      "source_article": "김경화, 자식 농사 초대박...고3 딸, 서울대·연대·고대 등 '수시 6관왕'",
-      "source_url": "https://m.entertain.naver.com/article/076/0004479432",
-      "source_name": "엔터 많이 본 뉴스",
-      "related_names": [
-        "서울대"
-      ],
-      "template": "인맥",
-      "score": 6.0,
-      "dup_check": {
-        "is_duplicate": false,
-        "status": "재활용 가능",
-        "matched_title": "\"신동엽 딸은 서울대, 윤후는 UNC?\" 부모보다 더 놀라운 스타 2세들 #연예인 #연예계소식",
-        "matched_views": 238709,
-        "reason": "검증됨 238,709회 · 289일 경과"
-      },
-      "table": {
-        "headers": [
-          "이름",
-          "분류",
-          "이슈 내용",
-          "현재 상황"
+          "선수",
+          "소속팀",
+          "기록 내용",
+          "기록 가치"
         ]
       },
       "channel": "정보주는하마"
@@ -1326,21 +1191,21 @@
   ],
   "all_topics": [
     {
-      "title": "\"아들이랑 형제였다고?\" 놀라운 연예계 가족 TOP10",
-      "angle_type": "가족·혈연",
-      "article_count": 7,
-      "source_article": "'이병헌♥' 이민정, 딸 서이 울어 도쿄행 기내 승객들에 사과 \"피해 드려 죄송\"",
-      "source_url": "https://m.entertain.naver.com/article/477/0000645779",
-      "source_name": "엔터 많이 본 뉴스",
+      "title": "\"올해 대체 무슨 일이\" 팬들 충격 받은 스타 TOP10",
+      "angle_type": "논란·사건",
+      "article_count": 4,
+      "source_article": "\"속상해서 술 마셨다!\" 한국서 음주 운전 후 '퇴출 굴욕' 쿠니모토, 랴오닝서 밀리나...中 매체 \"새 시즌 구상서 배제될 가능성 높아\"",
+      "source_url": "",
+      "source_name": "스포츠 많이 본 뉴스",
       "related_names": [
-        "아들",
-        "서울대",
-        "이병헌",
-        "이민정",
-        "서이"
+        "베스티",
+        "연애의",
+        "조건",
+        "역주행",
+        "틈타"
       ],
-      "template": "동갑내기",
-      "score": 7.2,
+      "template": "논란 집합",
+      "score": 7.0,
       "dup_check": {
         "is_duplicate": false,
         "status": "통과",
@@ -1351,9 +1216,9 @@
       "table": {
         "headers": [
           "이름",
-          "나이",
-          "대표작",
-          "현재 활동"
+          "소속·직업",
+          "논란 내용",
+          "현재 상황"
         ]
       },
       "channel": "정보주는하마"
@@ -1362,9 +1227,9 @@
       "title": "\"숨은 부자였다고?\" 연예인 자산 서열 TOP10",
       "angle_type": "자산·몸값",
       "article_count": 4,
-      "source_article": "터졌다! 韓 축구 초대박! 오현규(25, 브라이턴) 이적 성사 가능성…“베식타시에 430억 영입 제안”",
-      "source_url": "",
-      "source_name": "스포츠 많이 본 뉴스",
+      "source_article": "이상민, 오늘(30일) 이혜영과 '40억 공방' 후 첫 공식석상..'SBS 연예대상' 참석",
+      "source_url": "https://m.entertain.naver.com/article/108/0003498824",
+      "source_name": "엔터 많이 본 뉴스",
       "related_names": [
         "이상민",
         "이혜영",
@@ -1373,7 +1238,7 @@
         "연예대"
       ],
       "template": "자산 서열",
-      "score": 7.0,
+      "score": 6.9,
       "dup_check": {
         "is_duplicate": false,
         "status": "통과",
@@ -1392,18 +1257,18 @@
       "channel": "정보주는하마"
     },
     {
-      "title": "\"결혼 결혼 상대가 누구?\" 화제의 결혼 발표 스타 TOP10",
+      "title": "\"결혼식 결혼 상대가 누구?\" 화제의 결혼 발표 스타 TOP10",
       "angle_type": "결혼·이혼",
-      "article_count": 8,
-      "source_article": "미나미 임신, SNS 직접 발표…향후 활동 계획도 전해",
-      "source_url": "https://m.entertain.naver.com/article/382/0001312976",
+      "article_count": 9,
+      "source_article": "박병은 장가 간다…♥비연예인 연하와 내년 3월 결혼",
+      "source_url": "https://m.entertain.naver.com/article/468/0001290788",
       "source_name": "엔터 많이 본 뉴스",
       "related_names": [
+        "결혼식",
         "결혼",
-        "미나미",
-        "임신",
-        "직접",
-        "향후"
+        "최시훈",
+        "이혼",
+        "에일리"
       ],
       "template": "결혼 화제",
       "score": 6.8,
@@ -1425,21 +1290,21 @@
       "channel": "정보주는하마"
     },
     {
-      "title": "\"이 기록은 못 깬다\" 역대급 스포츠 기록 TOP10",
-      "angle_type": "스포츠",
-      "article_count": 3,
-      "source_article": "\"7년간 생리 안 했어, 선수 생활 무기한 중단\"…24세 챔피언 충격 고백→\"에너지 결핍 증후군이 내 몸 망가뜨렸어\"",
-      "source_url": "",
-      "source_name": "스포츠 많이 본 뉴스",
+      "title": "\"아들이랑 형제였다고?\" 놀라운 연예계 가족 TOP10",
+      "angle_type": "가족·혈연",
+      "article_count": 4,
+      "source_article": "'이병헌♥' 이민정, 딸 서이 울어 도쿄행 기내 승객들에 사과 \"피해 드려 죄송\"",
+      "source_url": "https://m.entertain.naver.com/article/477/0000645779",
+      "source_name": "엔터 많이 본 뉴스",
       "related_names": [
-        "저게",
-        "얼마야",
-        "김정아",
-        "리그",
-        "우승"
+        "아들",
+        "이병헌",
+        "이민정",
+        "서이",
+        "울어"
       ],
-      "template": "스포츠 기록",
-      "score": 6.8,
+      "template": "동갑내기",
+      "score": 6.7,
       "dup_check": {
         "is_duplicate": false,
         "status": "통과",
@@ -1449,10 +1314,10 @@
       },
       "table": {
         "headers": [
-          "선수",
-          "소속팀",
-          "기록 내용",
-          "기록 가치"
+          "이름",
+          "나이",
+          "대표작",
+          "현재 활동"
         ]
       },
       "channel": "정보주는하마"
@@ -1491,21 +1356,54 @@
       "channel": "정보주는하마"
     },
     {
-      "title": "\"태도까지 이럴 줄은...\" 올해 팬들 분노 터진 스타 TOP10",
-      "angle_type": "논란·사건",
-      "article_count": 3,
-      "source_article": "\"속상해서 술 마셨다!\" 한국서 음주 운전 후 '퇴출 굴욕' 쿠니모토, 랴오닝서 밀리나...中 매체 \"새 시즌 구상서 배제될 가능성 높아\"",
+      "title": "\"이 기록은 못 깬다\" 역대급 스포츠 기록 TOP10",
+      "angle_type": "스포츠",
+      "article_count": 4,
+      "source_article": "\"본능을 잃었다\" 황의조, 어쩌나...계약 만료 다가오는데, 리그 13경기 출전 0골 0도움, 유럽 무대 경쟁력 '흔들'",
       "source_url": "",
       "source_name": "스포츠 많이 본 뉴스",
       "related_names": [
-        "태도",
-        "전현무",
-        "기안",
-        "일침",
-        "대상"
+        "본능을",
+        "잃었다",
+        "황의조",
+        "어쩌나",
+        "계약"
       ],
-      "template": "논란 집합",
-      "score": 6.5,
+      "template": "스포츠 기록",
+      "score": 6.3,
+      "dup_check": {
+        "is_duplicate": false,
+        "status": "통과",
+        "matched_title": "",
+        "matched_views": 0,
+        "reason": ""
+      },
+      "table": {
+        "headers": [
+          "선수",
+          "소속팀",
+          "기록 내용",
+          "기록 가치"
+        ]
+      },
+      "channel": "정보주는하마"
+    },
+    {
+      "title": "\"박건우, 자산이 이 정도였다고?\" 연예인 숨은 자산 서열 TOP10",
+      "angle_type": "자산·몸값",
+      "article_count": 6,
+      "source_article": "박건우, 벌써 묶었다…NC와 총액 60억원 비FA 다년계약→구창모·김주원 이어 역대 세번째 \"리그 정상급 타격 능력.  팀 중심을 잡아주는 핵심 전력\"",
+      "source_url": "",
+      "source_name": "스포츠 많이 본 뉴스",
+      "related_names": [
+        "박건우",
+        "묶었다",
+        "홈런",
+        "계약",
+        "구자욱"
+      ],
+      "template": "자산 서열",
+      "score": 7.5,
       "dup_check": {
         "is_duplicate": false,
         "status": "통과",
@@ -1516,99 +1414,12 @@
       "table": {
         "headers": [
           "이름",
-          "소속·직업",
-          "논란 내용",
-          "현재 상황"
+          "주요 수입원",
+          "추정 자산",
+          "자산 특이점"
         ]
       },
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "\"이병헌\" 관련 화제 스타 TOP10",
-      "angle_type": "👤 이병헌",
-      "article_count": 3,
-      "source_article": "'이병헌♥' 이민정, 딸 서이 울어 도쿄행 기내 승객들에 사과 \"피해 드려 죄송\"",
-      "source_url": "https://m.entertain.naver.com/article/477/0000645779",
-      "source_name": "엔터 많이 본 뉴스",
-      "related_names": [
-        "이병헌"
-      ],
-      "template": "인맥",
-      "score": 6.4,
-      "dup_check": {
-        "is_duplicate": false,
-        "status": "통과",
-        "matched_title": "",
-        "matched_views": 0,
-        "reason": ""
-      },
-      "table": {
-        "headers": [
-          "이름",
-          "분류",
-          "이슈 내용",
-          "현재 상황"
-        ]
-      },
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "\"이민정\" 관련 화제 스타 TOP10",
-      "angle_type": "👤 이민정",
-      "article_count": 3,
-      "source_article": "'이병헌♥' 이민정, 딸 서이 울어 도쿄행 기내 승객들에 사과 \"피해 드려 죄송\"",
-      "source_url": "https://m.entertain.naver.com/article/477/0000645779",
-      "source_name": "엔터 많이 본 뉴스",
-      "related_names": [
-        "이민정"
-      ],
-      "template": "인맥",
-      "score": 6.4,
-      "dup_check": {
-        "is_duplicate": false,
-        "status": "통과",
-        "matched_title": "",
-        "matched_views": 0,
-        "reason": ""
-      },
-      "table": {
-        "headers": [
-          "이름",
-          "분류",
-          "이슈 내용",
-          "현재 상황"
-        ]
-      },
-      "channel": "정보주는하마"
-    },
-    {
-      "title": "\"서울대\" 관련 화제 스타 TOP10",
-      "angle_type": "👤 서울대",
-      "article_count": 3,
-      "source_article": "김경화, 자식 농사 초대박...고3 딸, 서울대·연대·고대 등 '수시 6관왕'",
-      "source_url": "https://m.entertain.naver.com/article/076/0004479432",
-      "source_name": "엔터 많이 본 뉴스",
-      "related_names": [
-        "서울대"
-      ],
-      "template": "인맥",
-      "score": 6.0,
-      "dup_check": {
-        "is_duplicate": false,
-        "status": "재활용 가능",
-        "matched_title": "\"신동엽 딸은 서울대, 윤후는 UNC?\" 부모보다 더 놀라운 스타 2세들 #연예인 #연예계소식",
-        "matched_views": 238709,
-        "reason": "검증됨 238,709회 · 289일 경과"
-      },
-      "table": {
-        "headers": [
-          "이름",
-          "분류",
-          "이슈 내용",
-          "현재 상황"
-        ]
-      },
-      "channel": "정보주는하마"
+      "channel": "초구딱"
     },
     {
       "title": "\"감독, 역대급 기록?\" 스포츠 레전드 기록 TOP10",
@@ -1619,10 +1430,10 @@
       "source_name": "스포츠 많이 본 뉴스",
       "related_names": [
         "감독",
-        "공식발",
         "선임",
-        "있어",
-        "대한축"
+        "공식발",
+        "사령탑",
+        "박건우"
       ],
       "template": "스포츠 기록",
       "score": 7.3,
@@ -1644,17 +1455,17 @@
       "channel": "초구딱"
     },
     {
-      "title": "\"안내\" 관련 화제 스타 TOP10",
-      "angle_type": "👤 안내",
-      "article_count": 4,
-      "source_article": "[필독] 뉴스저작물 인용 관련 유의사항 및 가이드 안내",
-      "source_url": "https://mlbpark.donga.com/mp/b.php?p=1&b=notice&id=202508070000001926",
-      "source_name": "MLB파크 불펜",
+      "title": "\"계약 자산이 얼마?\" 계약급 자산가 스타 TOP10",
+      "angle_type": "👤 계약",
+      "article_count": 3,
+      "source_article": "몸값 올리는 건 역시 홈런…'20홈런' 박건우, 43세까지 보장받았다 '4년 60억 계약'",
+      "source_url": "",
+      "source_name": "스포츠 많이 본 뉴스",
       "related_names": [
-        "안내"
+        "계약"
       ],
-      "template": "인맥",
-      "score": 6.0,
+      "template": "자산 서열",
+      "score": 7.0,
       "dup_check": {
         "is_duplicate": false,
         "status": "통과",
@@ -1665,9 +1476,38 @@
       "table": {
         "headers": [
           "이름",
-          "분류",
-          "이슈 내용",
-          "현재 상황"
+          "주요 수입원",
+          "추정 자산",
+          "자산 특이점"
+        ]
+      },
+      "channel": "초구딱"
+    },
+    {
+      "title": "\"공식발, 지금 어디서 뭐 하나?\" 공식발 근황 총정리",
+      "angle_type": "👤 공식발",
+      "article_count": 3,
+      "source_article": "대한축구협회 '전격 사임' 공식발표! 모레노 감독 정식 선임 한 달도 안 됐는데…'韓 축구 사령탑 선임 주도' 현영민 위원장 물러났다",
+      "source_url": "",
+      "source_name": "스포츠 많이 본 뉴스",
+      "related_names": [
+        "공식발"
+      ],
+      "template": "장기 공백 복귀",
+      "score": 6.8,
+      "dup_check": {
+        "is_duplicate": false,
+        "status": "통과",
+        "matched_title": "",
+        "matched_views": 0,
+        "reason": ""
+      },
+      "table": {
+        "headers": [
+          "이름",
+          "공백 기간",
+          "공백 사유",
+          "복귀 작품"
         ]
       },
       "channel": "초구딱"
@@ -1675,43 +1515,19 @@
   ],
   "keyword_freq": [
     [
-      "이병헌",
+      "결혼식",
       3
     ],
     [
       "결혼",
-      3
-    ],
-    [
-      "서울대",
-      3
-    ],
-    [
-      "이민정",
       2
     ],
     [
-      "전격",
+      "이병헌",
       2
     ],
     [
-      "얼굴",
-      2
-    ],
-    [
-      "김민",
-      2
-    ],
-    [
-      "근황",
-      2
-    ],
-    [
-      "변신",
-      2
-    ],
-    [
-      "태도",
+      "사과",
       2
     ],
     [
@@ -1719,89 +1535,85 @@
       2
     ],
     [
-      "닮은꼴",
+      "한서희",
       2
     ],
     [
-      "가장",
+      "소감",
       2
     ],
     [
-      "농사",
+      "유재석",
       2
     ],
     [
-      "김경화",
+      "연예대상",
       2
     ],
     [
-      "초대박",
+      "작심",
       2
     ],
     [
-      "수시",
+      "이혼",
       2
     ],
     [
-      "관왕",
+      "옥순",
       2
     ],
     [
-      "자식",
+      "정경호",
       2
     ],
     [
-      "연대",
+      "차정원",
+      2
+    ],
+    [
+      "하정우",
+      2
+    ],
+    [
+      "불가",
+      2
+    ],
+    [
+      "진짜",
+      2
+    ],
+    [
+      "파격",
+      2
+    ],
+    [
+      "너무",
+      2
+    ],
+    [
+      "시즌",
       2
     ]
   ],
   "name_freq": [
     [
-      "이병헌",
-      3
-    ],
-    [
-      "이민정",
+      "결혼식",
       3
     ],
     [
       "결혼",
-      3
-    ],
-    [
-      "서울대",
-      3
-    ],
-    [
-      "전격",
       2
     ],
     [
-      "얼굴",
+      "이병헌",
       2
     ],
     [
-      "김민",
+      "이민정",
       2
     ],
     [
-      "수상소",
-      2
-    ],
-    [
-      "근황",
-      2
-    ],
-    [
-      "변신",
-      2
-    ],
-    [
-      "태도",
-      2
-    ],
-    [
-      "전현무",
+      "사과",
       2
     ],
     [
@@ -1809,15 +1621,43 @@
       2
     ],
     [
-      "닮은꼴",
+      "한서희",
       2
     ],
     [
-      "가장",
+      "연예대",
+      2
+    ],
+    [
+      "소감",
+      2
+    ],
+    [
+      "유재석",
+      2
+    ],
+    [
+      "최시훈",
+      2
+    ],
+    [
+      "이혼",
+      2
+    ],
+    [
+      "에일리",
+      2
+    ],
+    [
+      "작심",
+      2
+    ],
+    [
+      "는데",
       2
     ]
   ],
-  "total_topics_generated": 11,
-  "valid_topics": 11,
+  "total_topics_generated": 10,
+  "valid_topics": 10,
   "excluded_duplicates": 0
 }
