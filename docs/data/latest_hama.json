@@ -1,5 +1,5 @@
 {
-  "scan_time": "2027-01-01 16:57:44",
+  "scan_time": "2027-01-01 20:36:01",
   "scanner_version": "v4.0",
   "source_stats": {
     "엔터 많이 본 뉴스": 30,
@@ -8,9 +8,9 @@
     "스포츠 5분 랭킹": 0,
     "DC 연예인 갤러리": 0,
     "DC 국내야구 갤러리": 0,
-    "MLB파크 불펜": 30
+    "MLB파크 불펜": 0
   },
-  "total_articles": 80,
+  "total_articles": 50,
   "articles": [
     {
       "title": "“시상식 무게감 확 떨어져” 정은채, SBS 최우수상 ‘단독 후보’ 수상에 누리꾼 갑론을박",
@@ -833,11 +833,11 @@
           2
         ],
         [
-          "연예계",
+          "아닌",
           2
         ],
         [
-          "아닌",
+          "연예계",
           2
         ],
         [
@@ -857,7 +857,7 @@
           2
         ],
         [
-          "벌써",
+          "근황",
           2
         ]
       ],
@@ -919,7 +919,7 @@
           2
         ],
         [
-          "연예계",
+          "아닌",
           2
         ]
       ],
@@ -951,12 +951,12 @@
       ]
     },
     "초구딱": {
-      "article_count": 40,
+      "article_count": 10,
       "topics": [
         {
           "title": "\"공식발, 역대급 기록?\" 스포츠 레전드 기록 TOP10",
           "angle_type": "스포츠",
-          "article_count": 8,
+          "article_count": 6,
           "source_article": "‘LG→두산’ 트레이드→78억 FA 대박 쳤는데…36세 1루수 왜 또 고개 숙였나 “야구가 노력만으로 되는 게 아냐”",
           "source_url": "",
           "source_name": "스포츠 많이 본 뉴스",
@@ -985,85 +985,15 @@
             ]
           },
           "channel": "초구딱"
-        },
-        {
-          "title": "\"안내\" 관련 화제 스타 TOP10",
-          "angle_type": "👤 안내",
-          "article_count": 5,
-          "source_article": "[필독] 뉴스저작물 인용 관련 유의사항 및 가이드 안내",
-          "source_url": "https://mlbpark.donga.com/mp/b.php?p=1&b=notice&id=202508070000001926",
-          "source_name": "MLB파크 불펜",
-          "related_names": [
-            "안내"
-          ],
-          "template": "인맥",
-          "score": 6.5,
-          "dup_check": {
-            "is_duplicate": false,
-            "status": "통과",
-            "matched_title": "",
-            "matched_views": 0,
-            "reason": ""
-          },
-          "table": {
-            "headers": [
-              "이름",
-              "분류",
-              "이슈 내용",
-              "현재 상황"
-            ]
-          },
-          "channel": "초구딱"
-        },
-        {
-          "title": "\"공지\" 관련 화제 스타 TOP10",
-          "angle_type": "👤 공지",
-          "article_count": 3,
-          "source_article": "[공지] 이미지 업로드 시 불법촬영물등 비교·식별 조치 적용 안내",
-          "source_url": "https://mlbpark.donga.com/mp/b.php?b=notice&id=202609040000002163",
-          "source_name": "MLB파크 불펜",
-          "related_names": [
-            "공지"
-          ],
-          "template": "인맥",
-          "score": 6.0,
-          "dup_check": {
-            "is_duplicate": false,
-            "status": "통과",
-            "matched_title": "",
-            "matched_views": 0,
-            "reason": ""
-          },
-          "table": {
-            "headers": [
-              "이름",
-              "분류",
-              "이슈 내용",
-              "현재 상황"
-            ]
-          },
-          "channel": "초구딱"
         }
       ],
       "keyword_freq": [
-        [
-          "안내",
-          5
-        ],
         [
           "공식발표",
           3
         ],
         [
-          "공지",
-          3
-        ],
-        [
           "두산",
-          2
-        ],
-        [
-          "버렸나",
           2
         ],
         [
@@ -1075,39 +1005,35 @@
           2
         ],
         [
-          "진짜",
+          "버렸나",
           2
-        ],
-        [
-          "조치",
-          2
-        ],
-        [
-          "긴급",
-          2
-        ],
-        [
-          "보안",
-          2
-        ],
-        [
-          "어떻게",
-          2
-        ],
-        [
-          "요즘",
-          2
-        ],
-        [
-          "신년",
-          2
-        ],
-        [
-          "키움에",
-          1
         ],
         [
           "서운함",
+          1
+        ],
+        [
+          "최주환",
+          1
+        ],
+        [
+          "자진",
+          1
+        ],
+        [
+          "만들어낸",
+          1
+        ],
+        [
+          "옵션",
+          1
+        ],
+        [
+          "요청",
+          1
+        ],
+        [
+          "키움에",
           1
         ],
         [
@@ -1119,41 +1045,37 @@
           1
         ],
         [
-          "요청",
+          "쳤는데",
           1
         ],
         [
-          "만들어낸",
+          "트레이드",
+          1
+        ],
+        [
+          "아냐",
+          1
+        ],
+        [
+          "되는",
+          1
+        ],
+        [
+          "루수",
+          1
+        ],
+        [
+          "노력만으로",
           1
         ]
       ],
       "name_freq": [
         [
-          "안내",
-          5
-        ],
-        [
           "공식발",
           3
         ],
         [
-          "공지",
-          3
-        ],
-        [
-          "만들어",
-          2
-        ],
-        [
           "두산",
-          2
-        ],
-        [
-          "버렸나",
-          2
-        ],
-        [
-          "감독",
           2
         ],
         [
@@ -1161,38 +1083,18 @@
           2
         ],
         [
-          "진짜",
+          "감독",
           2
         ],
         [
-          "조치",
-          2
-        ],
-        [
-          "보안",
-          2
-        ],
-        [
-          "긴급",
-          2
-        ],
-        [
-          "어떻게",
-          2
-        ],
-        [
-          "요즘",
-          2
-        ],
-        [
-          "신년",
+          "버렸나",
           2
         ]
       ],
       "angle_scores": [
         [
           "스포츠",
-          8
+          6
         ]
       ]
     }
@@ -2005,7 +1907,7 @@
     {
       "title": "\"공식발, 역대급 기록?\" 스포츠 레전드 기록 TOP10",
       "angle_type": "스포츠",
-      "article_count": 8,
+      "article_count": 6,
       "source_article": "‘LG→두산’ 트레이드→78억 FA 대박 쳤는데…36세 1루수 왜 또 고개 숙였나 “야구가 노력만으로 되는 게 아냐”",
       "source_url": "",
       "source_name": "스포츠 많이 본 뉴스",
@@ -2031,64 +1933,6 @@
           "소속팀",
           "기록 내용",
           "기록 가치"
-        ]
-      },
-      "channel": "초구딱"
-    },
-    {
-      "title": "\"안내\" 관련 화제 스타 TOP10",
-      "angle_type": "👤 안내",
-      "article_count": 5,
-      "source_article": "[필독] 뉴스저작물 인용 관련 유의사항 및 가이드 안내",
-      "source_url": "https://mlbpark.donga.com/mp/b.php?p=1&b=notice&id=202508070000001926",
-      "source_name": "MLB파크 불펜",
-      "related_names": [
-        "안내"
-      ],
-      "template": "인맥",
-      "score": 6.5,
-      "dup_check": {
-        "is_duplicate": false,
-        "status": "통과",
-        "matched_title": "",
-        "matched_views": 0,
-        "reason": ""
-      },
-      "table": {
-        "headers": [
-          "이름",
-          "분류",
-          "이슈 내용",
-          "현재 상황"
-        ]
-      },
-      "channel": "초구딱"
-    },
-    {
-      "title": "\"공지\" 관련 화제 스타 TOP10",
-      "angle_type": "👤 공지",
-      "article_count": 3,
-      "source_article": "[공지] 이미지 업로드 시 불법촬영물등 비교·식별 조치 적용 안내",
-      "source_url": "https://mlbpark.donga.com/mp/b.php?b=notice&id=202609040000002163",
-      "source_name": "MLB파크 불펜",
-      "related_names": [
-        "공지"
-      ],
-      "template": "인맥",
-      "score": 6.0,
-      "dup_check": {
-        "is_duplicate": false,
-        "status": "통과",
-        "matched_title": "",
-        "matched_views": 0,
-        "reason": ""
-      },
-      "table": {
-        "headers": [
-          "이름",
-          "분류",
-          "이슈 내용",
-          "현재 상황"
         ]
       },
       "channel": "초구딱"
@@ -2148,11 +1992,11 @@
       2
     ],
     [
-      "연예계",
+      "아닌",
       2
     ],
     [
-      "아닌",
+      "연예계",
       2
     ],
     [
@@ -2172,7 +2016,7 @@
       2
     ],
     [
-      "벌써",
+      "근황",
       2
     ]
   ],
@@ -2234,11 +2078,11 @@
       2
     ],
     [
-      "연예계",
+      "아닌",
       2
     ]
   ],
-  "total_topics_generated": 16,
-  "valid_topics": 16,
+  "total_topics_generated": 14,
+  "valid_topics": 14,
   "excluded_duplicates": 0
 }
